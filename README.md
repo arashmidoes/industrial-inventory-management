@@ -43,3 +43,4 @@
 - [پروتکل بکاپ و بازیابی](docs/BACKUP_PROTOCOL.md)
 - [وضعیت فعلی پروژه](docs/PROJECT_STATUS.md)
 - [لاگ نشست جاری](operations/chat-session/SESSION_LOG.md)
+- [مدل عملیاتی انبار و تجربه کاربری](docs/INVENTORY_OPERATING_MODEL.md)

@@ -16,15 +16,3 @@
 ## اولویت فعلی پروژه
 
 در وضعیت فعلی، اولویت عملیاتی انبارگردانی ابزارهاست. فایل Excel/VBA اجرایی جدید هنوز ساخته نشده است. پیش از شروع هر کار، وضعیت واقعی فایل‌ها را از GitHub بررسی کن و هرگز فایل نمونه بررسی‌شده را با فایل اجرایی جدید اشتباه نگیر.
-
-
-## استانداردهای کاتالوگ و تطبیق محصول
-
-قبل از ورود یا ادغام اقلام، این اسناد را از شاخه main بخوان:
-- `docs/STANDARDS_INDEX.md`
-- `MASTER_PROJECT/PRODUCT_CATALOG_AND_MATCHING_STANDARD.md` (STD-CATALOG-001)
-- `docs/input-protocols/PRODUCT_MATCHING_AND_STOCK_MERGING_PROTOCOL.md` (IP-CATALOG-001)
-- `operations/inventory-count/TOOL_PRODUCT_CATALOG_TEMPORARY_2026-12.md`
-- `operations/inventory-count/TOOL_STOCKTAKE_TEMPORARY_LEDGER_2026-12.md`
-
-موارد نزدیک استوک فقط نامزد تطبیق‌اند و تا تأیید مالک جدا شمرده می‌شوند. جمع تعداد فیزیکی پس از گروه‌بندی باید بدون تغییر بماند.

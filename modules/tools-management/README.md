@@ -82,12 +82,3 @@
 - [IP-TOOL-001 — قالب ورود سریع دستی مالک](../../docs/input-protocols/OWNER_QUICK_ENTRY_PROTOCOL.md)
 
 قواعد فنی و روش ورود اطلاعات دو مرجع مستقل دارند؛ این README محل بازنویسی آن قواعد نیست.
-
-
-## کاتالوگ اصلی و تطبیق محصولات
-
-- [STD-CATALOG-001 — کاتالوگ اصلی محصولات](../../MASTER_PROJECT/PRODUCT_CATALOG_AND_MATCHING_STANDARD.md)
-- [IP-CATALOG-001 — پروتکل تطبیق و تجمیع موجودی](../../docs/input-protocols/PRODUCT_MATCHING_AND_STOCK_MERGING_PROTOCOL.md)
-- [کاتالوگ موقت ابزارهای برشی](../../operations/inventory-count/TOOL_PRODUCT_CATALOG_TEMPORARY_2026-12.md)
-
-نام کالا و استاندارد تعریفی مستقل‌اند. تعریف محصول مرجع، اطلاعات کامل‌تر و تفکیک مانده نو/استوک طبق اسناد بالا انجام می‌شود؛ ادغام موارد نزدیک استوک نیازمند تأیید مالک است.

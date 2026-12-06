@@ -18,6 +18,7 @@
 - [معماری کلان سامانه](MASTER_PROJECT/SYSTEM_ARCHITECTURE.md)
 - [استانداردهای داده و کدگذاری](MASTER_PROJECT/DATA_AND_CODING_STANDARDS.md)
 - [دفتر ثبت دستگاه‌ها و سازگاری کولت‌ها](MASTER_PROJECT/MACHINE_REGISTER_AND_COMPATIBILITY.md)
+- [استاندارد طبقه‌بندی و چرخه عمر ابزارها — STD-TOOL-CLASS-001](MASTER_PROJECT/TOOL_CLASSIFICATION_AND_LIFECYCLE_STANDARD.md)
 
 ### ماژول‌ها
 - [مدیریت ابزارها](modules/tools-management/README.md)
@@ -63,7 +64,7 @@
 ### استاندارد شناسایی کولت و ابزارگیرها
 - [STD-HOLD-001 — استاندارد شناسایی کولت و ابزارگیرها](MASTER_PROJECT/TOOLHOLDING_IDENTIFICATION_STANDARD.md)
 
-این مرجع فعلاً پیشنهادی است و کدهای BT/SK، کولت‌چاک ER، هولدر ولدون و آربور کف‌تراش را تفکیک می‌کند.
+این مرجع مصوب مالک است و کدهای BT/SK، کولت‌چاک ER، هولدر ولدون و آربور کف‌تراش را تفکیک می‌کند.
 
 ### استاندارد شناسایی ابزارهای برشی
 - [مرجع شناسایی و استانداردسازی فرزها و اینسرت‌ها](MASTER_PROJECT/CUTTING_TOOLS_IDENTIFICATION_STANDARD.md)
@@ -94,3 +95,9 @@
 - [کاتالوگ موقت محصولات ابزار برشی](operations/inventory-count/TOOL_PRODUCT_CATALOG_TEMPORARY_2026-12.md)
 
 نام کالا و استاندارد تعریفی جدا هستند. هر محصول یک تعریف مرجع دارد؛ موجودی نو و استوک جدا گزارش می‌شوند و ادغام موارد نزدیک استوک فقط پس از تأیید مالک انجام می‌شود.
+
+
+### استاندارد طبقه‌بندی چرخه عمر ابزار
+- [STD-TOOL-CLASS-001 — طبقه‌بندی ابزار، ابزار اساسی/بادوام و ابزار مصرفی](MASTER_PROJECT/TOOL_CLASSIFICATION_AND_LIFECYCLE_STANDARD.md)
+
+این سند مرجع تعریف طبقه چرخه عمر ابزار است. وضعیت سلامت، نو/کارکرده بودن و محل/دارنده از طبقه مصرفی یا بادوام مستقل‌اند؛ طبقه هر قلم نامعلوم بدون تأیید مالک حدس زده نمی‌شود.

@@ -3,7 +3,7 @@
 - شناسه: IP-CATALOG-001
 - نسخه: 1.0
 - تاریخ: 2026-12-06
-- وضعیت: مصوب توسط مالک؛ هر ادغام مورد نزدیک همچنان نیازمند تأیید موردی مالک است.
+- وضعیت: پیش‌نویس اجرایی بر اساس دستور مستقیم مالک؛ قواعد اصلی ثبت شدند، اما ادغام موارد نزدیک فقط با تأیید موردی مالک انجام می‌شود.
 - مرجع ساختار کاتالوگ: [STD-CATALOG-001](../../MASTER_PROJECT/PRODUCT_CATALOG_AND_MATCHING_STANDARD.md)
 - مرجع فنی ابزارهای برشی: [STD-TOOL-001](../../MASTER_PROJECT/CUTTING_TOOLS_IDENTIFICATION_STANDARD.md)
 - پروتکل ورود دستی: [IP-TOOL-001](OWNER_QUICK_ENTRY_PROTOCOL.md)

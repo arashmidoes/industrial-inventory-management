@@ -17,6 +17,7 @@
 - [معرفی مجموعه و محیط عملیاتی](MASTER_PROJECT/COMPANY_PROFILE.md)
 - [معماری کلان سامانه](MASTER_PROJECT/SYSTEM_ARCHITECTURE.md)
 - [استانداردهای داده و کدگذاری](MASTER_PROJECT/DATA_AND_CODING_STANDARDS.md)
+- [دفتر ثبت دستگاه‌ها و سازگاری کولت‌ها](MASTER_PROJECT/MACHINE_REGISTER_AND_COMPATIBILITY.md)
 
 ### ماژول‌ها
 - [مدیریت ابزارها](modules/tools-management/README.md)

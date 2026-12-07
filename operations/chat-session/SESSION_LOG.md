@@ -593,3 +593,5 @@
 - پس از تکمیل تغییرات، snapshot نهایی GitHub باید از commit نهایی main ساخته و با main مقایسه شود؛ بازخوانی فایل‌ها و مقایسه شاخه نهایی شرط اعلام موفقیت است.
 
 - manifest snapshot نهایی ساخته شد: `backups/manifests/full-repository-2026-12-07-final.json`؛ مبنا commit `f49a98676e3e7d5e81b93bd2c801881d4ab8340b`، 35 فایل و 778,565 بایت؛ خود manifest از فهرست مبنا مستثناست. پس از این ثبت‌ها، شاخه نهایی backup باید به آخرین commit main منتقل و با main مقایسه شود.
+
+- شاخه snapshot نهایی بکاپ کامل: `backup/final-full-project-refresh-2026-12-07`؛ پس از ثبت نهایی اسناد از HEAD شاخه `main` ساخته و با آن مقایسه می‌شود.

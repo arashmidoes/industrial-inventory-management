@@ -631,3 +631,5 @@
 - Issueهای #2 و #3 و PR #1 بدون تغییر باقی ماندند.
 - فایل‌های Excel/VBA تغییر نکردند؛ شمارش فیزیکی تازه‌ای نیز ثبت نشد.
 - لاگ مستقل ممیزی: `operations/analysis-log/2026-12-07-full-sync-and-backup-audit.md`.
+
+- snapshot نهایی پس از ثبت این ممیزی: 42 فایل و 823,588 بایت در commit `a7330c22a1a877d8f1609968ac60cd25b5c6e51e`; manifest نهایی در `backups/manifests/full-repository-2026-12-07-final-sync.json` و شاخه بکاپ نهایی `backup/final-full-sync-2026-12-07`.

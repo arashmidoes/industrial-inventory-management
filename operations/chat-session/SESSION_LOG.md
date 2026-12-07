@@ -591,3 +591,5 @@
 - main در API برابر protected=false گزارش شد؛ Branch Protection/Rulesets و جزئیات Project Board به‌دلیل محدودیت دسترسی کامل تأیید نشدند.
 - فایل‌های Excel/VBA تغییر نکردند. نسخه مستقل ZIP/TAR قابل انتقال از طریق اتصال موجود تولید نشد؛ این محدودیت در README و PROJECT_STATUS ثبت شد.
 - پس از تکمیل تغییرات، snapshot نهایی GitHub باید از commit نهایی main ساخته و با main مقایسه شود؛ بازخوانی فایل‌ها و مقایسه شاخه نهایی شرط اعلام موفقیت است.
+
+- manifest snapshot نهایی ساخته شد: `backups/manifests/full-repository-2026-12-07-final.json`؛ مبنا commit `f49a98676e3e7d5e81b93bd2c801881d4ab8340b`، 35 فایل و 778,565 بایت؛ خود manifest از فهرست مبنا مستثناست. پس از این ثبت‌ها، شاخه نهایی backup باید به آخرین commit main منتقل و با main مقایسه شود.

@@ -145,3 +145,5 @@
 - گزارش تنظیم Project Board توسط مالک دریافت شده، اما جزئیات آن از اتصال فعلی قابل تأیید نبود. وضعیت حفاظت `main` در API برابر `protected=false` گزارش شد؛ بررسی کامل تنظیمات حفاظتی/Ruleset به‌دلیل محدودیت دسترسی انجام‌پذیر نبود.
 - manifest کامل snapshot در `backups/manifests/full-repository-2026-12-07-ae1cda6.json` ثبت شده است. این manifest فهرست مسیرها، اندازه‌ها و Git blob SHAها را نگه می‌دارد.
 - فایل‌های Excel/VBA تغییر نکردند. نسخه مستقل ZIP/TAR قابل دانلود در این نشست از طریق اتصال GitHub در دسترس نبود؛ snapshot کامل در قالب شاخه GitHub تهیه و جداگانه با main مقایسه خواهد شد.
+
+- manifest snapshot نهایی پس از به‌روزرسانی اسناد: `backups/manifests/full-repository-2026-12-07-final.json`؛ این manifest شامل 35 فایل و 778,565 بایت در commit مبنا `f49a98676e3e7d5e81b93bd2c801881d4ab8340b` است و خود manifest از فهرست محاسبه‌شده مستثنا شده است.

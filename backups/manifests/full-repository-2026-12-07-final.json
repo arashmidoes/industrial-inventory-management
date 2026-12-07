@@ -1,0 +1,190 @@
+{
+  "schema": "niroofath-github-snapshot-manifest-v1",
+  "created_on": "2026-12-07",
+  "repository": "arashmidoes/industrial-inventory-management",
+  "source_branch": "main",
+  "source_commit": "f49a98676e3e7d5e81b93bd2c801881d4ab8340b",
+  "snapshot_scope": "All blob files present in the recursive main tree at source_commit, before adding this manifest file.",
+  "manifest_self_excluded": true,
+  "file_count": 35,
+  "total_bytes": 778565,
+  "checksum_note": "git_blob_sha is the Git object SHA reported by GitHub for each file; it is not a separately computed SHA-256 checksum.",
+  "independent_portable_archive": "Not generated in this run. The available GitHub connector can snapshot repository refs and files, but no binary ZIP/TAR export into this chat runtime was available.",
+  "files": [
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+      "size_bytes": 322,
+      "git_blob_sha": "c0d030e2477713475890675679af423fb4bee731"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature_request.md",
+      "size_bytes": 408,
+      "git_blob_sha": "eb9098a939ca22eb813c9613622d55b27be30ee1"
+    },
+    {
+      "path": "MASTER_PROJECT/COMPANY_PROFILE.md",
+      "size_bytes": 4810,
+      "git_blob_sha": "f877ddb5f3d29f4b3412b91fbfa2a4fc8b1cb97e"
+    },
+    {
+      "path": "MASTER_PROJECT/CUTTING_TOOLS_IDENTIFICATION_STANDARD.md",
+      "size_bytes": 23447,
+      "git_blob_sha": "eb25212b40158a3774b8dd71faac060811a34f54"
+    },
+    {
+      "path": "MASTER_PROJECT/DATA_AND_CODING_STANDARDS.md",
+      "size_bytes": 10737,
+      "git_blob_sha": "274723b8de2e9ebb10791293ecccf66f4b5cfba7"
+    },
+    {
+      "path": "MASTER_PROJECT/MACHINE_REGISTER_AND_COMPATIBILITY.md",
+      "size_bytes": 10270,
+      "git_blob_sha": "937caff62096d1e0babcf65d4b4a040ebbfa7f28"
+    },
+    {
+      "path": "MASTER_PROJECT/PRODUCT_CATALOG_AND_MATCHING_STANDARD.md",
+      "size_bytes": 12993,
+      "git_blob_sha": "744df4239810f1d24b78ca496b223ba80b03fc8f"
+    },
+    {
+      "path": "MASTER_PROJECT/PROJECT_CHARTER.md",
+      "size_bytes": 6981,
+      "git_blob_sha": "1a19f1cc98b17fa3321c7eb7fbaa019c082ebca7"
+    },
+    {
+      "path": "MASTER_PROJECT/SYSTEM_ARCHITECTURE.md",
+      "size_bytes": 40673,
+      "git_blob_sha": "3e6087c92839b7fd29635805dfeb310b440c627d"
+    },
+    {
+      "path": "MASTER_PROJECT/TOOLHOLDING_IDENTIFICATION_STANDARD.md",
+      "size_bytes": 16374,
+      "git_blob_sha": "fd8ae7ff7e3e8ed0d4c05e2e17dd084181409df0"
+    },
+    {
+      "path": "MASTER_PROJECT/TOOL_CLASSIFICATION_AND_LIFECYCLE_STANDARD.md",
+      "size_bytes": 24207,
+      "git_blob_sha": "270bab1431fb81502371fb8caf0479a9f9b172ef"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 16118,
+      "git_blob_sha": "904c1eaeb3f60520df838c744399360b62c76315"
+    },
+    {
+      "path": "Storage Controll.xlsm",
+      "size_bytes": 40540,
+      "git_blob_sha": "3406a9a0f3f9e7157b85bbb924fe24a2f0aecabb"
+    },
+    {
+      "path": "Tools.xlsm",
+      "size_bytes": 40524,
+      "git_blob_sha": "5b788907cf831b8f8ec12326b5ffc16035dde293"
+    },
+    {
+      "path": "backups/manifests/full-repository-2026-12-07-ae1cda6.json",
+      "size_bytes": 6326,
+      "git_blob_sha": "d4e73e9a8960aabf3586355ae6f75bf8b5404647"
+    },
+    {
+      "path": "docs/BACKUP_PROTOCOL.md",
+      "size_bytes": 5281,
+      "git_blob_sha": "33ecf13ee47e25423b69097653d80a5597b4eabb"
+    },
+    {
+      "path": "docs/CHAT_UPDATE_PROMPT.md",
+      "size_bytes": 4428,
+      "git_blob_sha": "9617ead2532050faac36e21a79f42b5356937b23"
+    },
+    {
+      "path": "docs/CHAT_UPDATE_PROTOCOL.md",
+      "size_bytes": 14939,
+      "git_blob_sha": "5d5c4e8a3a3c4443e2636a9e818fb6022ab54149"
+    },
+    {
+      "path": "docs/EXCEL_VBA_DEVELOPMENT_REQUIREMENTS.md",
+      "size_bytes": 8246,
+      "git_blob_sha": "fcc0098fb59b043b4b9db7336fb0e3162dbde695"
+    },
+    {
+      "path": "docs/GITHUB_DEVELOPMENT_WORKFLOW.md",
+      "size_bytes": 7113,
+      "git_blob_sha": "3e254d430d6d68b333a48fff0a108fdd9f799acd"
+    },
+    {
+      "path": "docs/INVENTORY_OPERATING_MODEL.md",
+      "size_bytes": 75449,
+      "git_blob_sha": "903423339db24719853b191f97b20e888ab57605"
+    },
+    {
+      "path": "docs/PROJECT_STATUS.md",
+      "size_bytes": 99129,
+      "git_blob_sha": "a542b3b56e679daa98ab54c038e367a3f3f6fdb6"
+    },
+    {
+      "path": "docs/STANDARDS_INDEX.md",
+      "size_bytes": 6781,
+      "git_blob_sha": "80927fadee7e7fd7663b633e435f88fa82f5a2c3"
+    },
+    {
+      "path": "docs/input-protocols/OWNER_QUICK_ENTRY_PROTOCOL.md",
+      "size_bytes": 7391,
+      "git_blob_sha": "8af7e89b91d85d64eaa9019dc45623d4d237e31d"
+    },
+    {
+      "path": "docs/input-protocols/PRODUCT_MATCHING_AND_STOCK_MERGING_PROTOCOL.md",
+      "size_bytes": 11583,
+      "git_blob_sha": "8f7273214c024652b56937006df626853a1198b8"
+    },
+    {
+      "path": "docs/standards/STANDARDS_GOVERNANCE.md",
+      "size_bytes": 8162,
+      "git_blob_sha": "1b77d51f63d725e5b0dec33ba4194e2c9a262c9a"
+    },
+    {
+      "path": "modules/tools-management/README.md",
+      "size_bytes": 9394,
+      "git_blob_sha": "75e84c106e9346cdb9d076faf430f41436a26458"
+    },
+    {
+      "path": "modules/tools-management/inventory/OPERATOR_ESSENTIAL_TOOLS_2026-12-05.md",
+      "size_bytes": 4090,
+      "git_blob_sha": "039de5263ba729e637ed8ce94e6b43a47fca1a92"
+    },
+    {
+      "path": "modules/tools-management/requirements/TOOL_ISSUANCE_AND_MONTHLY_REPORTING.md",
+      "size_bytes": 15320,
+      "git_blob_sha": "638e6cc32c95afd833ced8be001750ed430e0646"
+    },
+    {
+      "path": "operations/chat-session/SESSION_LOG.md",
+      "size_bytes": 93832,
+      "git_blob_sha": "9bb6c1554b841641184649816e56d27af8e96fdb"
+    },
+    {
+      "path": "operations/inventory-count/TOOL_PRODUCT_CATALOG_TEMPORARY_2026-12.md",
+      "size_bytes": 16713,
+      "git_blob_sha": "14b5e03ea796adac83c3f1c60229c409538e57c9"
+    },
+    {
+      "path": "operations/inventory-count/TOOL_STOCKTAKE_TEMPORARY_LEDGER_2026-12.md",
+      "size_bytes": 86244,
+      "git_blob_sha": "31dc1fd6e3479580ac33a8dd9cc2bf70bb6918bf"
+    },
+    {
+      "path": "prompts/INVENTORY_STOCKTAKE_CHAT_PROMPT_FA.md",
+      "size_bytes": 9097,
+      "git_blob_sha": "bfb314c6747c74c19bf70bc6f81440e98fe561e0"
+    },
+    {
+      "path": "وضعیت اجناس.xlsm",
+      "size_bytes": 29759,
+      "git_blob_sha": "a1e41a3db5b502fc3df75dc54a8f9b970ad08841"
+    },
+    {
+      "path": "وضعیت قطعات.xlsm",
+      "size_bytes": 10884,
+      "git_blob_sha": "59ea83fc7787bb34d159bb50091aece842505af3"
+    }
+  ]
+}

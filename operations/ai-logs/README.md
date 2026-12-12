@@ -15,7 +15,7 @@
 
 | شناسه عامل | ارائه‌دهنده/مدل | مسیر لاگ | وضعیت |
 |---|---|---|---|
-| `chatgpt` | OpenAI / ChatGPT | [CHATGPT_SESSION_LOG.md](chatgpt/CHATGPT_SESSION_LOG.md) | فعال؛ ایجاد اولیه |
+| `chatgpt` | OpenAI / ChatGPT | [CHATGPT_SESSION_LOG.md](chatgpt/CHATGPT_SESSION_LOG.md) | فعال؛ لاگ اولیه ثبت و بازخوانی‌شده |
 | `iranian-model-template` | مدل ایرانی؛ نامشخص تا زمان ثبت | [الگوی ایجاد لاگ](LOG_TEMPLATE.md) | الگوی آماده؛ عامل واقعی هنوز معرفی نشده |
 
 ## آخرین همگام‌سازی

@@ -15,7 +15,7 @@
 
 | شناسه عامل | ارائه‌دهنده/مدل | مسیر لاگ | وضعیت |
 |---|---|---|---|
-| `chatgpt` | OpenAI / ChatGPT | [CHATGPT_SESSION_LOG.md](chatgpt/CHATGPT_SESSION_LOG.md) | فعال؛ آخرین نشست همگام‌سازی و آماده‌سازی شمارش مته‌ها، COMMITTED_VERIFIED |
+| `chatgpt` | OpenAI / ChatGPT | [CHATGPT_SESSION_LOG.md](chatgpt/CHATGPT_SESSION_LOG.md) | فعال؛ آخرین رویداد ثبت شمارش مته‌های Locker X (54 عدد) و قاعده دوشیاره بودن، COMMITTED_VERIFIED |
 | `iranian-model-template` | مدل ایرانی؛ نامشخص تا زمان ثبت | [الگوی ایجاد لاگ](LOG_TEMPLATE.md) | الگوی آماده؛ عامل واقعی هنوز معرفی نشده |
 
 ## آخرین همگام‌سازی
@@ -24,6 +24,7 @@
 
 
 ### آخرین وضعیت ChatGPT
-- آخرین رویداد: `EVT-20261213-CHATGPT-003` — همگام‌سازی و آماده‌سازی شمارش مته‌ها.
-- commit ثبت رویداد: `164b75f30fb207b2eb31949ecbddb86d6e301152`؛ اصلاح وضعیت و تأیید نهایی در commit `7d6714dc9b7b26e8d3820c297e1edcdfbfde52d4`.
-- SHA فعلی فایل لاگ پس از بازخوانی: `048426d9cfb10412b56f4dea03c7adf5113b3c22`.
+- آخرین رویداد: `EVT-20261213-CHATGPT-004` — ثبت شمارش 54 مته در Locker X و قاعده عمومی دوشیاره بودن.
+- وضعیت: `COMMITTED_VERIFIED`.
+- commit ثبت رویداد: `31662b052c15a17903a579ce24024a242c579e43`؛ commit ثبت تأیید نهایی: `8593924265f75d35c46c96edd8d8a64cb377bfee`.
+- SHA فعلی فایل لاگ پس از بازخوانی: `a78668c53536b15aec3ca5eea3b32323e4618cbc`.

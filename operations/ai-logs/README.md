@@ -15,9 +15,15 @@
 
 | شناسه عامل | ارائه‌دهنده/مدل | مسیر لاگ | وضعیت |
 |---|---|---|---|
-| `chatgpt` | OpenAI / ChatGPT | [CHATGPT_SESSION_LOG.md](chatgpt/CHATGPT_SESSION_LOG.md) | فعال؛ لاگ اولیه ثبت و بازخوانی‌شده |
+| `chatgpt` | OpenAI / ChatGPT | [CHATGPT_SESSION_LOG.md](chatgpt/CHATGPT_SESSION_LOG.md) | فعال؛ آخرین نشست همگام‌سازی و آماده‌سازی شمارش مته‌ها، COMMITTED_VERIFIED |
 | `iranian-model-template` | مدل ایرانی؛ نامشخص تا زمان ثبت | [الگوی ایجاد لاگ](LOG_TEMPLATE.md) | الگوی آماده؛ عامل واقعی هنوز معرفی نشده |
 
 ## آخرین همگام‌سازی
 - این فهرست در commit اولیه معماری همکاری چندهوش‌مصنوعی ایجاد شده است.
 - هر عامل باید آخرین commit و وضعیت واقعی لاگ خود را پیش از اتکا دوباره بررسی کند.
+
+
+### آخرین وضعیت ChatGPT
+- آخرین رویداد: `EVT-20261213-CHATGPT-003` — همگام‌سازی و آماده‌سازی شمارش مته‌ها.
+- commit ثبت رویداد: `164b75f30fb207b2eb31949ecbddb86d6e301152`؛ اصلاح وضعیت و تأیید نهایی در commit `7d6714dc9b7b26e8d3820c297e1edcdfbfde52d4`.
+- SHA فعلی فایل لاگ پس از بازخوانی: `048426d9cfb10412b56f4dea03c7adf5113b3c22`.

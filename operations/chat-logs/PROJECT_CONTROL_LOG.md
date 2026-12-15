@@ -6,7 +6,7 @@
 - ورودی‌های نگهداری‌شده: 5 از 10
 - مبنای آغاز ممیزی: main `cf455a46c9d94becbaac67b5bb7290a98d1c6239`؛ آخرین وضعیت پس از commitها از GitHub بازخوانی شده است.
 - مرجع مرکزی: `docs/CHAT_MEMORY_AND_CROSS_CHAT_SYNC.md` (CHAT-SYNC-001).
-- وضعیت: PR #5 ادغام‌شده؛ PR #4 باز/Draft/diverged (6 جلو، 187 عقب)؛ PR #1 باز (1 جلو، 482 عقب؛ mergeability نامشخص)؛ Issue #2 و #3 باز.
+- وضعیت: PR #5 ادغام‌شده؛ PR #4 باز/Draft/diverged (6 جلو، 197 عقب)؛ PR #1 باز (1 جلو، 492 عقب؛ mergeability نامشخص)؛ Issue #2 و #3 باز.
 - وضعیت امنیت شاخه: `main protected=false` و ruleset enforcement خاموش.
 - مرجع داده: نقطه کنترل ابتدای `docs/PROJECT_STATUS.md` و `PROJECT_CONTROL/MASTER_OPEN_WORK_BACKLOG.md`؛ داده عملیاتی از دفتر canonical حوزه مربوط.
 - حافظه چت‌ها خودکار sync نمی‌شود؛ GitHub مرجع مشترک و قابل ممیزی است.
@@ -21,7 +21,7 @@
 - منابع canonical بازخوانی‌شده: دفتر شمارش تا بخش 70، کاتالوگ تا بخش 13، گردش تا EVT-20261215-003، سه لاگ موضوعی، SESSION_LOG، لاگ ChatGPT، README، PROJECT_STATUS، backlog، AI_START_HERE، پروتکل آفلاین، چارچوب اتوماسیون/گزارش و registry ورک‌بوک.
 - داده‌های جدید تطبیق‌شده: بخش 68 (130 اینسرت/الماس + یک مته مستقل، با 15 R-type خراب)، بخش 69 (مبنای مجدد کمد آهنی و اقلام مشاهده‌ای اپراتورها)، بخش 70 (227 g ضایعات الماس و صفرشدن دو پالت)؛ گردش تا EVT-20261215-003.
 - وضعیت فایل‌ها: چهار XLSM مجدداً آپلودشده با Git blobهای main byte-for-byte برابرند؛ هیچ‌کدام ویرایش نشدند. Workbook v0.1 در staging و read-back verified است، اما prototype و غیرعملیاتی است.
-- GitHub: PR #5 merged؛ PR #4 باز/Draft با 6 جلو و 187 عقب؛ PR #1 باز با 1 جلو و 482 عقب و mergeability نامشخص؛ Issue #2/#3 باز.
+- GitHub: PR #5 merged؛ PR #4 باز/Draft با 6 جلو و 197 عقب؛ PR #1 باز با 1 جلو و 492 عقب و mergeability نامشخص؛ Issue #2/#3 باز.
 - ریسک حاکمیتی: branch protection غیرفعال و ruleset enforcement خاموش؛ اقدام اصلاحی/فعال‌سازی بدون تأیید مالک انجام نشد.
 - بکاپ قبل از تغییر: `backup/pre-full-sync-2026-12-15` از SHA مبنا.
 - همگام‌سازی اسناد وضعیت، backlog، README، لاگ‌های PC/ST، SESSION_LOG، لاگ ChatGPT و فهرست عامل‌ها انجام شد؛ لاگ گزارش‌گیری بدون ورودی ساختگی باقی ماند.

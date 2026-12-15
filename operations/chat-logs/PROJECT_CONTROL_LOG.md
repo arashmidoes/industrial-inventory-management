@@ -6,7 +6,7 @@
 - ورودی‌های نگهداری‌شده: 5 از 10
 - مبنای آغاز ممیزی: main `cf455a46c9d94becbaac67b5bb7290a98d1c6239`؛ آخرین وضعیت پس از commitها از GitHub بازخوانی شده است.
 - مرجع مرکزی: `docs/CHAT_MEMORY_AND_CROSS_CHAT_SYNC.md` (CHAT-SYNC-001).
-- وضعیت: PR #5 ادغام‌شده؛ PR #4 باز/Draft/diverged (6 جلو، 197 عقب)؛ PR #1 باز (1 جلو، 492 عقب؛ mergeability نامشخص)؛ Issue #2 و #3 باز.
+- وضعیت: PR #5 ادغام‌شده؛ PR #4 باز/Draft/diverged؛ PR #1 باز/diverged و mergeability نامشخص؛ Issue #2 و #3 باز. شمارنده‌های ahead/behind پیش از هر تصمیم باید تازه خوانده شوند.
 - وضعیت امنیت شاخه: `main protected=false` و ruleset enforcement خاموش.
 - مرجع داده: نقطه کنترل ابتدای `docs/PROJECT_STATUS.md` و `PROJECT_CONTROL/MASTER_OPEN_WORK_BACKLOG.md`؛ داده عملیاتی از دفتر canonical حوزه مربوط.
 - حافظه چت‌ها خودکار sync نمی‌شود؛ GitHub مرجع مشترک و قابل ممیزی است.

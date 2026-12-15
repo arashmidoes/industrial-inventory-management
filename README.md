@@ -1,3 +1,7 @@
+> **برای هر هوش مصنوعی جدید:** نقطه ورود اجباری پروژه [AI_START_HERE.md](AI_START_HERE.md) است. فقط لینک Repository را دریافت کردی؟ همان فایل را بخوان و پروتکل بازیابی خودکار را اجرا کن. برای ادامه موقت بدون دسترسی نوشتن GitHub، [پروتکل تداوم آفلاین](docs/AI_OFFLINE_CONTINUITY_PROTOCOL.md) را اجرا کن.
+
+---
+
 # Industrial Company Management System
 
 سامانه جامع مدیریت شرکت صنعتی **نیروفتح**.

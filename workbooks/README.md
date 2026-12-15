@@ -36,30 +36,38 @@
 5. Add controlled entry forms and error-proof workflows. Use VBA only where it materially improves the offline user experience; export VBA source modules as text for GitHub review.
 6. Test the workbook in desktop Microsoft Excel with real operational scenarios before declaring an operational release.
 
-## Versioning
+## Versioning and working-file workflow
 
 - Keep the initial sample workbooks unchanged as historical references.
-- Never overwrite the public sample files with the new system.
-- Every release must have a version number, change log, source/specification, test evidence, and a clearly stated operational status.
+- Every workbook revision receives a unique versioned filename. Never overwrite an earlier binary.
+- The latest verified workbook version is the starting point for every future read, analysis, edit, and update. Do not edit an old local copy when a newer GitHub version exists.
+- For each update: fetch the latest GitHub workbook; inspect its sheets, formulas, styles, validations, named ranges, and VBA/macros where applicable; make the requested change; reopen and validate the resulting file; publish a new version to staging; verify the uploaded bytes and metadata.
+- Preserve existing workbook features unless a requested change explicitly requires modifying them. For macro-enabled workbooks, preserve VBA project content; if macro preservation cannot be guaranteed, stop and disclose the limitation rather than silently stripping macros.
+- Keep a concise change log and record the source version, new version, validation results, file size, and Git commit in the version registry.
+- Staging is for review only. Promotion to releases requires the owner's explicit approval.
 
-## Artifact publication status
+## Retention policy
 
-- The generated workbook is currently delivered as a conversation attachment for immediate review and local use.
-- The current GitHub connector can commit UTF-8 source/specification files, but does not provide a direct binary workbook upload action in this workflow. Therefore the `.xlsx` binary has **not** yet been committed to the public repository.
-- To make the exact binary publicly downloadable from GitHub, upload the attached `NirooFath_Inventory_Control_v0.1.xlsx` through the repository web interface into `workbooks/releases/` and commit it. Do not treat the conversation attachment as a permanent public GitHub release.
+- Retain no more than **10 versioned binary workbook files per workbook artifact** across `workbooks/staging/` and `workbooks/releases/` combined. Count versions, not README or source/specification files.
+- Keep the newest 10 version numbers by semantic version ordering; do not rely on upload timestamps or lexical filename order.
+- Before pruning, verify that the newly uploaded version is readable and passes validation, and that at least one usable version remains.
+- Never delete the only verified copy of the current workbook. If a new version fails validation, retain the previous known-good version and do not prune.
+- When a version is promoted from staging to releases, move/relocate the same version rather than retaining duplicate binaries in both folders.
+- When more than 10 versions exist, remove the oldest excess versioned binaries from the current repository tree and update the registry in the same commit. Git commit history may still retain older binary objects; this policy limits the active downloadable files, not Git's historical storage.
+- Do not delete historical records or unrelated workbook artifacts. Retention is applied independently to each artifact family.
+- Keep at least one current verified version and no more than 10 active version files.
 
-
-## Mandatory versioned publication and public mirror policy
+## Public mirror and storage layout
 
 - Governing policy: [FILE-OPS-001](../docs/FILE_STORAGE_AND_RELEASE_POLICY.md).
-- Every generated workbook gets a unique version and is first published as a separate staging artifact; never overwrite a previous binary.
-- The owner approves promotion from staging to release. Previous releases remain available unless the owner explicitly orders removal.
 - Canonical staging path: `workbooks/staging/`; approved releases: `workbooks/releases/`; build sources: `workbooks/source/`.
-- Google Drive is planned as a public mirror/distribution location, with folder structure `NirooFath-Project/10_Workbooks/{Staging,Releases}`. The actual Drive folder and URL remain pending because the ChatGPT Google Drive connector currently reports DISABLED_BY_ADMIN.
+- Google Drive is optional as a public mirror/distribution location. The actual Drive folder and URL remain pending because the ChatGPT Google Drive connector currently reports DISABLED_BY_ADMIN.
 - Public links may be indexed or read by other AI systems. Do not promise invisibility to any provider.
 
 ## Current registry entry
 
-| Artifact | Version | Status | Intended GitHub path | Public Drive URL | Verification |
-|---|---:|---|---|---|---|
-| NirooFath_Inventory_Control | 0.1 | UPLOAD_BLOCKED | `workbooks/staging/NirooFath_Inventory_Control_v0.1.xlsx` | Pending connector activation and folder creation | Prior conversation attachment was linked, but binary is not present in the current runtime; no GitHub binary upload/read-back occurred. |
+| Artifact | Version | Status | GitHub path | Size | Verification |
+|---|---:|---|---|---:|---|
+| NirooFath_Inventory_Control | 0.1 | STAGED_VERIFIED | `workbooks/staging/NirooFath_Inventory_Control_v0.1.xlsx` | 28,741 bytes | GitHub read-back confirmed; Blob SHA `b7c9ca14325943c32c7fb43e7b8b82f06e3402a4`. Prototype only; not an approved operational release. |
+
+See [WORKBOOK_VERSION_RETENTION.md](../docs/WORKBOOK_VERSION_RETENTION.md) for the version lifecycle, update procedure, validation gates, and 10-version retention controls.

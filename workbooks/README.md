@@ -47,3 +47,19 @@
 - The generated workbook is currently delivered as a conversation attachment for immediate review and local use.
 - The current GitHub connector can commit UTF-8 source/specification files, but does not provide a direct binary workbook upload action in this workflow. Therefore the `.xlsx` binary has **not** yet been committed to the public repository.
 - To make the exact binary publicly downloadable from GitHub, upload the attached `NirooFath_Inventory_Control_v0.1.xlsx` through the repository web interface into `workbooks/releases/` and commit it. Do not treat the conversation attachment as a permanent public GitHub release.
+
+
+## Mandatory versioned publication and public mirror policy
+
+- Governing policy: [FILE-OPS-001](../docs/FILE_STORAGE_AND_RELEASE_POLICY.md).
+- Every generated workbook gets a unique version and is first published as a separate staging artifact; never overwrite a previous binary.
+- The owner approves promotion from staging to release. Previous releases remain available unless the owner explicitly orders removal.
+- Canonical staging path: `workbooks/staging/`; approved releases: `workbooks/releases/`; build sources: `workbooks/source/`.
+- Google Drive is planned as a public mirror/distribution location, with folder structure `NirooFath-Project/10_Workbooks/{Staging,Releases}`. The actual Drive folder and URL remain pending because the ChatGPT Google Drive connector currently reports DISABLED_BY_ADMIN.
+- Public links may be indexed or read by other AI systems. Do not promise invisibility to any provider.
+
+## Current registry entry
+
+| Artifact | Version | Status | Intended GitHub path | Public Drive URL | Verification |
+|---|---:|---|---|---|---|
+| NirooFath_Inventory_Control | 0.1 | UPLOAD_BLOCKED | `workbooks/staging/NirooFath_Inventory_Control_v0.1.xlsx` | Pending connector activation and folder creation | Prior conversation attachment was linked, but binary is not present in the current runtime; no GitHub binary upload/read-back occurred. |

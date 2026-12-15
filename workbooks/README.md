@@ -41,3 +41,9 @@
 - Keep the initial sample workbooks unchanged as historical references.
 - Never overwrite the public sample files with the new system.
 - Every release must have a version number, change log, source/specification, test evidence, and a clearly stated operational status.
+
+## Artifact publication status
+
+- The generated workbook is currently delivered as a conversation attachment for immediate review and local use.
+- The current GitHub connector can commit UTF-8 source/specification files, but does not provide a direct binary workbook upload action in this workflow. Therefore the `.xlsx` binary has **not** yet been committed to the public repository.
+- To make the exact binary publicly downloadable from GitHub, upload the attached `NirooFath_Inventory_Control_v0.1.xlsx` through the repository web interface into `workbooks/releases/` and commit it. Do not treat the conversation attachment as a permanent public GitHub release.

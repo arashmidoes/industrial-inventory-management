@@ -49,15 +49,15 @@
 
 ### GOV — GitHub و تداوم
 - [ ] اجرای آزمون واقعی فقط با لینک Repository روی یک هوش مصنوعی مستقل و ثبت PASS/PARTIAL/FAIL.
-- [ ] تصمیم مالک درباره PR #1 Examples؛ شاخه آن 1 commit جلو و 492 عقب است و mergeability نامشخص گزارش شده.
-- [ ] PR #4: 6 commit ahead و 197 commit behind؛ فقط انتقال گزینشی patchهای مفید پس از بازبینی، نه merge مستقیم.
+- [ ] تصمیم مالک درباره PR #1 Examples؛ شاخه diverged و mergeability نامشخص است؛ پیش از تصمیم، compare تازه لازم است.
+- [ ] PR #4: باز/Draft/diverged؛ فقط انتقال گزینشی patchهای مفید پس از بازبینی، نه merge مستقیم؛ compare تازه پیش از اقدام لازم است.
 - [ ] فعال‌سازی حفاظت واقعی main و ruleset؛ وضعیت فعلی protected=false و enforcement=disabled است.
 - [ ] بررسی سیاست بکاپ قابل بازیابی و اجرای آزمون restore واقعی.
 - [ ] ادامه همگام‌سازی README و اسناد تاریخی در صورت کشف تعارض جدید.
 
 ## وضعیت GitHub در زمان این ممیزی
 - main در آغاز: `cf455a46c9d94becbaac67b5bb7290a98d1c6239`; backup پیش از تغییر: `backup/pre-full-sync-2026-12-15`.
-- PR #5 ادغام‌شده؛ PR #4 باز/Draft/diverged (6 جلو، 197 عقب)؛ PR #1 باز؛ Issue #2 و #3 باز.
+- PR #5 ادغام‌شده؛ PR #4 باز/Draft/diverged؛ PR #1 باز و diverged؛ Issue #2 و #3 باز.
 - Repository public؛ branch protection و ruleset enforcement غیرفعال.
 - محصول Excel/VBA نهایی و عملیاتی هنوز وجود ندارد؛ prototype v0.1 در staging است.
 

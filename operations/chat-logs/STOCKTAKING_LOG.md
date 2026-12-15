@@ -7,6 +7,7 @@
 - مرجع داده: `operations/inventory-count/TOOL_STOCKTAKE_TEMPORARY_LEDGER_2026-12.md`؛ آخرین بخش ثبت‌شده 67.
 - کاتالوگ مرجع موقت: `operations/inventory-count/TOOL_PRODUCT_CATALOG_TEMPORARY_2026-12.md`؛ آخرین بخش ثبت‌شده 13.
 - اعداد جاری این لاگ فقط خلاصه‌اند؛ برای هر ثبت جدید آخرین main و دفتر canonical را بازخوانی کن. دامنه‌های مستقل را جمع نکن.
+- **قاعده همگام‌سازی فوری:** پس از هر بسته تأییدشده، همان نوبت `docs/STOCKTAKING_IMMEDIATE_SYNC_PROTOCOL.md` را اجرا کن؛ دفتر canonical مربوط و این لاگ را در یک commit ثبت و از GitHub بازخوانی کن. در صورت قطع اتصال، رسید کامل `LOCAL_PENDING` بده و ثبت مرکزی را ادعا نکن.
 
 ## ورودی‌های اخیر (حداکثر 10 مورد)
 

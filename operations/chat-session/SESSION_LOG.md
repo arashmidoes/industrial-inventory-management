@@ -706,3 +706,14 @@
 - پس از نهایی‌شدن main در `ce7c404a94020193edc49d92e12b57e558641758`، PR #4 دوباره با main مقایسه شد.
 - نتیجه: شاخه `work/excel-system-update-2026-12-12` diverged است؛ 6 commit ahead و 80 commit behind.
 - PR #4 Draft و باز باقی مانده و نباید مستقیم ادغام شود. اگر لازم باشد، تغییرات ارزشمند آن باید گزینشی و با تطبیق روی main جدید منتقل شوند.
+
+## 2026-12-15 — استقرار نقطه ورود مستقل از هوش مصنوعی
+
+- مخزن `arashmidoes/industrial-inventory-management` از طریق GitHub بررسی شد؛ visibility برابر `public` و شاخه مرجع `main` است.
+- نقطه ورود عمومی `AI_START_HERE.md` و پروتکل `docs/AI_OFFLINE_CONTINUITY_PROTOCOL.md` ایجاد و از README پیوند داده شدند.
+- هدف: هر عامل جدید با دریافت لینک، اسناد مرکزی و وضعیت را بازیابی کند؛ در نبود امکان نوشتن GitHub، تغییرات را با وضعیت LOCAL_PENDING و بسته انتقال ساختاریافته نگه دارد.
+- backup branch: `backup/pre-ai-continuity-setup-2026-12-15`.
+- آخرین main پس از تغییرات و بازخوانی: `c520bced9d61b461216eb650c818390087990cfb`.
+- جزئیات و شناسه رویداد: `EVT-20261215-CHATGPT-003` در لاگ اختصاصی ChatGPT.
+- هیچ داده عملیاتی یا فایل XLSM تغییر نکرد.
+- نقطه ادامه: بازبینی و همگام‌سازی وضعیت فعلی `docs/PROJECT_STATUS.md` و به‌روزرسانی شاخص‌های قدیمی README با حفظ سوابق تاریخی؛ سپس آزمون handoff با یک عامل مستقل.

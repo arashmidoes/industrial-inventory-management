@@ -1,3 +1,9 @@
+> **آخرین نقطه کنترل — 2026-12-15:** آخرین ممیزی مخزن، شمارش مته Locker X را 187، شمارش مستقل اینسرت‌های کل کارگاه را 37 و ثبت SSMT در Locker X را 2 قلم نشان می‌دهد. جزئیات و مرزبندی دامنه‌ها در [PROJECT_STATUS](docs/PROJECT_STATUS.md) و دفترهای canonical است؛ اعداد را با هم جمع نکنید. PR #5 ادغام شده؛ PR #4 باز و 125 commit عقب/متفرق است؛ PR #1 باز؛ Issueهای #2 و #3 باز هستند. آخرین SHA این checkpoint پیش از همگام‌سازی مستندات: `6493b0ebe88a50ed2cebd3785aa961505044721a`.
+
+> **برای هر هوش مصنوعی جدید:** نقطه ورود اجباری [AI_START_HERE.md](AI_START_HERE.md) است. آزمون بازیابی مستقل در [AI_HANDOFF_ACCEPTANCE_TEST.md](docs/AI_HANDOFF_ACCEPTANCE_TEST.md) و پروتکل ادامه موقت در [AI_OFFLINE_CONTINUITY_PROTOCOL.md](docs/AI_OFFLINE_CONTINUITY_PROTOCOL.md) قرار دارد.
+
+---
+
 > **برای هر هوش مصنوعی جدید:** نقطه ورود اجباری پروژه [AI_START_HERE.md](AI_START_HERE.md) است. فقط لینک Repository را دریافت کردی؟ همان فایل را بخوان و پروتکل بازیابی خودکار را اجرا کن. برای ادامه موقت بدون دسترسی نوشتن GitHub، [پروتکل تداوم آفلاین](docs/AI_OFFLINE_CONTINUITY_PROTOCOL.md) را اجرا کن.
 
 ---

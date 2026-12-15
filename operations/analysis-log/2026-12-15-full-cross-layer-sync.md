@@ -39,8 +39,8 @@
 
 ## وضعیت GitHub
 - PR #5 merged؛ merge commit `c32feaa78ca85b02cb0ff3d5a6654c9f6099c188`.
-- PR #4 open/Draft؛ head شش commit جلو و 187 commit عقب main؛ merge مستقیم توصیه نمی‌شود.
-- PR #1 open؛ head یک commit جلو و 482 commit عقب main؛ GitHub API mergeability را نامشخص گزارش کرد.
+- PR #4 open/Draft؛ head شش commit جلو و 197 commit عقب main؛ merge مستقیم توصیه نمی‌شود.
+- PR #1 open؛ head یک commit جلو و 492 commit عقب main؛ GitHub API mergeability را نامشخص گزارش کرد.
 - Issue #2 و #3 باز هستند.
 - `main protected=false`؛ ruleset `Protect main` دارای `enforcement=disabled`. این ریسک ثبت شد؛ حفاظت مخزن بدون تصمیم مالک تغییر داده نشد.
 - Repository public است؛ فایل‌ها و داده‌های داخل آن عمومی‌اند.

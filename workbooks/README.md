@@ -1,73 +1,56 @@
 # Workbook Development — NirooFath Inventory Control
 
 ## Public and offline-first policy
+- GitHub is the source of truth for workbook specifications, build source, tests and versions.
+- The workbook runs locally in desktop Excel without ChatGPT, AI or permanent internet.
+- GitHub is not a live multi-user database. Use one local copy at a time and keep dated backups.
+- Legacy sample workbooks remain untouched; new versions are generated from version-controlled source.
 
-- GitHub repository `arashmidoes/industrial-inventory-management` is the public source of truth for workbook specifications, source code, change history, and version decisions.
-- No private Google Drive or private cloud storage is required for the core workflow.
-- The operational workbook is designed to work locally in desktop Excel without ChatGPT, an AI service, or a permanent internet connection.
-- When internet is available, users can download public releases from GitHub and reconcile versioned changes. GitHub itself is not a live multi-user database.
-- A local working copy and dated backups are required for offline operation. Avoid simultaneous editing of multiple copies; reconcile changes before replacing the public release.
+## Current staging artifact
+- Artifact: `NirooFath_Inventory_Control_v0.2.0.xlsx`
+- Version: `0.2.0`
+- Status: `UPLOAD_BLOCKED` — locally generated and tested; binary not yet present in GitHub.
+- Generated: 2026-12-19
+- Sheets: 9 Persian RTL sheets — راهنما، داشبورد، کاتالوگ، موجودی فعلی، گردش انبار، اشخاص و دستگاه‌ها، مکان‌ها، فهرست‌ها، گزارش ماهانه.
+- Capacity: 300 catalog rows and 1,000 movement rows.
+- Automated checks: 7,913 formulas, 5 tables, 7 data-validation rules; no cached formula errors after LibreOffice recalculation.
+- Demo scenarios: 12 opening consumables minus 2 issues = 10; one durable tool transferred from central storage to operator while company total remains 1; 8 demo inserts remain in central storage.
+- Data: synthetic `DEMO` only. No real operational inventory was migrated.
+- File size: 204,592 bytes; local SHA-256 `c83b7ddb6f34bbc65b936eb0f39ff397cb88960ceeec29f5355d94313b5d84ee`.
+- Intended GitHub path: `workbooks/staging/NirooFath_Inventory_Control_v0.2.0.xlsx`. This path is not yet populated; do not mark as uploaded until binary read-back is verified.
 
-## Current artifact
+## Implemented
+- Persian RTL guide and management dashboard.
+- Product catalog with stable ID, category, lifecycle class, unit, brand, manufacturer code, technical description and minimum stock.
+- Single movement ledger for opening balance, receipt, transfer, durable-tool handover, consumable issue, return, loan out/back, sharpening out/back, scrap/recycle and adjustments.
+- Formula-driven balances by location; only confirmed events affect stock. Durable handovers and loans move quantity between locations rather than reducing company-owned total.
+- Dropdown validation and row checks for duplicate event IDs, unknown products, invalid quantities and missing locations.
+- Monthly movement report driven by real Excel dates; Jalali date is retained as a separate exact text field.
 
-- Artifact: `NirooFath_Inventory_Control_v0.1.xlsx`
-- Version: 0.1 (initial prototype)
-- Status: `PROTOTYPE_NOT_OPERATIONAL_BASELINE`
-- Generated: 2026-12-15
-- Workbook has eight sheets: Dashboard, Catalog & Stock, Operations, Stocktake Baseline, Guide, People, Locations, and Controlled Lists.
-- It contains 19 structured rows from the 49-piece operator essential-tools baseline, 10 traceable circulation events, and separate scope-labeled summary figures from the December stocktake.
+## Boundaries and pending work
+- v0.2.0 is a staging prototype, not an approved operational release.
+- Partial returns, loan due dates/settlement, cross-quarter refresh, diameter-based regrind reconciliation, role permissions, protected forms, barcode workflows and a complete Persian-calendar reporting engine remain open.
+- File type is `.xlsx`; it contains no VBA/macros. Current offline automation is implemented with formulas, tables, dropdowns and conditional formatting. Python source generates the workbook; users do not need Python to use it.
+- Automated structure and formula-result tests passed using openpyxl and LibreOffice Calc. Microsoft Excel behavioral acceptance has not been performed.
+- Remove synthetic DEMO rows only in an owner-reviewed working copy before live adoption.
 
-## Important boundaries
+## Build and tests
+- Build source: `workbooks/source/build_workbook.py`
+- Test: `workbooks/source/tests/test_workbook.py`
+- Build instructions: `workbooks/source/README.md`
+- Changelog: `workbooks/CHANGELOG.md`
 
-- The workbook is a first usable design prototype, not yet the complete company-wide inventory baseline.
-- Temporary `TMP-OP-...` identifiers are workbook row identifiers, not approved permanent asset/product IDs.
-- The summary figures in Stocktake Baseline are separate scopes. They must not be added together as a company-wide total.
-- Historical movements with unresolved product identity are retained in the event log but intentionally not linked to catalog IDs and do not alter calculated item balances.
-- The current calculated balance formula is intentionally limited to opening quantity plus confirmed receipts/positive adjustments minus confirmed consumption, scrap/recycling, and negative adjustments. Transfers and operator handovers do not reduce total company-owned quantity.
-- This version does not yet provide full location-level balances, a Persian-calendar reporting engine, protected transaction forms, barcode support, role-based permissions, or audited VBA workflows.
-- Excel formula strings and workbook structure were checked by reopening the generated file with a workbook library. Microsoft Excel calculation, macro execution, and end-user acceptance testing have not yet been performed.
+## Version lifecycle
+- Staging is for owner review only. Promotion to `workbooks/releases/` requires explicit owner approval.
+- Every version has a unique filename; no prior version or legacy sample is overwritten.
+- Binary upload and read-back must be verified before registry status changes to `STAGED_VERIFIED`.
+- Keep no more than 10 active versioned binaries per workbook artifact across staging/releases. Never prune the only verified copy.
+- Public repository content may be indexed; do not add secrets or unapproved sensitive operational data.
 
-## Next development stages
-
-1. Complete canonical item catalog and baseline quantities for each independent inventory domain and location.
-2. Resolve ambiguous product matches and migrate only owner-confirmed data.
-3. Add location-level stock balances, operator custody views, consumable/regrind/recycle reconciliation, and independent workshop scopes.
-4. Add Persian calendar reporting and clear monthly management reports.
-5. Add controlled entry forms and error-proof workflows. Use VBA only where it materially improves the offline user experience; export VBA source modules as text for GitHub review.
-6. Test the workbook in desktop Microsoft Excel with real operational scenarios before declaring an operational release.
-
-## Versioning and working-file workflow
-
-- Keep the initial sample workbooks unchanged as historical references.
-- Every workbook revision receives a unique versioned filename. Never overwrite an earlier binary.
-- The latest verified workbook version is the starting point for every future read, analysis, edit, and update. Do not edit an old local copy when a newer GitHub version exists.
-- For each update: fetch the latest GitHub workbook; inspect its sheets, formulas, styles, validations, named ranges, and VBA/macros where applicable; make the requested change; reopen and validate the resulting file; publish a new version to staging; verify the uploaded bytes and metadata.
-- Preserve existing workbook features unless a requested change explicitly requires modifying them. For macro-enabled workbooks, preserve VBA project content; if macro preservation cannot be guaranteed, stop and disclose the limitation rather than silently stripping macros.
-- Keep a concise change log and record the source version, new version, validation results, file size, and Git commit in the version registry.
-- Staging is for review only. Promotion to releases requires the owner's explicit approval.
-
-## Retention policy
-
-- Retain no more than **10 versioned binary workbook files per workbook artifact** across `workbooks/staging/` and `workbooks/releases/` combined. Count versions, not README or source/specification files.
-- Keep the newest 10 version numbers by semantic version ordering; do not rely on upload timestamps or lexical filename order.
-- Before pruning, verify that the newly uploaded version is readable and passes validation, and that at least one usable version remains.
-- Never delete the only verified copy of the current workbook. If a new version fails validation, retain the previous known-good version and do not prune.
-- When a version is promoted from staging to releases, move/relocate the same version rather than retaining duplicate binaries in both folders.
-- When more than 10 versions exist, remove the oldest excess versioned binaries from the current repository tree and update the registry in the same commit. Git commit history may still retain older binary objects; this policy limits the active downloadable files, not Git's historical storage.
-- Do not delete historical records or unrelated workbook artifacts. Retention is applied independently to each artifact family.
-- Keep at least one current verified version and no more than 10 active version files.
-
-## Public mirror and storage layout
-
-- Governing policy: [FILE-OPS-001](../docs/FILE_STORAGE_AND_RELEASE_POLICY.md).
-- Canonical staging path: `workbooks/staging/`; approved releases: `workbooks/releases/`; build sources: `workbooks/source/`.
-- Google Drive is optional as a public mirror/distribution location. The actual Drive folder and URL remain pending because the ChatGPT Google Drive connector currently reports DISABLED_BY_ADMIN.
-- Public links may be indexed or read by other AI systems. Do not promise invisibility to any provider.
-
-## Current registry entry
-
+## Registry
 | Artifact | Version | Status | GitHub path | Size | Verification |
 |---|---:|---|---|---:|---|
-| NirooFath_Inventory_Control | 0.1 | STAGED_VERIFIED | `workbooks/staging/NirooFath_Inventory_Control_v0.1.xlsx` | 28,741 bytes | GitHub read-back confirmed; Blob SHA `b7c9ca14325943c32c7fb43e7b8b82f06e3402a4`. Prototype only; not an approved operational release. |
+| NirooFath_Inventory_Control | 0.2.0 | UPLOAD_BLOCKED | `workbooks/staging/NirooFath_Inventory_Control_v0.2.0.xlsx` (intended; not yet present) | 204,592 bytes | Local build + LibreOffice formula recalculation + automated tests passed; local SHA-256 `c83b7ddb6f34bbc65b936eb0f39ff397cb88960ceeec29f5355d94313b5d84ee`; GitHub binary read-back unavailable. |
+| NirooFath_Inventory_Control | 0.1 | STAGED_VERIFIED | `workbooks/staging/NirooFath_Inventory_Control_v0.1.xlsx` | 28,741 bytes | Historical prototype; GitHub read-back confirmed; Blob SHA `b7c9ca14325943c32c7fb43e7b8b82f06e3402a4`. |
 
-See [WORKBOOK_VERSION_RETENTION.md](../docs/WORKBOOK_VERSION_RETENTION.md) for the version lifecycle, update procedure, validation gates, and 10-version retention controls.
+Governing policies: `docs/FILE_STORAGE_AND_RELEASE_POLICY.md` and `docs/WORKBOOK_VERSION_RETENTION.md`.

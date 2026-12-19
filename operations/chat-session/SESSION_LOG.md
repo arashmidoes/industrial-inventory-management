@@ -793,3 +793,14 @@
 - اگر timestamp پیام در metadata قابل دسترسی نباشد، ساعت جاری پاسخ دستیار جایگزین نمی‌شود؛ زمان نامعلوم حفظ می‌شود و در صورت ضرورت سؤال می‌شود.
 - مراجع به‌روزشده: MASTER_PROJECT/DATA_AND_CODING_STANDARDS.md، docs/INVENTORY_OPERATING_MODEL.md و docs/STOCKTAKING_IMMEDIATE_SYNC_PROTOCOL.md.
 - رویداد EVT-20261219-002 بدون ساعت باقی می‌ماند؛ timestamp معتبر پیام قبلی برای آن در این نشست قابل بازیابی نبود و این قاعده پس از ثبت آن رویداد اعلام شد. هیچ زمان تاریخی حدس زده یا بازنویسی نشد.
+
+
+## Dropbox public mirror and independent AI connectivity test — 2026-12-19
+
+- مالک راه‌اندازی کامل تبادل فایل با عامل‌های مستقل را تأیید کرد.
+- Dropbox public folder verified metadata: audience=public, view-only, download enabled. URL: https://www.dropbox.com/scl/fo/deb7am989iucy4rdr21a2/ALHFVsjrdAcLbXfGTkiAARk?rlkey=kiz8tnmsj0g9zr153y6o3boy5&dl=0. Anonymous/independent-network download test remains pending.
+- Upload-only File Request active: https://www.dropbox.com/request/y48hbe8a3fu9g6jgd1g6 ; destination /NirooFath-Project/40_AI_EXCHANGE/INBOX; no expiry; manually closed only.
+- AI agent instruction and connectivity test guide uploaded to /NirooFath-Project/00_Project_Docs/AI_AGENT_START_HERE_FA.md; 7,587 bytes; Dropbox upload completed.
+- Guide instructs external AI to verify public-folder reading, inspect folder tree, read GitHub main and capture SHA, create a small Markdown test file, upload through File Request, and report exact evidence and failures.
+- PR #7 merged to main at d433233167c8c6c6a03c7e8fda2ab96ce24300de. PR #6 contains stale setup claims and diverged after PR #7; do not merge. A corrected replacement branch is being prepared.
+- Automation prompts updated to monitor INBOX and quarantine/validate untrusted submissions while requiring owner approval before canonical changes. Both automations remain enabled and their schedules are unchanged.

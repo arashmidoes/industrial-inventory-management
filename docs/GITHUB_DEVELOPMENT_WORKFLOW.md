@@ -1,3 +1,5 @@
+> **وضعیت جاری — 2026-12-19:** Repository عمومی است؛ شاخه main با protected=false و ruleset «Protect main» با enforcement=disabled گزارش شده‌اند. PR #4 باز/Draft، PR #1 باز و Issueهای #2/#3 باز هستند. این وضعیت جاری بر توضیحات تاریخی پایین‌تر تقدم دارد.
+
 # گردش‌کار توسعه و برنامه‌ریزی پروژه در GitHub
 
 ## هدف

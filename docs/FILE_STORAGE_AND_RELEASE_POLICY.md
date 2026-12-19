@@ -23,12 +23,13 @@
 - نام فایل باید شامل محصول و نسخه باشد؛ نمونه: `NirooFath_Inventory_Control_v0.2.0.xlsx`.
 - نسخه قبلی overwrite یا حذف نمی‌شود؛ هر نسخه در مسیر مستقل می‌ماند.
 
-### Google Drive — مخزن توزیع/آینه عمومی (مشروط به فعال‌شدن اتصال)
-- پوشه ریشه پیشنهادی: `NirooFath-Project/`
-- زیرپوشه‌ها: `00_Project_Docs/`, `10_Workbooks/Staging/`, `10_Workbooks/Releases/`, `20_Exports/`, `90_Archive/`.
-- دسترسی موردنظر مالک: لینک عمومی برای مشاهده/دریافت فایل‌ها. سطح دسترسی باید در تنظیمات خود Drive به‌صورت صریح روی «Anyone with the link» تنظیم و با یک نشست ناشناس آزمایش شود.
-- هیچ لینک یا شناسه Drive تا زمان ساخت واقعی پوشه و تأیید دسترسی نباید جعل یا حدس زده شود. در registry، وضعیت آن باید «در انتظار راه‌اندازی» بماند.
-- Google Drive در اتصال فعلی ChatGPT با وضعیت `DISABLED_BY_ADMIN` و `NOT_AVAILABLE` گزارش شده است؛ بنابراین نصب/اتصال آن از سمت کاربر در حال حاضر در این محیط ممکن نیست. پس از رفع محدودیت مدیر، مالک می‌تواند اتصال را فعال کند.
+### Dropbox — آینه عمومی و توزیع آفلاین (جایگزین Google Drive)
+- پوشه ریشه پیشنهادی: `/NirooFath-Project/`.
+- ساختار و راه‌اندازی عمومی در `docs/PROJECT_PUBLIC_MIRROR_AND_DROPBOX_PROTOCOL.md` تعریف شده است.
+- زیرپوشه‌ها: `00_Project_Docs/`, `10_Workbooks/Staging/`, `10_Workbooks/Releases/`, `20_Exports/`, `30_Offline_Bundles/`, `90_Archive/`.
+- مالک الزام کرده است تمام فایل‌ها و پوشه‌های پروژه در Dropbox عمومی باشند؛ فقط Anyone with the link / view / download، بدون رمز و انقضا مجاز است. لینک خصوصی یا دعوتی ممنوع است.
+- Dropbox connector متصل است؛ اما ابزار اشتراک‌گذاری متصل فقط لینک خصوصی `no_one` می‌سازد و ساخت public link را پشتیبانی نمی‌کند. بنابراین لینک عمومی باید توسط مالک در Dropbox Web ساخته و سپس آزمون شود.
+- تا آن زمان هیچ URL یا شناسه‌ای جعل نمی‌شود و وضعیت `PENDING_OWNER_SETUP` باقی می‌ماند.
 
 ## 3) چرخه انتشار هر فایل Excel
 
@@ -43,7 +44,7 @@
 
 ## 4) قابلیت بارگذاری باینری و وضعیت فعلی
 
-GitHub Contents API که در اتصال فعلی در دسترس است برای فایل‌های متنی UTF-8 طراحی شده و ابزار فعلی، بارگذاری باینری XLSX/XLSM را ارائه نمی‌کند. بنابراین نباید با تبدیل نادرست باینری به متن یا ایجاد فایل pointer، ادعای بارگذاری اکسل کرد. تا زمان فراهم شدن ابزار بارگذاری باینری یا اتصال Drive:
+GitHub Contents API که در اتصال فعلی در دسترس است برای فایل‌های متنی UTF-8 طراحی شده و ابزار فعلی، بارگذاری باینری XLSX/XLSM را ارائه نمی‌کند. بنابراین نباید با تبدیل نادرست باینری به متن یا ایجاد فایل pointer، ادعای بارگذاری اکسل کرد. تا زمان فراهم شدن ابزار بارگذاری باینری یا مسیر عمومی Dropbox تأییدشده:
 - فایل محلی/خروجی باید به مالک تحویل داده شود؛
 - وضعیت انتشار باینری `UPLOAD_BLOCKED` ثبت شود؛
 - مسیر و نام مقصد پیشنهادی مشخص باشد؛
@@ -61,7 +62,7 @@ GitHub Contents API که در اتصال فعلی در دسترس است برا�
 - نام و نسخه
 - وضعیت: STAGING / APPROVED / ARCHIVED / UPLOAD_BLOCKED
 - مسیر GitHub و URL واقعی
-- URL عمومی Drive (در صورت وجود)
+- URL عمومی Dropbox (در صورت وجود)
 - تاریخ ساخت و انتشار
 - SHA commit یا شناسه فایل
 - نتیجه آزمون و محدودیت‌ها
@@ -70,5 +71,13 @@ GitHub Contents API که در اتصال فعلی در دسترس است برا�
 ## 7) وضعیت ثبت‌شده در زمان ایجاد سند
 
 - Repository: https://github.com/arashmidoes/industrial-inventory-management
-- Google Drive: اتصال ChatGPT توسط مدیر غیرفعال است؛ پوشه عمومی و لینک واقعی هنوز ثبت نشده.
+- Dropbox: connector متصل است؛ پوشه پروژه و لینک عمومی هنوز ساخته/تأیید نشده‌اند. ابزار MCP لینک عمومی نمی‌سازد؛ به اقدام مالک در Dropbox Web نیاز است.
 - `NirooFath_Inventory_Control_v0.1.xlsx`: قبلاً در گفتگو به‌عنوان فایل تولیدشده معرفی شده، اما در اجرای فعلی ابزار، فایل باینری در مسیر کاری در دسترس نیست و اتصال فعلی GitHub نیز بارگذاری باینری را پشتیبانی نمی‌کند. بنابراین انتشار GitHub آن تأیید نشده و نباید به‌عنوان منتشرشده معرفی شود.
+
+
+## Dropbox public mirror and AI intake — verified 2026-12-19
+- GitHub main remains canonical; Dropbox is the public distribution/offline mirror.
+- Public root (view/download): https://www.dropbox.com/scl/fo/deb7am989iucy4rdr21a2/ALHFVsjrdAcLbXfGTkiAARk?rlkey=kiz8tnmsj0g9zr153y6o3boy5&dl=0 ; verified metadata audience=public, view-only, download enabled. Anonymous download test pending.
+- Upload-only File Request: https://www.dropbox.com/request/y48hbe8a3fu9g6jgd1g6 ; destination /NirooFath-Project/40_AI_EXCHANGE/INBOX ; open without expiry until manually closed.
+- External agent instructions: /NirooFath-Project/00_Project_Docs/AI_AGENT_START_HERE_FA.md ; verify GitHub main SHA and actual Dropbox upload receipt.
+- Never create private/no_one/team links. Never treat an uploaded file as accepted data; validate, quarantine, hash and compare first. Owner approval is required before canonical changes.

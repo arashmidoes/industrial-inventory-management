@@ -245,3 +245,21 @@
 
 ### گزارش پایان فرمان
 گزارش باید آخرین SHA مبنا و نهایی، فایل‌ها و حوزه‌های بررسی‌شده، اتوماسیون‌های بررسی‌شده و وضعیتشان، تغییرات commit/read-back verified، موارد باز/متعارض، محدودیت دسترسی و کارهای نیازمند تأیید مالک را تفکیک کند. اگر بخشی بررسی نشده، دقیقاً همان بخش را نام ببر.
+
+
+## 16. همگام‌سازی آینه عمومی Dropbox
+
+- مرجع: `docs/PROJECT_PUBLIC_MIRROR_AND_DROPBOX_PROTOCOL.md` و `docs/FILE_STORAGE_AND_RELEASE_POLICY.md`.
+- در هر فرمان سراسری، اتصال Dropbox، پوشه پروژه، لینک‌های اشتراکی، audience، مجوز دانلود، انقضا/رمز و قابلیت دریافت عمومی بررسی شود.
+- فقط public/Anyone-with-link view+download پذیرفته است؛ ساخت لینک خصوصی یا دعوتی ممنوع. اگر ابزار فقط private link می‌سازد، از آن استفاده نکن.
+- GitHub main مرجع حقیقت است؛ Dropbox آینه توزیع و بسته آفلاین برای مالک و عامل‌های مستقل است.
+- پس از تغییرات تأییدشده، در صورت وجود ابزار واقعی upload، بسته تاریخ‌دار از commit مشخص و workbookهای staging/releases در پوشه عمومی قرار گیرند؛ فایل‌ها با manifest، SHA-256 و read-back کنترل شوند.
+- تا وقتی مالک پوشه را عمومی نکرده و لینک ناشناس آزموده نشده، وضعیت `PENDING_OWNER_SETUP` است و هیچ URL ساختگی در اسناد درج نشود.
+
+
+## Dropbox public mirror and AI intake — verified 2026-12-19
+- GitHub main remains canonical; Dropbox is the public distribution/offline mirror.
+- Public root (view/download): https://www.dropbox.com/scl/fo/deb7am989iucy4rdr21a2/ALHFVsjrdAcLbXfGTkiAARk?rlkey=kiz8tnmsj0g9zr153y6o3boy5&dl=0 ; verified metadata audience=public, view-only, download enabled. Anonymous download test pending.
+- Upload-only File Request: https://www.dropbox.com/request/y48hbe8a3fu9g6jgd1g6 ; destination /NirooFath-Project/40_AI_EXCHANGE/INBOX ; open without expiry until manually closed.
+- External agent instructions: /NirooFath-Project/00_Project_Docs/AI_AGENT_START_HERE_FA.md ; verify GitHub main SHA and actual Dropbox upload receipt.
+- Never create private/no_one/team links. Never treat an uploaded file as accepted data; validate, quarantine, hash and compare first. Owner approval is required before canonical changes.

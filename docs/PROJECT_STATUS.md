@@ -9,17 +9,6 @@
 
 ---
 
-# به‌روزرسانی زیرساخت و دسترسی عمومی — 2026-12-19
-
-- Dropbox connector در ChatGPT متصل و احراز هویت شده است؛ اما ریشه Dropbox در فهرست فعلی خالی و shared linkهای موجود صفر است.
-- ابزار create_shared_link در اتصال فعلی فقط audience=`no_one` (خصوصی) می‌سازد و public/Anyone-with-link را پشتیبانی نمی‌کند؛ هیچ لینک خصوصی ایجاد نشده است.
-- تصمیم مالک: Dropbox آینه عمومی فایل‌ها و بسته‌های آفلاین پروژه باشد؛ GitHub مرجع حقیقت، نسخه‌بندی و تاریخچه باقی بماند. هیچ پوشه/فایل خصوصی یا لینک دعوتی برای پروژه مجاز نیست.
-- مسیر پیشنهادی: `/NirooFath-Project/` با زیرپوشه‌های اسناد، workbook staging/releases، exports، offline bundles و archive.
-- وضعیت راه‌اندازی: `PENDING_OWNER_SETUP`; مالک باید پوشه را در Dropbox Web ایجاد و Anyone with the link / view / download را فعال کند و URL واقعی را برای ثبت و آزمون ناشناس ارسال کند.
-- پروتکل: `docs/PROJECT_PUBLIC_MIRROR_AND_DROPBOX_PROTOCOL.md` (DROPBOX-PUBLIC-MIRROR-001).
-
----
-
 # به‌روزرسانی اجرایی — 2026-12-19
 
 - درخواست جدید مالک: ساخت و آزمون یک نسخه Excel قابل فهم‌تر و برنامه‌پذیرتر، با امکان مدیریت آفلاین بدون AI، و تلاش برای انتشار در GitHub.

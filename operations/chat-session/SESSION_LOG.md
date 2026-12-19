@@ -804,3 +804,15 @@
 - Guide instructs external AI to verify public-folder reading, inspect folder tree, read GitHub main and capture SHA, create a small Markdown test file, upload through File Request, and report exact evidence and failures.
 - PR #7 merged to main at d433233167c8c6c6a03c7e8fda2ab96ce24300de. PR #6 contains stale setup claims and diverged after PR #7; do not merge. A corrected replacement branch is being prepared.
 - Automation prompts updated to monitor INBOX and quarantine/validate untrusted submissions while requiring owner approval before canonical changes. Both automations remain enabled and their schedules are unchanged.
+
+
+## SESSION-UPDATE — 2026-12-19 — ممیزی گزارش عامل مستقل و وضعیت زیرساخت
+
+- مبنای ممیزی: GitHub main `97a41b4d1b72fda54d6e819fa15757b977b03c6a`.
+- گزارش دوم عامل مستقل در وضعیت Dropbox، شمارش تا بخش 70، کاتالوگ تا بخش 14 و گردش تا EVT-20261219-005 با اسناد پروژه سازگار بود؛ ادعای «مغایرت‌های جزئی» بدون شناسه/شواهد، تعارض تأییدشده نیست.
+- GitHub API: main `protected=false`؛ Ruleset `Protect main` با enforcement=disabled. جزئیات endpoint branch protection به دلیل 403 اتصال در دسترس نبود. وضعیت عملی حفاظت غیرفعال است.
+- PRهای باز #1 و #4؛ Issueهای باز #2 و #3؛ بدون تغییر.
+- دو اتوماسیون موجود enabled/active؛ زمان‌بندی حفظ شد.
+- Dropbox shared links: لینک public/view/download فعال و یک لینک قدیمی no_one/edit موجود؛ لغو لینک قدیمی فقط از Dropbox Web توسط مالک ممکن است. INBOX خالی؛ anonymous test همچنان NOT_TESTED.
+- هیچ موجودی، رویداد عملیاتی، فایل Excel یا release تغییر نکرد.
+- محدودیت: همه تاریخچه چت‌ها و پیوست‌های پروژه در این نشست قابل دسترسی نبود.

@@ -263,3 +263,11 @@
 - Upload-only File Request: https://www.dropbox.com/request/y48hbe8a3fu9g6jgd1g6 ; destination /NirooFath-Project/40_AI_EXCHANGE/INBOX ; open without expiry until manually closed.
 - External agent instructions: /NirooFath-Project/00_Project_Docs/AI_AGENT_START_HERE_FA.md ; verify GitHub main SHA and actual Dropbox upload receipt.
 - Never create private/no_one/team links. Never treat an uploaded file as accepted data; validate, quarantine, hash and compare first. Owner approval is required before canonical changes.
+
+
+### قاعده تکمیلی کد کوتاه و اصلاح مورد تأیید مالک — 2026-12-19
+- پیش از هر ثبت، کد/نام کامل یا بخشی از آن را در کاتالوگ canonical و استاندارد تخصصی همان خانواده جست‌وجو کن؛ این الزام برای ابزارهای برشی، مته، اینسرت، هولدر/ابزارگیر، کولت، پیچ کولت و همه اقلام کاتالوگی یکسان است.
+- اگر بخش کوتاه کد فقط به یک شناسنامه موجود و بدون تعارض می‌رسد، همان شناسه و مشخصات معتبر کاتالوگ را استفاده کن؛ از مالک نخواه کاتالوگ را برایت جست‌وجو کند و رکورد تکراری نساز.
+- اگر کد با شناسنامه تعارض دارد، ابتدا توقف کن و فقط سؤال لازم را بپرس. اگر مالک صریحاً اصلاح/اشتباه تایپی را تأیید کرد، به شناسنامه مورد تأیید متصل کن؛ متن خام اولیه و اصلاح مالک را در منشأ نگه دار.
+- مرحله/زاویه/لبه قابل استفاده ویژگی چرخه همان محصول است، نه product_id جدا. breakdown مرحله و اپراتور حفظ شود و تعداد/وزن در سطح product_id تجمیع گردد.
+- وزن محاسباتی موجودی را از وزن واقعی پالت ضایعات/بازیافت جدا نگه دار.

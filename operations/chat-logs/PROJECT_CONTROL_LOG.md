@@ -108,3 +108,13 @@
 - نیازمند اقدام مالک: ساخت پوشه و لینک Anyone with the link / view / download بدون رمز و انقضا در Dropbox Web؛ سپس ارسال URL برای آزمون ناشناس و ثبت در اسناد و اتوماسیون‌ها.
 - وضعیت: PENDING_OWNER_SETUP / PUBLIC_LINK_BLOCKED؛ هنوز upload یا انتشار Dropbox انجام نشده است.
 - XREF: DROPBOX-PUBLIC-MIRROR-001.
+
+
+### PC-009 — اتصال Dropbox و طراحی آینه عمومی پروژه
+- تاریخ: 2026-12-19 (Asia/Tehran).
+- Dropbox connector متصل و احراز هویت شد؛ فهرست root خالی و shared links موجود صفر بود.
+- ابزار اشتراک‌گذاری در دسترس فقط لینک خصوصی audience=no_one می‌سازد و public/Anyone-with-link را پشتیبانی نمی‌کند؛ هیچ لینک خصوصی ایجاد نشد.
+- تصمیم مالک: Dropbox آینه عمومی و بسته توزیع آفلاین باشد؛ GitHub همچنان مرجع حقیقت و نسخه‌بندی. پوشه پیشنهادی /NirooFath-Project/ و زیرشاخه‌های docs, workbook staging/releases, exports, offline bundles, archive در پروتکل ثبت شد.
+- نیازمند اقدام مالک: ساخت پوشه و لینک Anyone with the link / view / download بدون رمز و انقضا در Dropbox Web؛ سپس ارسال URL برای آزمون ناشناس و ثبت در اسناد و اتوماسیون‌ها.
+- وضعیت: PENDING_OWNER_SETUP / PUBLIC_LINK_BLOCKED؛ هنوز upload یا انتشار Dropbox انجام نشده است.
+- XREF: DROPBOX-PUBLIC-MIRROR-001.

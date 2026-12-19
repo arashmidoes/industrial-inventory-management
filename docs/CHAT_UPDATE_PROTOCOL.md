@@ -263,3 +263,11 @@
 - Upload-only File Request: https://www.dropbox.com/request/y48hbe8a3fu9g6jgd1g6 ; destination /NirooFath-Project/40_AI_EXCHANGE/INBOX ; open without expiry until manually closed.
 - External agent instructions: /NirooFath-Project/00_Project_Docs/AI_AGENT_START_HERE_FA.md ; verify GitHub main SHA and actual Dropbox upload receipt.
 - Never create private/no_one/team links. Never treat an uploaded file as accepted data; validate, quarantine, hash and compare first. Owner approval is required before canonical changes.
+
+
+## ۱۷. تأیید کد کوتاه و منع اصلاح خودکار — 2026-12-19
+- در هر نشست، raw code fragment اعلامی مالک عیناً حفظ شود؛ تأیید مالک بر متن کوتاه به معنی تأیید typo/تبدیل یا هم‌ارزی با کد مشابه نیست.
+- کاتالوگ و استاندارد تخصصی پیش از هر طبقه‌بندی/گردش بررسی شود. تطبیق یکتا و بدون تعارض به product_id موجود متصل شود؛ تفاوت معنادار کد/برند/گرید/هندسه بدون تأیید مستقل ادغام نشود.
+- برای `APKT 1605 PDR`، مالک fragment خام را تأیید کرده است؛ آن را به `APMT 1605 PDR AP M30` تبدیل نکن و سؤال تکراری درباره typo بودن نپرس. وزن 53 عدد تا شناسایی کامل محصول PENDING است.
+- `NMU080608` طبق تطبیق یکتای ثبت‌شده به `INS-002` متصل می‌ماند.
+- مرحله/زاویه اول و دوم یک محصول، یک شناسه محصول دارد؛ breakdown حفظ و تعداد/وزن در سطح همان شناسه تجمیع می‌شود.

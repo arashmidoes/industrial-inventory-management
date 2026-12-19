@@ -765,3 +765,15 @@
 - آزمون Microsoft Excel و VBA انجام نشده؛ نسخه XLSX و فاقد ماکرو است.
 - Watermark اتوماسیون تغییر نکرد؛ امکان ممیزی همه چت‌های پروژه در این نشست وجود نداشت.
 - ادامه: تکمیل انتشار باینری و read-back، آزمون Excel Desktop، دریافت بازخورد مالک و توسعه گردش‌های پیشرفته.
+
+## همگام‌سازی سراسری و تثبیت فرمان پروتکلی — 2026-12-19
+
+- فرمان مالک «خفن آپدیت شو» به‌عنوان دستور سراسری ممیزی و همگام‌سازی پروژه تثبیت شد؛ تعریف الزام‌آور در docs/CHAT_UPDATE_PROTOCOL.md بخش 15.
+- دامنه فرمان: GitHub/main/tree، اسناد حاکمیت و معماری، همه حوزه‌های فعال، دفترهای canonical و لاگ‌ها، backlog، Excel/VBA، شاخه‌ها/PRها/Issueها، وضعیت حفاظت شاخه و تمام اتوماسیون‌های قابل مشاهده.
+- محدودیت مهم: هیچ چتی نباید ادعای دسترسی به تاریخچه همه گفتگوها یا پیوست‌های دیگر کند مگر واقعاً در دسترس باشد. GitHub مرجع مشترک است؛ همگام‌سازی حافظه خصوصی چت‌ها خودکار نیست.
+- مبنای main: 9ad121786dc0a9c3bababfb89c705e12c6e1b57c؛ backup: backup/pre-full-sync-2026-12-19.
+- اسناد تغییرکرده در این بسته: docs/CHAT_UPDATE_PROTOCOL.md, AI_START_HERE.md, docs/CHAT_MEMORY_AND_CROSS_CHAT_SYNC.md, docs/PROJECT_AUTOMATION_AND_REPORTING_PROTOCOL.md, docs/PROJECT_STATUS.md, PROJECT_CONTROL/MASTER_OPEN_WORK_BACKLOG.md, operations/chat-logs/PROJECT_CONTROL_LOG.md, operations/chat-session/SESSION_LOG.md.
+- اتوماسیون روزانه گزارش‌گیری فعال است؛ آخرین اجرای قابل مشاهده 18 دسامبر completed. اتوماسیون تکمیل شبانه paused/disabled است؛ آخرین اجرای قابل مشاهده 15 دسامبر NO_UPDATE. هیچ‌یک فعال/غیرفعال یا زمان‌بندی‌شان تغییر نکرد.
+- PR #4 باز/Draft؛ PR #1 باز؛ Issue #2/#3 باز؛ حفاظت main و ruleset enforcement خاموش‌اند. اقدامی روی آن‌ها انجام نشد.
+- محدودیت ابزار: فهرست GitHub Actions workflows قابل بازیابی نبود؛ بررسی وضعیت اجرای workflowها ناقص ماند.
+- وضعیت: تغییرات مستنداتی در حال ثبت اتمی؛ پس از commit باید read-back شوند. هیچ موجودی، گردش فیزیکی، Workbook یا VBA در این بسته تغییر نکرده است.

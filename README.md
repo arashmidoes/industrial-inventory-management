@@ -210,10 +210,11 @@
 
 
 ## آینه عمومی Dropbox و دریافت آفلاین
+
 - [پروتکل آینه عمومی Dropbox](docs/PROJECT_PUBLIC_MIRROR_AND_DROPBOX_PROTOCOL.md)
-- پوشه عمومی پیشنهادی: `/NirooFath-Project/`؛ لینک عمومی هنوز `PENDING_OWNER_SETUP` است و تا آزمون ناشناس، قابل استفاده اعلام نمی‌شود.
-- فقط لینک Anyone with the link، view-only و download-enabled پذیرفته است؛ هیچ لینک خصوصی ساخته یا معرفی نمی‌شود.
-- GitHub مرجع حقیقت/نسخه‌بندی و Dropbox آینه توزیع عمومی است. بسته ZIP تاریخ‌دار با SHA و workbookها در Dropbox قرار می‌گیرند، پس از راه‌اندازی لینک.
+- پوشه عمومی پروژه ساخته شده و لینک آن با audience=public، view-only و download enabled تأیید شده است.
+- آزمون ناشناس مشاهده/دانلود از شبکه مستقل هنوز انجام نشده؛ یک لینک قدیمی no_one/edit نیز باید دستی در Dropbox Web لغو شود.
+- GitHub مرجع حقیقت و نسخه‌بندی است؛ Dropbox آینه توزیع عمومی و بسته آفلاین خواهد بود. ZIP آفلاین و workbookهای باینری هنوز منتشر و تأیید نشده‌اند.
 
 ## نگهداری و انتشار فایل‌های اجرایی
 

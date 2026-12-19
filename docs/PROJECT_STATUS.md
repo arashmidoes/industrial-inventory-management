@@ -8,7 +8,7 @@
 - پالت زاویه دوم 28 عددی تحت مسئولیت ابوالفضل است و پالت ضایعات قطعی `SCRAP-INSERT` محسوب نمی‌شود. تطبیق هم‌پوشانی تحویل 14 عددی EVT-003 با snapshot هنوز باز است.
 - پالت‌های انبار: `SCRAP-INSERT` = 1,004 g؛ `SCRAP-MILL` = 1,157 g؛ موجودی جاری ضایعات HSS صفر؛ وزن تاریخی 109 g حفظ شده؛ HSS کارگاه 1.2 kg برای سنبه نشان.
 - Dropbox root از metadata/shared-links به‌عنوان public/view/download تأیید شد؛ INBOX خالی. لینک قدیمی no_one/edit هنوز وجود دارد و لغو آن دستی در Dropbox Web لازم است؛ آزمون ناشناس همچنان NOT_TESTED.
-- دو اتوماسیون enabled/active و زمان‌بندی روزانه 01:00 و 19:00 Asia/Tehran حفظ شده‌اند. آخرین اجراهای قابل مشاهده: تکمیل شبانه 15 دسامبر و گزارش روزانه 18 دسامبر.
+- دو اتوماسیون enabled/active و زمان‌بندی روزانه 01:00 و 19:00 Asia/Tehran حفظ شده‌اند. هر دو prompt برای اجرای اجباری IP-CATALOG-001 و تکمیل کدهای ناقص قبل از پردازش تقویت شدند؛ زمان‌بندی/فعال‌بودن تغییر نکرد. آخرین اجراهای قابل مشاهده: تکمیل شبانه 15 دسامبر و گزارش روزانه 18 دسامبر.
 - PR #1 و #4 باز؛ Issue #2 و #3 باز. Ruleset محافظت main با enforcement=disabled؛ پوشه `.github/workflows` در main پیدا نشد و برای SHA مبنا push workflow run مشاهده نشد. endpoint branch protection از اتصال فعلی قابل خواندن نبود.
 - Workbookهای آزمایشی هنوز release عملیاتی نیستند؛ باینری در GitHub/Dropbox تأیید نشده و آزمون Microsoft Excel Desktop pending است.
 - منابع canonical و تاریخچه‌های قبلی در بخش‌های پایین همین سند حفظ شده‌اند.

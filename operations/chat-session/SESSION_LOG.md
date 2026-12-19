@@ -793,3 +793,13 @@
 - اگر timestamp پیام در metadata قابل دسترسی نباشد، ساعت جاری پاسخ دستیار جایگزین نمی‌شود؛ زمان نامعلوم حفظ می‌شود و در صورت ضرورت سؤال می‌شود.
 - مراجع به‌روزشده: MASTER_PROJECT/DATA_AND_CODING_STANDARDS.md، docs/INVENTORY_OPERATING_MODEL.md و docs/STOCKTAKING_IMMEDIATE_SYNC_PROTOCOL.md.
 - رویداد EVT-20261219-002 بدون ساعت باقی می‌ماند؛ timestamp معتبر پیام قبلی برای آن در این نشست قابل بازیابی نبود و این قاعده پس از ثبت آن رویداد اعلام شد. هیچ زمان تاریخی حدس زده یا بازنویسی نشد.
+
+
+## اتصال Dropbox و طراحی آینه عمومی — 2026-12-19
+
+- اتصال Dropbox در محیط ChatGPT بررسی شد؛ حساب متصل احراز هویت شده و ابزارهای فهرست‌کردن، خواندن، بارگذاری و مدیریت فایل در دسترس‌اند.
+- فهرست ریشه Dropbox خالی بود و فهرست shared linkهای حساب نیز خالی بود؛ هیچ پوشه پروژه یا لینک عمومی موجودی پیدا نشد.
+- ابزار create_shared_link فعلی فقط audience=no_one و view-only را پشتیبانی می‌کند و public/Anyone-with-link را نمی‌سازد. مطابق دستور مالک، هیچ لینک خصوصی ساخته نشد.
+- پروتکل DROPBOX-PUBLIC-MIRROR-001 و ساختار پیشنهادی /NirooFath-Project/ تعریف شد. GitHub همچنان مرجع حقیقت است و Dropbox آینه عمومی/بسته توزیع آفلاین خواهد بود.
+- اقدام باقی‌مانده مالک: ساخت پوشه در Dropbox Web، فعال‌کردن Anyone with the link + view + download بدون password/expiry، و ارسال URL واقعی برای آزمون ناشناس.
+- وضعیت فعلی: PENDING_OWNER_SETUP / PUBLIC_LINK_BLOCKED؛ هنوز فایل یا پوشه‌ای در Dropbox پروژه ساخته یا منتشر نشده است.

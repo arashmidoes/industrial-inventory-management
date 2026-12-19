@@ -54,3 +54,11 @@
 | NirooFath_Inventory_Control | 0.1 | STAGED_VERIFIED | `workbooks/staging/NirooFath_Inventory_Control_v0.1.xlsx` | 28,741 bytes | Historical prototype; GitHub read-back confirmed; Blob SHA `b7c9ca14325943c32c7fb43e7b8b82f06e3402a4`. |
 
 Governing policies: `docs/FILE_STORAGE_AND_RELEASE_POLICY.md` and `docs/WORKBOOK_VERSION_RETENTION.md`.
+
+
+## Dropbox public mirror
+- Governing protocol: `docs/PROJECT_PUBLIC_MIRROR_AND_DROPBOX_PROTOCOL.md`.
+- Intended public root: `/NirooFath-Project/10_Workbooks/`.
+- Public folder URL: `PENDING_OWNER_SETUP` — owner must create the root folder and enable Anyone with the link in Dropbox Web.
+- No private/no_one/team links are permitted. Current Dropbox connector cannot create public links; do not use its private-link operation.
+- After owner supplies a public URL, verify anonymous view/download, upload versioned staging/release artifacts, then re-download and compare SHA-256 and size before marking `PUBLIC_MIRROR_VERIFIED`.

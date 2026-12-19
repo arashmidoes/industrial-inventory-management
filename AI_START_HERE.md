@@ -120,7 +120,7 @@
 - فقط لینک Anyone with the link با دسترسی view و دانلود، بدون رمز و انقضا قابل استفاده است. لینک خصوصی/no_one/team یا دعوت ایمیلی نساز و معرفی نکن.
 - اگر ابزار متصل public link نمی‌سازد، از آن برای اشتراک استفاده نکن؛ از مالک بخواه پوشه را در Dropbox Web عمومی کند و URL واقعی را بدهد.
 - پس از تأیید لینک، از آن برای دریافت ZIP پروژه، فایل‌های workbook و exportهای لازم استفاده کن؛ عامل مستقل باید بتواند بدون ورود به حساب Dropbox دانلود کند.
-- تا زمان ثبت URL و آزمون ناشناس، وضعیت mirror برابر PENDING_OWNER_SETUP / PUBLIC_LINK_BLOCKED است.
+- پوشه عمومی پروژه اکنون با URL زیر به‌عنوان view-only و دانلودفعال تأیید شده است؛ آزمون دانلود ناشناس هنوز انجام نشده و نباید دسترسی همه شبکه‌ها تضمین‌شده فرض شود: `https://www.dropbox.com/scl/fo/deb7am989iucy4rdr21a2/ALHFVsjrdAcLbXfGTkiAARk?rlkey=kiz8tnmsj0g9zr153y6o3boy5&dl=0`.
 
 ## سیاست اجباری نگهداری فایل و انتشار Excel
 
@@ -135,7 +135,7 @@
 
 ## مرجع آینه عمومی Dropbox
 
-برای هر نشست و اتوماسیون، سند `docs/PROJECT_PUBLIC_MIRROR_AND_DROPBOX_PROTOCOL.md` را بخوان. مسیر پیشنهادی `/NirooFath-Project/` است؛ لینک عمومی هنوز در انتظار ساخت و تأیید مالک است. هیچ‌گاه لینک خصوصی را به‌عنوان جایگزین معرفی نکن.
+برای هر نشست و اتوماسیون، سند `docs/PROJECT_PUBLIC_MIRROR_AND_DROPBOX_PROTOCOL.md` را بخوان. مسیر `/NirooFath-Project/` دارای لینک عمومی view-only با دانلود فعال است: `https://www.dropbox.com/scl/fo/deb7am989iucy4rdr21a2/ALHFVsjrdAcLbXfGTkiAARk?rlkey=kiz8tnmsj0g9zr153y6o3boy5&dl=0`. لینک عمومی دریافت فایل برای عامل‌های مستقل (upload-only) جداست: `https://www.dropbox.com/request/y48hbe8a3fu9g6jgd1g6`. عامل‌ها باید فایل را فقط از File Request ارسال کنند؛ لینک عمومی پوشه برای مشاهده/دانلود است و اجازه ویرایش یا حذف نمی‌دهد. هیچ‌گاه لینک خصوصی را به‌عنوان جایگزین معرفی نکن.
 
 ## کانال جایگزین ارتباط ایمیلی بین عامل‌های هوش مصنوعی
 

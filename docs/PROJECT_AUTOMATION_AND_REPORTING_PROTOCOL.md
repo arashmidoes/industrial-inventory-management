@@ -169,3 +169,13 @@ Excel/Workbook یکی از خروجی‌های اصلی پروژه است؛ هد
 - Upload-only File Request: https://www.dropbox.com/request/y48hbe8a3fu9g6jgd1g6 ; destination /NirooFath-Project/40_AI_EXCHANGE/INBOX ; open without expiry until manually closed.
 - External agent instructions: /NirooFath-Project/00_Project_Docs/AI_AGENT_START_HERE_FA.md ; verify GitHub main SHA and actual Dropbox upload receipt.
 - Never create private/no_one/team links. Never treat an uploaded file as accepted data; validate, quarantine, hash and compare first. Owner approval is required before canonical changes.
+
+
+## ۱۰. تطبیق اجباری کاتالوگ پیش از پردازش داده ابزار — 2026-12-19
+
+- برای هر کد/شرح ابزار یا قطعه، پیش از طبقه‌بندی، شمارش، تحویل، ثبت گردش یا گزارش، IP-CATALOG-001 و کاتالوگ/استاندارد تخصصی خانواده را از آخرین main بخوان.
+- این قاعده برای ابزار برشی، مته، اینسرت/الماس، هولدر، ابزارگیر، کولت، پیچ کولت و تمام گروه‌های ثبت‌شده در کاتالوگ اجباری است.
+- کد ناقص: raw را حفظ کن؛ اگر یک تطبیق یکتا و بدون تعارض در کاتالوگ هست، به product_id موجود وصل کن و ویژگی/وزن معتبرش را بازیابی کن؛ رکورد تکراری نساز.
+- اختلاف معنادار در حرف کد، برند، گرید یا هندسه را typo فرض نکن؛ PENDING/CONFLICT نگه دار و از مالک سؤال کن.
+- زاویه/مرحله مصرف یک محصول را به شناسه محصول جدا تبدیل نکن؛ breakdown مرحله/اپراتور را حفظ و تعداد/وزن را در product_id واحد تجمیع کن.
+- در خروجی وزن‌محور، وزن محاسباتی از تعداد معتبر × وزن مرجع کاتالوگ به‌دست می‌آید؛ وزن واقعی پالت ضایعات مستقل توزین می‌شود. وزن مرجع محصول حل‌نشده به کد نامنطبق تعمیم داده نمی‌شود.

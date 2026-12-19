@@ -3,11 +3,11 @@
 ## نقطه شروع جاری
 - تاریخ: 2026-12-19
 - آخرین ورودی: `PC-010`
-- ورودی‌های نگهداری‌شده: 9 از 10
+- ورودی‌های نگهداری‌شده: 10 از 10
 - آخرین main پس از همگام‌سازی سراسری: `8e6be977504ac3634e27f515fb851057898e8458`؛ فایل‌ها و تغییرات نهایی از GitHub بازخوانی شده‌اند.
 - backup پیش از تغییر: `backup/pre-full-sync-2026-12-19`؛ snapshot نهایی: `backup/final-full-sync-2026-12-19`.
 - مرجع مرکزی: `docs/CHAT_MEMORY_AND_CROSS_CHAT_SYNC.md` (CHAT-SYNC-001).
-- وضعیت: PR #5 ادغام‌شده؛ PR #4 باز/Draft/diverged؛ PR #1 باز/diverged و mergeability نامشخص؛ Issue #2 و #3 باز. شمارنده‌های ahead/behind پیش از هر تصمیم باید تازه خوانده شوند.
+- وضعیت: PR #5 ادغام‌شده؛ PR #7 ادغام‌شده؛ PR #6 قدیمی و در حال جایگزینی با شاخه نهایی آینه عمومی؛ PR #4 باز/Draft/diverged؛ PR #1 باز/diverged؛ Issue #2 و #3 باز. شمارنده‌های ahead/behind پیش از هر تصمیم باید تازه خوانده شوند.
 - وضعیت امنیت شاخه: `main protected=false` و ruleset enforcement خاموش.
 - مرجع داده: نقطه کنترل ابتدای `docs/PROJECT_STATUS.md` و `PROJECT_CONTROL/MASTER_OPEN_WORK_BACKLOG.md`؛ داده عملیاتی از دفتر canonical حوزه مربوط.
 - حافظه چت‌ها خودکار sync نمی‌شود؛ GitHub مرجع مشترک و قابل ممیزی است.
@@ -99,6 +99,16 @@
 - رویدادهای جدید: EVT-20261219-003 (تحویل 14 اینسرت با کد خام Alumina 1605 pdr ap m30 به ابوالفضل) و EVT-20261219-004 (انتقال 4 عدد APKT1035PDSR از عرفان به کمد X).
 - کاتالوگ موقت بخش 14 و مدل عملیاتی بخش 18 به‌روزرسانی شدند؛ جزئیات هندسه/زاویه Alumina تا نقشه معتبر در وضعیت PENDING است.
 - XREF: ST-007 | EVT-20261219-003 | EVT-20261219-004.
+
+### PC-009 — اتصال Dropbox و طراحی آینه عمومی پروژه
+- تاریخ: 2026-12-19 (Asia/Tehran).
+- Dropbox connector متصل و احراز هویت شد؛ فهرست root خالی و shared links موجود صفر بود.
+- ابزار اشتراک‌گذاری در دسترس فقط لینک خصوصی audience=no_one می‌سازد و public/Anyone-with-link را پشتیبانی نمی‌کند؛ هیچ لینک خصوصی ایجاد نشد.
+- تصمیم مالک: Dropbox آینه عمومی و بسته توزیع آفلاین باشد؛ GitHub همچنان مرجع حقیقت و نسخه‌بندی. پوشه پیشنهادی /NirooFath-Project/ و زیرشاخه‌های docs, workbook staging/releases, exports, offline bundles, archive در پروتکل ثبت شد.
+- نیازمند اقدام مالک: ساخت پوشه و لینک Anyone with the link / view / download بدون رمز و انقضا در Dropbox Web؛ سپس ارسال URL برای آزمون ناشناس و ثبت در اسناد و اتوماسیون‌ها.
+- وضعیت: PENDING_OWNER_SETUP / PUBLIC_LINK_BLOCKED؛ هنوز upload یا انتشار Dropbox انجام نشده است.
+- XREF: DROPBOX-PUBLIC-MIRROR-001.
+
 
 ### PC-010 — راه‌اندازی درگاه دریافت امن فایل از هوش مصنوعی‌های دیگر و ثبت رویداد جدید ابزار
 - تاریخ: 2026-12-19 (Asia/Tehran).

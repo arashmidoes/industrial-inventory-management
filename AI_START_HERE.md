@@ -37,6 +37,13 @@
 7. گزارش بازیابی کوتاه بده: آخرین SHA، اسناد واقعاً خوانده‌شده، وضعیت معتبر، کارهای باز، تعارض‌ها و قدم بعدی.
 8. اگر کاربر فقط لینک را فرستاده، پس از بازیابی گزارش بده و نقطه ادامه را معرفی کن؛ سؤال کلی «چه کاری انجام بدهم؟» نپرس.
 
+## Dropbox عمومی و آزمون عامل مستقل
+- پوشه عمومی و view-only پروژه: https://www.dropbox.com/scl/fo/deb7am989iucy4rdr21a2/ALHFVsjrdAcLbXfGTkiAARk?rlkey=kiz8tnmsj0g9zr153y6o3boy5&dl=0
+- درگاه دریافت upload-only: https://www.dropbox.com/request/y48hbe8a3fu9g6jgd1g6
+- راهنمای کامل عامل مستقل و آزمون اتصال: `00_Project_Docs/AI_AGENT_START_HERE_FA.md` در Dropbox.
+- ساختار ریشه: 00_Project_Docs, 10_Workbooks/Staging, 10_Workbooks/Releases, 20_Exports, 30_Offline_Bundles, 40_AI_EXCHANGE/INBOX, PROCESSING, APPROVED, REJECTED, 90_Archive.
+- Dropbox فقط آینه توزیع است؛ GitHub main مرجع حقیقت می‌ماند. فایل‌های ورودی تا بررسی و تأیید مالک غیرقابل اعتمادند.
+
 ### اگر GitHub اصلاً قابل دسترسی نیست
 
 لینک به‌تنهایی برای مدلی که هیچ دسترسی شبکه‌ای یا ابزار خواندن GitHub ندارد، محتوای Repository را در اختیارش نمی‌گذارد. در این حالت:
@@ -113,6 +120,15 @@
 **اصل نهایی:** اگر حافظه داخلی تو پاک شد یا مدل عوض شد، عامل بعدی باید بتواند فقط با Repository و بسته‌های انتقال ذخیره‌شده توسط مالک، پروژه را بدون اختراع تاریخچه ادامه دهد.
 
 
+## آینه عمومی Dropbox و بسته دریافت آفلاین
+
+پروتکل اجباری: `docs/PROJECT_PUBLIC_MIRROR_AND_DROPBOX_PROTOCOL.md` (DROPBOX-PUBLIC-MIRROR-001).
+- Dropbox فقط آینه عمومی/توزیع و دریافت فایل‌هاست؛ GitHub main مرجع حقیقت و تاریخچه باقی می‌ماند.
+- فقط لینک Anyone with the link با دسترسی view و دانلود، بدون رمز و انقضا قابل استفاده است. لینک خصوصی/no_one/team یا دعوت ایمیلی نساز و معرفی نکن.
+- اگر ابزار متصل public link نمی‌سازد، از آن برای اشتراک استفاده نکن؛ از مالک بخواه پوشه را در Dropbox Web عمومی کند و URL واقعی را بدهد.
+- پس از تأیید لینک، از آن برای دریافت ZIP پروژه، فایل‌های workbook و exportهای لازم استفاده کن؛ عامل مستقل باید بتواند بدون ورود به حساب Dropbox دانلود کند.
+- پوشه عمومی پروژه اکنون با URL زیر به‌عنوان view-only و دانلودفعال تأیید شده است؛ آزمون دانلود ناشناس هنوز انجام نشده و نباید دسترسی همه شبکه‌ها تضمین‌شده فرض شود: `https://www.dropbox.com/scl/fo/deb7am989iucy4rdr21a2/ALHFVsjrdAcLbXfGTkiAARk?rlkey=kiz8tnmsj0g9zr153y6o3boy5&dl=0`.
+
 ## سیاست اجباری نگهداری فایل و انتشار Excel
 
 پیش از ساخت، انتشار یا جایگزینی هر فایل، سند `docs/FILE_STORAGE_AND_RELEASE_POLICY.md` و registry در `workbooks/README.md` را بخوان.
@@ -120,9 +136,13 @@
 - هر نسخه Excel باید ابتدا با نام مستقل در staging منتشر شود؛ نسخه قبلی overwrite یا حذف نشود.
 - پس از آزمون و read-back، لینک واقعی و شناسه انتشار در registry ثبت شود؛ تأیید مالک برای ارتقای staging به release رسمی لازم است.
 - هرگز بارگذاری فایل باینری را از روی وجود یک فایل محلی یا لینک گفتگو حدس نزن. اگر ابزار باینری موجود نیست، وضعیت را `UPLOAD_BLOCKED` اعلام کن و مقصد دقیق را مشخص کن.
-- معماری Google Drive و پوشه‌بندی پیشنهادی در سند سیاست ثبت شده است. اتصال فعلی Google Drive در ChatGPT توسط مدیر غیرفعال است؛ لینک عمومی Drive تا ایجاد واقعی پوشه ثبت نشود.
+- آینه عمومی و توزیع آفلاین Dropbox طبق `docs/PROJECT_PUBLIC_MIRROR_AND_DROPBOX_PROTOCOL.md` انجام می‌شود؛ تا زمان ساخت و آزمون لینک Anyone with the link توسط مالک، هیچ URL عمومی فعال فرض نشود.
 - عمومی بودن فایل‌ها به معنی امکان دسترسی اشخاص/سامانه‌های دیگر و احتمال ایندکس است؛ از انتشار اسرار، توکن‌ها و داده حساس خودداری کن.
 
+
+## مرجع آینه عمومی Dropbox
+
+برای هر نشست و اتوماسیون، سند `docs/PROJECT_PUBLIC_MIRROR_AND_DROPBOX_PROTOCOL.md` را بخوان. مسیر `/NirooFath-Project/` دارای لینک عمومی view-only با دانلود فعال است: `https://www.dropbox.com/scl/fo/deb7am989iucy4rdr21a2/ALHFVsjrdAcLbXfGTkiAARk?rlkey=kiz8tnmsj0g9zr153y6o3boy5&dl=0`. لینک عمومی دریافت فایل برای عامل‌های مستقل (upload-only) جداست: `https://www.dropbox.com/request/y48hbe8a3fu9g6jgd1g6`. عامل‌ها باید فایل را فقط از File Request ارسال کنند؛ لینک عمومی پوشه برای مشاهده/دانلود است و اجازه ویرایش یا حذف نمی‌دهد. هیچ‌گاه لینک خصوصی را به‌عنوان جایگزین معرفی نکن.
 
 ## کانال جایگزین ارتباط ایمیلی بین عامل‌های هوش مصنوعی
 

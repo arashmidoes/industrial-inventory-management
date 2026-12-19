@@ -7,7 +7,7 @@
 - مالک اعلام کرد سه لیبل ضایعات انبار در 2026-12-19 نصب شده‌اند. پالت‌های موقت کارگاه مستقل از پالت‌های انبار هستند.
 - Dropbox root: public/view/download=true؛ آزمون ناشناس/دانلود از شبکه مستقل هنوز انجام نشده. لینک قدیمی no_one/edit برای همان پوشه هنوز موجود است و لغو آن باید دستی در Dropbox Web انجام شود. INBOX در بررسی جاری خالی بود.
 - دو اتوماسیون قابل مشاهده enabled/active هستند؛ برنامه‌ها تغییر نکردند. آخرین اجرای قابل مشاهده تکمیل شبانه 15 دسامبر و گزارش روزانه 18 دسامبر است.
-- Issues #2 و #3 باز هستند. PRها، branch protection/ruleset و workflow definitionها در این نوبت به‌طور کامل از ابزارهای در دسترس قابل تأیید نبودند.
+- PR #1 باز و mergeable=false است؛ PR #4 باز، Draft و mergeable=false است. Issues #2 و #3 باز هستند. وضعیت فعلی branch protection/ruleset و workflow definitionها از ابزارهای این اتصال قابل خواندن نبود؛ آخرین snapshot حفاظت main خاموش بود و در این نوبت مجدداً تأیید نشد.
 - فایل‌های workbook آزمایشی همچنان release عملیاتی نیستند؛ باینری workbook در GitHub/Dropbox تأیید نشده و آزمون Microsoft Excel Desktop pending است.
 - منابع canonical و تاریخچه‌های قبلی در بخش‌های پایین همین سند حفظ شده‌اند.
 

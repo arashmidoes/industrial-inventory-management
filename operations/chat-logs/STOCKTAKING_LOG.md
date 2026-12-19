@@ -2,11 +2,11 @@
 
 ## نقطه شروع جاری
 - تاریخ: 2026-12-19
-- آخرین ورودی: `ST-006`
-- شمارنده: 6؛ ورودی‌های نگهداری‌شده: 6 از 10.
+- آخرین ورودی: `ST-008`
+- شمارنده: 8؛ ورودی‌های نگهداری‌شده: 8 از 10.
 - مرجع داده: `operations/inventory-count/TOOL_STOCKTAKE_TEMPORARY_LEDGER_2026-12.md`؛ آخرین بخش ثبت‌شده 70.
-- کاتالوگ مرجع موقت: `operations/inventory-count/TOOL_PRODUCT_CATALOG_TEMPORARY_2026-12.md`؛ آخرین بخش ثبت‌شده 13.
-- مرجع گردش: `operations/tool-circulation/TOOL_CIRCULATION_LOG_2026-12.md`؛ آخرین رویداد EVT-20261219-002.
+- کاتالوگ مرجع موقت: `operations/inventory-count/TOOL_PRODUCT_CATALOG_TEMPORARY_2026-12.md`؛ آخرین بخش ثبت‌شده 14.
+- مرجع گردش: `operations/tool-circulation/TOOL_CIRCULATION_LOG_2026-12.md`؛ آخرین رویداد EVT-20261219-005.
 - دامنه‌ها مستقل‌اند؛ اعداد بخش‌های 68 و 69 و شمارش‌های قدیمی را بدون تطبیق رکوردی جمع نکن.
 - **قاعده همگام‌سازی فوری:** پس از هر بسته تأییدشده، همان نوبت پروتکل `docs/STOCKTAKING_IMMEDIATE_SYNC_PROTOCOL.md` اجرا و فایل canonical و این لاگ با هم commit و read-back شوند.
 

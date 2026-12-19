@@ -2,9 +2,10 @@
 
 ## نقطه شروع جاری
 - تاریخ: 2026-12-19
-- آخرین ورودی: `PC-006`
-- ورودی‌های نگهداری‌شده: 6 از 10
-- مبنای آغاز ممیزی: main `cf455a46c9d94becbaac67b5bb7290a98d1c6239`؛ آخرین وضعیت پس از commitها از GitHub بازخوانی شده است.
+- آخرین ورودی: `PC-007`
+- ورودی‌های نگهداری‌شده: 7 از 10
+- آخرین main پس از همگام‌سازی سراسری: `8e6be977504ac3634e27f515fb851057898e8458`؛ فایل‌ها و تغییرات نهایی از GitHub بازخوانی شده‌اند.
+- backup پیش از تغییر: `backup/pre-full-sync-2026-12-19`؛ snapshot نهایی: `backup/final-full-sync-2026-12-19`.
 - مرجع مرکزی: `docs/CHAT_MEMORY_AND_CROSS_CHAT_SYNC.md` (CHAT-SYNC-001).
 - وضعیت: PR #5 ادغام‌شده؛ PR #4 باز/Draft/diverged؛ PR #1 باز/diverged و mergeability نامشخص؛ Issue #2 و #3 باز. شمارنده‌های ahead/behind پیش از هر تصمیم باید تازه خوانده شوند.
 - وضعیت امنیت شاخه: `main protected=false` و ruleset enforcement خاموش.

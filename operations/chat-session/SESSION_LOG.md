@@ -803,3 +803,13 @@
 - پروتکل DROPBOX-PUBLIC-MIRROR-001 و ساختار پیشنهادی /NirooFath-Project/ تعریف شد. GitHub همچنان مرجع حقیقت است و Dropbox آینه عمومی/بسته توزیع آفلاین خواهد بود.
 - اقدام باقی‌مانده مالک: ساخت پوشه در Dropbox Web، فعال‌کردن Anyone with the link + view + download بدون password/expiry، و ارسال URL واقعی برای آزمون ناشناس.
 - وضعیت فعلی: PENDING_OWNER_SETUP / PUBLIC_LINK_BLOCKED؛ هنوز فایل یا پوشه‌ای در Dropbox پروژه ساخته یا منتشر نشده است.
+
+
+## اتصال Dropbox و طراحی آینه عمومی — 2026-12-19
+
+- اتصال Dropbox در محیط ChatGPT بررسی شد؛ حساب متصل احراز هویت شده و ابزارهای فهرست‌کردن، خواندن، بارگذاری و مدیریت فایل در دسترس‌اند.
+- فهرست ریشه Dropbox خالی بود و فهرست shared linkهای حساب نیز خالی بود؛ هیچ پوشه پروژه یا لینک عمومی موجودی پیدا نشد.
+- ابزار create_shared_link فعلی فقط audience=no_one و view-only را پشتیبانی می‌کند و public/Anyone-with-link را نمی‌سازد. مطابق دستور مالک، هیچ لینک خصوصی ساخته نشد.
+- پروتکل DROPBOX-PUBLIC-MIRROR-001 و ساختار پیشنهادی /NirooFath-Project/ تعریف شد. GitHub همچنان مرجع حقیقت است و Dropbox آینه عمومی/بسته توزیع آفلاین خواهد بود.
+- اقدام باقی‌مانده مالک: ساخت پوشه در Dropbox Web، فعال‌کردن Anyone with the link + view + download بدون password/expiry، و ارسال URL واقعی برای آزمون ناشناس.
+- وضعیت فعلی: PENDING_OWNER_SETUP / PUBLIC_LINK_BLOCKED؛ هنوز فایل یا پوشه‌ای در Dropbox پروژه ساخته یا منتشر نشده است.

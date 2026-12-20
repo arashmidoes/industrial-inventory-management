@@ -111,6 +111,8 @@
 - [STD-CATALOG-001 — استاندارد کاتالوگ اصلی محصولات](MASTER_PROJECT/PRODUCT_CATALOG_AND_MATCHING_STANDARD.md)
 - [IP-CATALOG-001 — پروتکل تطبیق محصولات و تجمیع موجودی](docs/input-protocols/PRODUCT_MATCHING_AND_STOCK_MERGING_PROTOCOL.md)
 - [کاتالوگ موقت محصولات ابزار برشی](operations/inventory-count/TOOL_PRODUCT_CATALOG_TEMPORARY_2026-12.md)
+- [مبنای کاتالوگ کولت‌چاک و ابزارگیرها](operations/inventory-count/COLLET_HOLDER_CATALOG_BASELINE_2026-12.md)
+- [کاتالوگ موقت پیچ‌ها و متعلقات ابزار](operations/inventory-count/TOOL_ACCESSORY_CATALOG_TEMPORARY_2026-12.md)
 
 نام کالا و استاندارد تعریفی جدا هستند. هر محصول یک تعریف مرجع دارد؛ موجودی نو و استوک جدا گزارش می‌شوند و ادغام موارد نزدیک استوک فقط پس از تأیید مالک انجام می‌شود.
 

@@ -546,5 +546,10 @@
 #### ثبت ابزارگیرهای منتقل‌شده و پالت ابزارهای دستی Locker Z — 2026-12-20
 - طبق توضیح مالک، سه ابزارگیر و سه پیچ کولتِ انتقالی قدیمی شناسایی شدند: MGEHL2020-3 دو عدد، MBC EM90 یک عدد، BT40-45 سه عدد؛ همگی نو و اکنون در Z.
 - سه آربور FMB از X به Z منتقل شدند؛ هر سه نو. جمع اقلام این بخش 9 عدد و صرفاً انتقال داخلی است.
-- پالت جدید «پالت آچارهای آلن، تورکس و پیچ‌گوشتی‌ها» ثبت شد؛ 9 ردیف، 12 عدد نو.
+- پالت جدید «Hand Tools – Hex Keys, Torx Keys & Screwdrivers» ثبت شد؛ 9 ردیف، 12 عدد نو.
 - رمزگشایی کدهای اصلی و سطح اطمینان در کاتالوگ درج شد؛ کدهای جانبی نامشخص به‌صورت خام حفظ شدند. سوابق D12/D16/D14/D10 فرزهای تازه‌تیزشده در Z جمعاً 164 عدد و 5 گروه مستقل ثبت‌شده‌اند؛ جدایی فیزیکی پالت‌های D12 هنوز قطعی نیست.
+
+
+#### Naming standardization — 2026-12-20
+- Pallet identifier and name standardized to `HAND_TOOLS_HEX_TORX_SCREWDRIVERS` / **Hand Tools – Hex Keys, Torx Keys & Screwdrivers**; numeric suffix removed because pallet numbering is not used consistently.
+- Physical contents remain 9 catalog rows / 12 new hand tools in Locker Z; no stock movement or quantity change.

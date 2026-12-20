@@ -493,7 +493,19 @@
 - موجودی فیزیکی، دفتر گردش، Workbook و VBA تغییر نکردند.
 
 
-### CATALOG-UPDATE-20261220-001 — ممیزی و تفکیک جامع کاتالوگ‌ها
+### CATALOG-UPDATE-20261220-001
+ 
+### FULL-SYNC-20261220-001 — ممیزی سراسری پروژه
+- main مبنا: `b00cffb9b378eb478f303de7b6647271269f85e5`؛ backup: `backup/pre-full-sync-2026-12-20`؛ درخت 121 entry کامل.
+- مرحله بعدی ثبت هولدرهای اینسرت‌خور است؛ فهرست کولت‌چاک‌ها قبلاً تکمیل شده و بسته است. مالک کدها را متنی می‌خواند؛ عکس لازم نیست.
+- تصمیم‌های اخیر مالک درباره R-Type، هولدرهای قطر 32/20، اقلام استوک خاص، KJ-DRILL-002 و توقف تحلیل TOUCHPROB/MTA3/XCHU در کاتالوگ و PC-020 همگام شدند.
+- snapshot فیزیکی و گردش تغییر نکرد؛ شمارش تا بخش 82 و گردش تا EVT-20261219-015.
+- دو اتوماسیون قابل مشاهده active/enabled؛ اجرای اخیر ثبت‌شده در peek موجود نیست؛ scheduleها بدون تغییر.
+- Dropbox: لینک عمومی view/download تأیید؛ لینک قدیمی no_one/edit برای لغو دستی مالک باز؛ آزمون ناشناس pending؛ Staging/Releases/Offline Bundles/AI inbox خالی.
+- PR #4/#1 و Issue #2/#3 باز؛ main protected=false؛ workflowهای GitHub Actions در درخت main دیده نشدند.
+- CONFLICT: نسخه STD-HOLD-001 در index 0.2 و header فایل 0.1؛ بدون اصلاح حدسی.
+- هیچ فایل Excel/VBA ساخته یا ویرایش نشد. جزئیات: `operations/analysis-log/2026-12-20-full-project-refresh.md`.
+ — ممیزی و تفکیک جامع کاتالوگ‌ها
 - تاریخ: 2026-12-20 (Asia/Tehran).
 - main مبنای ممیزی: `9a34afda8107b9a9c2a5c27d005acf2852cd584a`; backup پیش از اولین تغییر: `backup/pre-catalog-update-2026-12-20`.
 - اسناد canonical، استانداردهای کاتالوگ/ابزار برشی/هولدر/زنجیره ابزار، IP-CATALOG-001، دفتر شمارش تا بخش 82، دفتر گردش تا EVT-20261219-015، کاتالوگ موقت تا بخش 17، baseline کولت/هولدر و لاگ‌های حوزه‌ای خوانده شدند.

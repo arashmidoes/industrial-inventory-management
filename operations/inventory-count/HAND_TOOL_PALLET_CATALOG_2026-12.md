@@ -1,7 +1,7 @@
-# کاتالوگ پالت آچارهای آلن، تورکس و پیچ‌گوشتی‌ها — آذر ۱۴۰۵
+# کاتالوگ Hand Tools – Hex Keys, Torx Keys & Screwdrivers — آذر ۱۴۰۵
 
-- شناسه پالت: 
-- نام پالت: **پالت آچارهای آلن، تورکس و پیچ‌گوشتی‌ها**
+- Pallet ID: `HAND_TOOLS_HEX_TORX_SCREWDRIVERS`
+- Pallet Name: **Hand Tools – Hex Keys, Torx Keys & Screwdrivers**
 - محل فعلی: Locker Z / کمد Z، کارگاه اصلی
 - تاریخ ثبت: 2026-12-20
 - وضعیت همه اقلام: نو، طبق اعلام مستقیم مالک
@@ -29,3 +29,8 @@
 - عبارت S2 حفظ شده است؛ بدون کاتالوگ سازنده، مدل قطعی یا مشخصه متالورژیکی فراتر از متن خام برای آن ادعا نمی‌شود.
 - برندهای KOMKO JAPAN، VESSEL، MASTER TOOLS و Akt همان نام‌های خام اعلامی مالک‌اند؛ اصالت/سازنده حقوقی مستقل بررسی نشده است.
 - جمع فیزیکی پالت: **12 عدد ابزار دستی نو**؛ جمع تعداد ردیف‌های شناسنامه‌ای: 9.
+
+
+## Naming and identification update — 2026-12-20
+- The previous informal Persian title and numbered identifier were replaced by the stable, descriptive system identifier `HAND_TOOLS_HEX_TORX_SCREWDRIVERS`.
+- No physical inventory, item identity, quantity, condition, or storage location was changed.

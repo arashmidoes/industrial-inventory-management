@@ -50,3 +50,6 @@
 - docs/PROJECT_STATUS.md
 - operations/chat-session/SESSION_LOG.md
 - هر دو اتوماسیون پروژه
+
+## اصلاح تکمیلی دفاتر canonical
+- همان تعارض قدیمی در دو دفتر مادر LIVE_CONSUMABLE_TOOL_CIRCULATION.md و QUARTERLY_DELIVERY_REGISTER.md نیز وجود داشت؛ اصلاحیه تقدم مرز فیزیکی در هر دو ثبت شد و تاریخچه قبلی حفظ شد.

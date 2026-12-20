@@ -107,3 +107,10 @@ Dropbox آینه عمومیِ قابل دانلود و بسته توزیع آف�
 - دو لینک برای `/NirooFath-Project/` وجود دارد: لینک عمومی `public/view/download=true` و لینک قدیمی `no_one/edit`.
 - لینک قدیمی no_one در هیچ‌جا استفاده نمی‌شود و باید توسط مالک از Dropbox Web لغو شود؛ ابزار متصل revoke ندارد.
 - File Request در INBOX بررسی شد؛ پوشه خالی بود. آزمون ناشناس لینک عمومی همچنان `NOT_TESTED` است.
+
+ 
+## بازبینی وضعیت آینه و بسته‌ها — 2026-12-20
+- فهرست کامل shared links حساب با has_more=false بررسی شد: یک لینک عمومی ریشه با audience=public/view/download=true و یک لینک قدیمی no_one/edit.
+- ابزار revoke/unshare در اتصال فعلی وجود ندارد؛ لینک قدیمی فقط توسط مالک در Dropbox Web قابل لغو است. هیچ لینک خصوصی تازه‌ای ایجاد نشد.
+- Staging، Releases، Exports، Offline Bundles و پوشه‌های INBOX/PROCESSING/APPROVED/REJECTED خالی بودند. پوشه 00_Project_Docs شامل دو فایل راهنما و استاندارد بود.
+- آزمون ناشناس مشاهده/دانلود و شبکه مستقل همچنان NOT_TESTED است؛ public metadata به‌تنهایی دسترسی از همه شبکه‌ها را اثبات نمی‌کند.

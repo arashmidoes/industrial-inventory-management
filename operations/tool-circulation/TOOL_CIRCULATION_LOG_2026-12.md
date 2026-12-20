@@ -432,3 +432,15 @@
 - Owner-defined physical label for this pallet: `Hand Tools` / `&` / `Wrenches` (three lines, exact capitalization).
 - Display name standardized to **Hand Tools & Wrenches**. Internal ID remains `HAND_TOOLS_HEX_TORX_SCREWDRIVERS`.
 - Future pallet labels must preserve the owner's exact capitalization and line layout; do not force all-uppercase/all-lowercase normalization.
+
+
+## EVT-20261220-005 — افزودن دو ابزار دستی به Hand Tools & Wrenches
+
+- تاریخ رویداد: 2026-12-20؛ مرجع: اعلام مستقیم مالک.
+- دو قلم به پالت موجود Hand Tools & Wrenches در Locker Z اضافه شد:
+  - یک عدد آلن S2 سایز H5، برند متفرقه؛ شناسه HND-OBS-010.
+  - یک عدد آلن ستاره‌ای دسته‌پرچمی T8، برند متفرقه؛ شناسه HND-OBS-011.
+- وضعیت نو/کارکرده بودن هر دو قلم اعلام نشده و UNKNOWN/اعلام‌نشده باقی می‌ماند.
+- مشابهت‌ها بدون ادغام ثبت شدند: HND-OBS-010 با Akt H5 و HND-OBS-011 با KOMKO T8؛ تفاوت برند/فرم ابزار حفظ شد.
+- جمع پالت پس از رویداد: 11 ردیف شناسنامه‌ای، 14 عدد فیزیکی؛ 12 عدد قبلی نو و وضعیت دو عدد جدید اعلام‌نشده.
+- محل فعلی هر دو قلم: Locker Z؛ رویداد به معنی خرید یا تاریخ تحصیل نیست.

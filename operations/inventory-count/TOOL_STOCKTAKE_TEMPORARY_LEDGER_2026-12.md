@@ -3761,10 +3761,10 @@ Locker X: WNMU080608-GM ×5 نو؛ APKT 1604 PDTR ×3 نو؛ Laboni ARAS CCMT09T
 - منبع تفسیر FMB: جداول سازنده آربورهای FMB برای رابط‌های BT/SK و اندازه‌های 27/32 و طول 60؛ برند سازنده نمونه‌های فیزیکی اعلام نشده است.
 
 
-## ۸۵) ثبت پالت ابزارهای دستی و آچارها در کمد Z — 2026-12-20
+## ۸۵) ثبت Hand Tools – Hex Keys, Torx Keys & Screwdrivers در کمد Z — 2026-12-20
 
-- نام پالت: **پالت ابزارهای دستی و آچارها**.
-- شناسه پالت: Z-HAND-TOOLS-01.
+- نام پالت: **Hand Tools – Hex Keys, Torx Keys & Screwdrivers**.
+- شناسه پالت: HAND_TOOLS_HEX_TORX_SCREWDRIVERS.
 - محل: کمد Z، کارگاه اصلی.
 - وضعیت تمام اقلام طبق اعلام مالک: نو.
 - مقدارهای دارای /**2 به معنی دو عدد ثبت شدند؛ سایر ردیف‌ها یک عدد هستند. رشته‌های خام عیناً نگهداری شده‌اند.
@@ -3786,3 +3786,8 @@ Locker X: WNMU080608-GM ×5 نو؛ APKT 1604 PDTR ×3 نو؛ Laboni ARAS CCMT09T
 - «آلن ستاره‌ای» طبق نام مالک به کلید Torx تفسیر شده؛ سایزهای T6/T8/T15 عیناً حفظ شده‌اند.
 - پالت مستقل از پالت‌های فرز تیزشده است و تعدادهای آن در جمع ابزارهای دستی ثبت می‌شود، نه End Mill.
 - جمع پالت: **12 ابزار دستی نو**.
+
+
+#### Naming standardization — 2026-12-20
+- Pallet identifier and name standardized to `HAND_TOOLS_HEX_TORX_SCREWDRIVERS` / **Hand Tools – Hex Keys, Torx Keys & Screwdrivers**; numeric suffix removed because pallet numbering is not used consistently.
+- Physical contents remain 9 catalog rows / 12 new hand tools in Locker Z; no stock movement or quantity change.

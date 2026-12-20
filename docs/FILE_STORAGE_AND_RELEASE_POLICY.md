@@ -81,3 +81,11 @@ GitHub Contents API که در اتصال فعلی در دسترس است برا�
 - Upload-only File Request: https://www.dropbox.com/request/y48hbe8a3fu9g6jgd1g6 ; destination /NirooFath-Project/40_AI_EXCHANGE/INBOX ; open without expiry until manually closed.
 - External agent instructions: /NirooFath-Project/00_Project_Docs/AI_AGENT_START_HERE_FA.md ; verify GitHub main SHA and actual Dropbox upload receipt.
 - Never create private/no_one/team links. Never treat an uploaded file as accepted data; validate, quarantine, hash and compare first. Owner approval is required before canonical changes.
+
+ 
+## وضعیت عملیاتی Dropbox — بازبینی 2026-12-20
+- بخش‌های اولیه این سند که `PENDING_OWNER_SETUP` اعلام می‌کردند، با راه‌اندازی واقعی ریشه عمومی در 2026-12-19 supersede شده‌اند.
+- ریشه `/NirooFath-Project/` موجود است و لینک عمومی با audience=public، access=view و allow_download=true تأیید شده است؛ آزمون ناشناس هنوز انجام نشده.
+- لینک قدیمی no_one/edit برای همان ریشه همچنان موجود است و باید توسط مالک از Dropbox Web لغو شود؛ ابزار متصل revoke/unshare ندارد. لینک خصوصی جدیدی ساخته نشد.
+- پوشه‌های Staging، Releases، Exports و Offline Bundles خالی‌اند؛ هیچ workbook binary جدیدی در Dropbox موجود نیست.
+- مرجع جزئیات و لینک عمومی: `docs/PROJECT_PUBLIC_MIRROR_AND_DROPBOX_PROTOCOL.md`.

@@ -409,10 +409,10 @@
 - MGEHL2020-3 به‌عنوان هولدر چپ‌گرد شیارزنی/پارتینگ 20×20 برای MGMN300 شناسایی شد؛ کد D08F13 نامشخص و خام باقی ماند. MBC EM90 به‌عنوان بدنه فرز شانه 90 درجه APKT1003 شناسایی شد؛ Z30 خام حفظ و Z03 تفسیر کاتالوگی است.
 - FMBها آربور/ابزارگیر کف‌تراش‌اند، نه کولت فنری مستقل. BT40-45 به‌عنوان پیچ کولت با کد خام ثبت می‌شود؛ معنای دقیق 45 نامشخص است.
 
-## EVT-20261220-004 — ثبت Hand Tools – Hex Keys, Torx Keys & Screwdrivers در Locker Z
+## EVT-20261220-004 — ثبت Hand Tools & Wrenches در Locker Z
 
 - تاریخ رویداد: 2026-12-20؛ مرجع: اعلام مستقیم مالک.
-- پالت جدید: **Hand Tools – Hex Keys, Torx Keys & Screwdrivers**؛ شناسه HAND_TOOLS_HEX_TORX_SCREWDRIVERS.
+- پالت جدید: **Hand Tools & Wrenches**؛ شناسه HAND_TOOLS_HEX_TORX_SCREWDRIVERS.
 - محل: کمد Z، کارگاه اصلی.
 - تمام اقلام نو هستند؛ 9 ردیف شناسنامه‌ای و **12 عدد فیزیکی** ثبت شد.
 - KOMKO JAPAN: آلن ستاره‌ای T6 (1)، T8 (2)، T15 (1)؛ جمع 4.
@@ -424,5 +424,11 @@
 
 
 #### Naming standardization — 2026-12-20
-- Pallet identifier and name standardized to `HAND_TOOLS_HEX_TORX_SCREWDRIVERS` / **Hand Tools – Hex Keys, Torx Keys & Screwdrivers**; numeric suffix removed because pallet numbering is not used consistently.
+- Pallet identifier and name standardized to `HAND_TOOLS_HEX_TORX_SCREWDRIVERS` / **Hand Tools & Wrenches**; numeric suffix removed because pallet numbering is not used consistently.
 - Physical contents remain 9 catalog rows / 12 new hand tools in Locker Z; no stock movement or quantity change.
+
+
+#### Physical pallet label convention — 2026-12-20
+- Owner-defined physical label for this pallet: `Hand Tools` / `&` / `Wrenches` (three lines, exact capitalization).
+- Display name standardized to **Hand Tools & Wrenches**. Internal ID remains `HAND_TOOLS_HEX_TORX_SCREWDRIVERS`.
+- Future pallet labels must preserve the owner's exact capitalization and line layout; do not force all-uppercase/all-lowercase normalization.

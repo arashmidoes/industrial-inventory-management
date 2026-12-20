@@ -53,5 +53,7 @@
 
 ## وضعیت نهایی
 - هیچ موجودی فیزیکی، گردش، فایل Excel/VBA، PR، Issue، سطح دسترسی یا زمان‌بندی اتوماسیون تغییر نکرد.
-- تغییرات مستنداتی همگام‌سازی در main با read-back ثبت می‌شوند؛ SHA نهایی پس از commitها در گزارش اجرا درج می‌شود.
+- تغییرات مستنداتی همگام‌سازی در main ثبت و هر فایل از GitHub بازخوانی شد؛ 12 فایل تغییرکرده/ایجادشده در مقایسه backup...main شناسایی شدند. SHA main پس از ثبت همه فایل‌های غیر از همین جمع‌بندی: `9596ca0be0def14bfaa60e46e0af4b94c9e39e81`.
+- فایل‌های تغییرکرده/ایجادشده: `operations/analysis-log/2026-12-20-full-project-refresh.md`؛ `docs/PROJECT_STATUS.md`؛ `PROJECT_CONTROL/MASTER_OPEN_WORK_BACKLOG.md`؛ `operations/chat-session/SESSION_LOG.md`؛ `operations/chat-logs/PROJECT_CONTROL_LOG.md`؛ `operations/ai-logs/chatgpt/CHATGPT_SESSION_LOG.md`؛ `operations/ai-logs/README.md`؛ `README.md`؛ `AI_START_HERE.md`؛ `workbooks/README.md`؛ `docs/FILE_STORAGE_AND_RELEASE_POLICY.md`؛ `docs/PROJECT_PUBLIC_MIRROR_AND_DROPBOX_PROTOCOL.md`.
+- مقایسه backup با main در این مرحله: `ahead_by=14`, `behind_by=0`; درخت نهایی پس از افزودن گزارش 122 entry و truncated=false.
 - XREF: `FULL-SYNC-20261220-001` | `PC-020` | `CATALOG-UPDATE-20261220-001` | `ST-017` | `EVT-20261219-015`.

@@ -483,3 +483,14 @@
 - snapshot چهار اپراتور 217 و جمع حسابی 240، موجودی کل کارگاه نیستند. از جمع snapshotهای محلی یا تحویلی‌ها بدون حذف هم‌پوشانی، مانده کل ساخته نشود.
 - تا roll-up کامل و بدون هم‌پوشانی، مانده کل کارگاه NOT RECONCILED می‌ماند.
 - مرجع حاکم: `docs/MASTER_LEDGER_SYNC_PROTOCOL.md` و جدول canonical در `operations/master-registers/LIVE_CONSUMABLE_TOOL_CIRCULATION.md`.
+
+
+## اصلاحیه طبقه‌بندی خانواده‌های پخ‌زنی — 2026-12-20
+
+برای جلوگیری از ادغام نادرست در گزارش گردش:
+- Carbide Chamfer Mill خانواده مستقل ابزار فرز پخ‌زن کاربایدی است.
+- Drill-Type Chamfer Tool خانواده مستقل پخ‌زن دریلی است.
+- هیچ‌یک از این دو خانواده زیر End Mill معمولی، Ball Nose، Tip، Corner Radius یا Drill طبقه‌بندی نمی‌شوند.
+- شمارش 8 عدد Carbide Chamfer Mill در X و 2 عدد Carbide Chamfer Mill D10 در snapshot اپراتورها باید در خانواده مستقل Carbide Chamfer Mill بماند؛ به جدول End Mill قطر × نوع اضافه نشود.
+- شمارش 8 عدد Drill-Type Chamfer Tool در X نیز خانواده جداگانه است و با 8 یا 10 عدد Carbide Chamfer Mill ادغام نشود.
+- این اصلاح طبقه‌بندی است و تعداد فیزیکی یا رویداد جدیدی ایجاد نمی‌کند. مرجع مانده همچنان دفتر مادر گردش زنده و وضعیت آن NOT RECONCILED تا رفع overlap است.

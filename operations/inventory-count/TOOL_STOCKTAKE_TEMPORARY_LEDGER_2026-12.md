@@ -3797,3 +3797,19 @@ Locker X: WNMU080608-GM ×5 نو؛ APKT 1604 PDTR ×3 نو؛ Laboni ARAS CCMT09T
 - Owner-defined physical label for this pallet: `Hand Tools` / `&` / `Wrenches` (three lines, exact capitalization).
 - Display name standardized to **Hand Tools & Wrenches**. Internal ID remains `HAND_TOOLS_HEX_TORX_SCREWDRIVERS`.
 - Future pallet labels must preserve the owner's exact capitalization and line layout; do not force all-uppercase/all-lowercase normalization.
+
+
+## ۸۶) افزودن دو ابزار به پالت Hand Tools & Wrenches — 2026-12-20
+
+- محل هر دو قلم: Locker Z / کمد Z، کارگاه اصلی.
+- برند خام هر دو: متفرقه.
+- وضعیت نو/کارکرده بودن در اعلام مالک مشخص نشده؛ وضعیت «اعلام‌نشده» حفظ می‌شود.
+- این دو قلم به‌عنوان ردیف‌های جدید به موجودی قبلی متصل شدند؛ هیچ قلم قبلی حذف یا ادغام نشد.
+
+| شناسه | گروه | کد/اندازه خام | تعداد | وضعیت | توضیح |
+|---|---|---|---:|---|---|
+| HND-OBS-010 | آلن S2 | H5 | 1 | اعلام‌نشده | S2 عیناً حفظ شد؛ مشابه HND-OBS-008 از نظر نوع/سایز، اما برند متفاوت |
+| HND-OBS-011 | آلن ستاره‌ای دسته‌پرچمی | T8 | 1 | اعلام‌نشده | کلید Torx دسته‌پرچمی؛ مشابه سایزی HND-OBS-002 اما فرم متفاوت |
+
+- جمع پالت Hand Tools & Wrenches: **11 ردیف و 14 عدد**؛ 12 عدد قبلی نو، 2 عدد جدید با وضعیت اعلام‌نشده.
+- این ثبت افزایش دو عددی موجودی همین پالت در محل Z طبق اعلام مالک است؛ خرید/تاریخ تأمین استنتاج نمی‌شود.

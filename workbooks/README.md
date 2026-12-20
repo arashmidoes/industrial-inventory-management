@@ -56,15 +56,11 @@
 Governing policies: `docs/FILE_STORAGE_AND_RELEASE_POLICY.md` and `docs/WORKBOOK_VERSION_RETENTION.md`.
 
 
-## Dropbox public mirror
-- Governing protocol: `docs/PROJECT_PUBLIC_MIRROR_AND_DROPBOX_PROTOCOL.md`.
-- Intended public root: `/NirooFath-Project/10_Workbooks/`.
-- Public folder URL: `PENDING_OWNER_SETUP` — owner must create the root folder and enable Anyone with the link in Dropbox Web.
-- No private/no_one/team links are permitted. Current Dropbox connector cannot create public links; do not use its private-link operation.
-- After owner supplies a public URL, verify anonymous view/download, upload versioned staging/release artifacts, then re-download and compare SHA-256 and size before marking `PUBLIC_MIRROR_VERIFIED`.
-
-
-## Dropbox public mirror — verified setup
-- Root: `/NirooFath-Project/10_Workbooks/`.
-- Public parent folder: https://www.dropbox.com/scl/fo/deb7am989iucy4rdr21a2/ALHFVsjrdAcLbXfGTkiAARk?rlkey=kiz8tnmsj0g9zr153y6o3boy5&dl=0 (public/view/download enabled; anonymous download test pending).
-- Workbook binaries are not yet uploaded; v0.2.0 remains `UPLOAD_BLOCKED` until uploaded and re-downloaded with matching SHA-256/size.
+## Dropbox public mirror — وضعیت بازبینی‌شده 2026-12-20
+- مرجع: `docs/PROJECT_PUBLIC_MIRROR_AND_DROPBOX_PROTOCOL.md`.
+- ریشه واقعی: `/NirooFath-Project/`؛ لینک عمومی با audience=public، access=view و allow_download=true تأیید شده است.
+- لینک عمومی پوشه: https://www.dropbox.com/scl/fo/deb7am989iucy4rdr21a2/ALHFVsjrdAcLbXfGTkiAARk?rlkey=kiz8tnmsj0g9zr153y6o3boy5&dl=0
+- یک لینک قدیمی no_one/edit برای همان ریشه هنوز وجود دارد؛ ابزار متصل revoke/unshare ندارد و مالک باید آن را از Dropbox Web لغو کند. هیچ لینک خصوصی جدیدی ساخته نشد.
+- آزمون ناشناس مشاهده/دانلود و آزمون شبکه مستقل هنوز NOT_TESTED است.
+- مسیرهای `10_Workbooks/Staging/` و `10_Workbooks/Releases/` در Dropbox فعلاً خالی‌اند؛ هیچ باینری workbook بارگذاری نشده است. v0.2.0 همچنان UPLOAD_BLOCKED است و v0.1 فقط سابقه GitHub دارد.
+- ساختارهای Exports و Offline Bundles نیز در ممیزی 2026-12-20 خالی بودند.

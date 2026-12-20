@@ -1006,10 +1006,16 @@ README، معماری کلان، پروتکل به‌روزرسانی گفتگو
 - سه ابزارگیر بی‌مدل و سه پیچ کولت انتقالی سابقه 2026-12-08 با مشخصات تکمیل شدند: 2 عدد MGEHL2020-3، یک عدد MBC EM90، و 3 عدد پیچ BT40-45؛ محل فعلی هر شش در Z و وضعیت نو است.
 - سه آربور FMB قبلاً ثبت‌شده در کمد آهنی نیز به Locker Z منتقل شدند؛ هر سه نو. جمع انتقال/اصلاح محل: 9 عدد، بدون افزایش خرید/موجودی جدید.
 - تفسیر فنی: MGEHL2020-3 هولدر شیارزنی چپ‌گرد 20×20 برای MGMN300؛ MBC EM90 فرز شانه 90 درجه D20 W20 L150 با APKT1003؛ FMBها آربور کف‌تراش هستند، نه کولت فنری. کدهای D08F13 و 01243223 و معنای 45 همچنان PENDING.
-- پالت جدید  با نام «Hand Tools – Hex Keys, Torx Keys & Screwdrivers» در Locker Z ثبت شد: 9 ردیف شناسنامه‌ای، 12 عدد نو (KOMKO 4، VESSEL 2، MASTER 3، Akt 1، متفرقه 2).
+- پالت جدید  با نام «Hand Tools & Wrenches» در Locker Z ثبت شد: 9 ردیف شناسنامه‌ای، 12 عدد نو (KOMKO 4، VESSEL 2، MASTER 3، Akt 1، متفرقه 2).
 - سوابق کمد Z از نظر فرزهای تازه‌تیزشده: پنج گروه/بچ مستقل ثبت‌شده، جمع 164 عدد؛ تفکیک D12 شامل 72 عدد (53+19) و 37 عدد مستقل، D16=20، D14=14، D10=21. تعداد فیزیکی پالت‌های D12 در سوابق با شناسه فیزیکی مجزا احراز نشده است.
 
 
 #### Naming standardization — 2026-12-20
-- Pallet identifier and name standardized to `HAND_TOOLS_HEX_TORX_SCREWDRIVERS` / **Hand Tools – Hex Keys, Torx Keys & Screwdrivers**; numeric suffix removed because pallet numbering is not used consistently.
+- Pallet identifier and name standardized to `HAND_TOOLS_HEX_TORX_SCREWDRIVERS` / **Hand Tools & Wrenches**; numeric suffix removed because pallet numbering is not used consistently.
 - Physical contents remain 9 catalog rows / 12 new hand tools in Locker Z; no stock movement or quantity change.
+
+
+#### Physical pallet label convention — 2026-12-20
+- Owner-defined physical label for this pallet: `Hand Tools` / `&` / `Wrenches` (three lines, exact capitalization).
+- Display name standardized to **Hand Tools & Wrenches**. Internal ID remains `HAND_TOOLS_HEX_TORX_SCREWDRIVERS`.
+- Future pallet labels must preserve the owner's exact capitalization and line layout; do not force all-uppercase/all-lowercase normalization.

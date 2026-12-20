@@ -11,7 +11,10 @@
 
 ---
 
-> **زیرساخت عمومی Dropbox — 2026-12-19:** پوشه عمومی view-only و File Request دریافت upload-only فعال‌اند. راهنمای عامل مستقل در Dropbox/00_Project_Docs/AI_AGENT_START_HERE_FA.md قرار دارد؛ لینک‌ها در AI_START_HERE.md و پروتکل Dropbox ثبت شده‌اند.
+> **زیرساخت عمومی Dropbox — 2026-12-19:**
+> **ممیزی سراسری — 2026-12-20:** آخرین main مبنا `b00cffb9b378eb478f303de7b6647271269f85e5`، درخت 121 entry و backup `backup/pre-full-sync-2026-12-20`. گام بعدی ثبت هولدرهای اینسرت‌خور است؛ کاتالوگ کولت‌چاک‌ها قبلاً تکمیل شده. جزئیات و محدودیت‌ها: [گزارش ممیزی سراسری](operations/analysis-log/2026-12-20-full-project-refresh.md).
+ 
+ پوشه عمومی view-only و File Request دریافت upload-only فعال‌اند. راهنمای عامل مستقل در Dropbox/00_Project_Docs/AI_AGENT_START_HERE_FA.md قرار دارد؛ لینک‌ها در AI_START_HERE.md و پروتکل Dropbox ثبت شده‌اند.
 
 > **همگام‌سازی پروتکلی — 2026-12-19:** فرمان «خفن آپدیت شو» به معنی ممیزی و همگام‌سازی سراسری همه حوزه‌های پروژه و اتوماسیون‌های قابل مشاهده است. مرجع الزام‌آور: [پروتکل به‌روزرسانی گفتگو](docs/CHAT_UPDATE_PROTOCOL.md)، بخش 15.
 

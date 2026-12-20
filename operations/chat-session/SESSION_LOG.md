@@ -896,3 +896,15 @@
 - موارد باز و محدودیت‌ها در FULL-SYNC-20261220-002 ثبت شد.
 
 - پس از کشف همان تعارض در دو دفتر مادر مصرفی، اصلاحیه تقدم مرز فیزیکی در LIVE_CONSUMABLE_TOOL_CIRCULATION.md و QUARTERLY_DELIVERY_REGISTER.md نیز append شد؛ تاریخچه قبلی حذف نشد.
+
+
+## SESSION-UPDATE — 2026-12-20 — ممیزی سراسری و دروازه Excel
+- main مبنا: `49493117b81efcbcb568a8a9501dbba7a6994757`; 151 commit جلوتر از checkpoint قبلی `fc921df0ccb62a4edb04e6f2d0fb82a2a9d74d2e`.
+- فرمان «خفن آپدیت شو» طبق بخش 15 CHAT_UPDATE_PROTOCOL اجرا شد؛ اسناد حاکمیتی، چهار دفتر مادر، کاتالوگ‌ها، استانداردها، backlog، وضعیت، Excel source/tests، GitHub، دو اتوماسیون و Dropbox در حد دسترسی ابزار بررسی شدند.
+- backup پیش از تغییر: `backup/pre-full-audit-excel-2026-12-20`; شاخه کاری: `ops/full-audit-excel-2026-12-20`.
+- تعارض قدیمی «تحویل به اپراتور/X پیش‌فرض ورود» در ANNUAL_STOCKTAKE_HISTORY پیدا و با الحاقیه تقدم مرز فیزیکی supersede شد. جدول مانده غیرمصرفی به‌صورت PENDING/NOT RECONCILED اضافه شد؛ دفتر گردش، دفتر فصلی و پروتکل نیز رویداد `EVT-20261220-007` را PENDING_SOURCE و 20 APMT را داخل عدد 141 ثبت کردند.
+- مانده کل کارگاه NOT RECONCILED؛ 217 snapshot اپراتورها و 240 جمع حسابی، موجودی کل نیستند. 164 End Mill در Locker Z خارج از چرخه است. 141 APMT + 24 WNMU = 165 اینسرت؛ 20 عدد تحویل‌شده به سعید در 141 منظور شده‌اند.
+- v0.2.0 به دلیل مدل موجودی مکانی با قاعده مرز فیزیکی سازگار نیست؛ هیچ باینری تازه ساخته/منتشر نشد. Excel Desktop/VBA در دسترس نبود. مسیر بعدی بازطراحی نسخه staging با PENDING و DEMO جداست.
+- GitHub PR #14 merged؛ PR #1 و #4 باز؛ ruleset enforcement خاموش؛ workflow definitions از اتصال فعلی قابل بازیابی نبودند. Dropbox public/view/download در metadata تأیید، لینک قدیمی no_one/edit هنوز موجود، آزمون ناشناس انجام نشد؛ Staging/Releases خالی.
+- اتوماسیون Excel enabled/active و اجرای جاری در peek برابر in_progress بود؛ گزارش روزانه enabled/active. هیچ schedule/status تغییر نکرد.
+- گزارش ممیزی: `operations/analysis-log/2026-12-20-full-audit-excel-gate.md`.

@@ -1,7 +1,7 @@
-# کاتالوگ Hand Tools – Hex Keys, Torx Keys & Screwdrivers — آذر ۱۴۰۵
+# کاتالوگ Hand Tools & Wrenches — آذر ۱۴۰۵
 
 - Pallet ID: `HAND_TOOLS_HEX_TORX_SCREWDRIVERS`
-- Pallet Name: **Hand Tools – Hex Keys, Torx Keys & Screwdrivers**
+- Pallet Name: **Hand Tools & Wrenches**
 - محل فعلی: Locker Z / کمد Z، کارگاه اصلی
 - تاریخ ثبت: 2026-12-20
 - وضعیت همه اقلام: نو، طبق اعلام مستقیم مالک
@@ -34,3 +34,16 @@
 ## Naming and identification update — 2026-12-20
 - The previous informal Persian title and numbered identifier were replaced by the stable, descriptive system identifier `HAND_TOOLS_HEX_TORX_SCREWDRIVERS`.
 - No physical inventory, item identity, quantity, condition, or storage location was changed.
+
+
+## Physical label and naming convention — 2026-12-20
+- Physical pallet label, preserving capitalization and line breaks:
+
+  `Hand Tools`
+
+  `&`
+
+  `Wrenches`
+- Display name in project records: **Hand Tools & Wrenches**.
+- Stable system identifier remains `HAND_TOOLS_HEX_TORX_SCREWDRIVERS`; it is an internal key, not the physical label.
+- Future pallet labels should preserve the owner's chosen uppercase/lowercase styling and readable line layout exactly; do not auto-normalize capitalization.

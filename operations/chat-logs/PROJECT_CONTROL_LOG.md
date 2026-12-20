@@ -200,5 +200,10 @@ undefined
 #### تکمیل هویت و جابه‌جایی اقلام به Locker Z + ایجاد پالت ابزار دستی — 2026-12-20
 - شناسایی سه ابزارگیر بی‌مدل و سه پیچ کولت انتقالی سابقه X→Y: MGEHL2020-3 ×2، MBC EM90 ×1، BT40-45 ×3؛ محل فعلی Z، همه نو.
 - انتقال سه آربور FMB موجود از X به Z: SK40-FMB27-60، BT40-FMB27-60، SK40-FMB32-60؛ همه نو. جمع اقلام جابه‌جاشده/تکمیل‌شده 9 عدد؛ بدون افزایش خرید.
-- ایجاد پالت  «پالت آچارهای آلن، تورکس و پیچ‌گوشتی‌ها» در Z، 12 عدد نو در 9 ردیف.
+- ایجاد پالت  «Hand Tools – Hex Keys, Torx Keys & Screwdrivers» در Z، 12 عدد نو در 9 ردیف.
 - تفسیرهای فنی در کاتالوگ ثبت شد؛ D08F13، 01243223 و معنای 45 بدون سند PENDING ماندند. FMB به‌عنوان آربور کف‌تراش از کولت فنری مستقل تفکیک شد.
+
+
+#### Naming standardization — 2026-12-20
+- Pallet identifier and name standardized to `HAND_TOOLS_HEX_TORX_SCREWDRIVERS` / **Hand Tools – Hex Keys, Torx Keys & Screwdrivers**; numeric suffix removed because pallet numbering is not used consistently.
+- Physical contents remain 9 catalog rows / 12 new hand tools in Locker Z; no stock movement or quantity change.

@@ -122,4 +122,6 @@ undefined
 - هیچ تعداد، محل، وضعیت فیزیکی یا رویداد گردش تغییر نکرد. snapshot اپراتورها 217 قلم باقی ماند. چهار فایل XLSM فقط ایستا خوانده شدند؛ هیچ‌کدام ویرایش یا VBA اجرا نشد.
 - فایل‌های تغییرکرده: `operations/inventory-count/TOOL_ACCESSORY_CATALOG_TEMPORARY_2026-12.md`؛ `operations/inventory-count/TOOL_PRODUCT_CATALOG_TEMPORARY_2026-12.md`؛ `docs/PROJECT_STATUS.md`. فایل جدید و دو فایل به‌روزشده از main بازخوانی شدند؛ کنترل‌های محتوایی اصلی PASS.
 - commitهای ثبت فایل‌ها به‌ترتیب: `6e49959f4f49f12284fd002b1c8b7de882391f9f`، `f1046349e3517a3b92e30d45126bf46479a35842`، `26652cf5a56f454e062de108e1ee80ebe3b8804d`.
+- بررسی تکمیلی سازنده: فهرست رسمی DESKAR مدل‌های TNMG160408-HA و TNMG160408R-S را در LF6118 نشان می‌دهد، اما پسوند خام TNMG160408-HS را تأیید نمی‌کند؛ KJ-INS-018 با همان raw در PENDING باقی ماند و به HA/R-S تبدیل نشد. منبع: https://deskar.cn/en/?page_id=1487.
+- فایل کاتالوگ ابزار برشی پس از این بررسی دوباره به‌روزرسانی و از main بازخوانی شد؛ هیچ SKU یا سازگاری جدیدی از روی شباهت پسوندها ساخته نشد.
 - XREF: `CATALOG-UPDATE` | `PC-019` | دفتر شمارش بخش 82 | `EVT-20261219-015` | `ST-017` | `PC-018`.

@@ -3761,9 +3761,9 @@ Locker X: WNMU080608-GM ×5 نو؛ APKT 1604 PDTR ×3 نو؛ Laboni ARAS CCMT09T
 - منبع تفسیر FMB: جداول سازنده آربورهای FMB برای رابط‌های BT/SK و اندازه‌های 27/32 و طول 60؛ برند سازنده نمونه‌های فیزیکی اعلام نشده است.
 
 
-## ۸۵) ثبت Hand Tools – Hex Keys, Torx Keys & Screwdrivers در کمد Z — 2026-12-20
+## ۸۵) ثبت Hand Tools & Wrenches در کمد Z — 2026-12-20
 
-- نام پالت: **Hand Tools – Hex Keys, Torx Keys & Screwdrivers**.
+- نام پالت: **Hand Tools & Wrenches**.
 - شناسه پالت: HAND_TOOLS_HEX_TORX_SCREWDRIVERS.
 - محل: کمد Z، کارگاه اصلی.
 - وضعیت تمام اقلام طبق اعلام مالک: نو.
@@ -3789,5 +3789,11 @@ Locker X: WNMU080608-GM ×5 نو؛ APKT 1604 PDTR ×3 نو؛ Laboni ARAS CCMT09T
 
 
 #### Naming standardization — 2026-12-20
-- Pallet identifier and name standardized to `HAND_TOOLS_HEX_TORX_SCREWDRIVERS` / **Hand Tools – Hex Keys, Torx Keys & Screwdrivers**; numeric suffix removed because pallet numbering is not used consistently.
+- Pallet identifier and name standardized to `HAND_TOOLS_HEX_TORX_SCREWDRIVERS` / **Hand Tools & Wrenches**; numeric suffix removed because pallet numbering is not used consistently.
 - Physical contents remain 9 catalog rows / 12 new hand tools in Locker Z; no stock movement or quantity change.
+
+
+#### Physical pallet label convention — 2026-12-20
+- Owner-defined physical label for this pallet: `Hand Tools` / `&` / `Wrenches` (three lines, exact capitalization).
+- Display name standardized to **Hand Tools & Wrenches**. Internal ID remains `HAND_TOOLS_HEX_TORX_SCREWDRIVERS`.
+- Future pallet labels must preserve the owner's exact capitalization and line layout; do not force all-uppercase/all-lowercase normalization.

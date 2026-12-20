@@ -1,4 +1,17 @@
-# لاگ نشست پروژه
+#
+ 
+## SESSION-UPDATE — 2026-12-20 — FULL-SYNC-20261220-001
+- مبنای main: `b00cffb9b378eb478f303de7b6647271269f85e5`; backup: `backup/pre-full-sync-2026-12-20`; درخت 121 entry و کامل.
+- اسناد حاکمیت، معماری، استانداردها، کاتالوگ، دفتر شمارش بخش 82، دفتر گردش تا EVT-20261219-015، backlog، لاگ‌ها، workbook registry و پروتکل‌های گزارش/Dropbox/Excel بررسی شدند.
+- مرحله بعدی مالک: ثبت هولدرهای اینسرت‌خور؛ کولت‌چاک/هولدر کولت‌گیر قبلاً فهرست شده و بسته است. ورود با کد متنی مالک انجام می‌شود، نه عکس.
+- تصمیم‌های اخیر مالک درباره R-Type، هولدر قطر 32/20، اقلام استوک خاص، KJ-DRILL-002 و توقف تحلیل TOUCHPROB/MTA3/XCHU در کاتالوگ و PC-020 همگام شدند.
+- موجودی و گردش فیزیکی تغییر نکرد: snapshot 217؛ کاتالوگ محاسباتی 145 / 1,113.55 g؛ شمارش تا بخش 82 و گردش تا EVT-015.
+- دو اتوماسیون قابل مشاهده active/enabled؛ last_run و run_history خالی؛ scheduleها حفظ شدند.
+- Dropbox public root/view/download موجود؛ لینک no_one/edit قدیمی هنوز نیازمند لغو دستی مالک؛ آزمون ناشناس انجام نشده؛ Staging/Releases/Offline Bundles/AI inbox خالی.
+- PR #4 و #1 باز؛ Issue #2 و #3 باز؛ main protected=false. endpoint workflow محدودیت دسترسی داشت و workflow در درخت .github دیده نشد.
+- CONFLICT نسخه STD-HOLD-001: index=0.2، header سند=0.1؛ بدون اصلاح حدسی باقی ماند.
+- گزارش ممیزی: `operations/analysis-log/2026-12-20-full-project-refresh.md`.
+ لاگ نشست پروژه
 
 - تاریخ: 2026-12-05
 - مخزن: `arashmidoes/industrial-inventory-management`

@@ -894,3 +894,5 @@
 - Dropbox public link با audience=public/view/download تأیید شد؛ لینک قدیمی no_one/edit نیز هنوز موجود است و لغو آن از ابزار فعلی ممکن نبود. آزمون ناشناس انجام نشد.
 - هیچ موجودی فیزیکی، رویداد، workbook، VBA، release، PR، Issue یا سطح دسترسی تغییر نکرد. مانده کل کارگاه همچنان NOT RECONCILED.
 - موارد باز و محدودیت‌ها در FULL-SYNC-20261220-002 ثبت شد.
+
+- پس از کشف همان تعارض در دو دفتر مادر مصرفی، اصلاحیه تقدم مرز فیزیکی در LIVE_CONSUMABLE_TOOL_CIRCULATION.md و QUARTERLY_DELIVERY_REGISTER.md نیز append شد؛ تاریخچه قبلی حذف نشد.

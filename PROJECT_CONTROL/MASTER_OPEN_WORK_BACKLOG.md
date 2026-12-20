@@ -1,4 +1,16 @@
 # وضعیت جاری زیرساخت Dropbox — بازبینی 2026-12-19
+# نقطه کنترل جاری — 2026-12-20 / FULL-SYNC-20261220-001
+
+- [x] ممیزی سراسری GitHub main؛ 121 entry، درخت کامل، SHA مبنا `b00cffb9b378eb478f303de7b6647271269f85e5`.
+- [x] backup پیش از همگام‌سازی: `backup/pre-full-sync-2026-12-20`.
+- [x] ممیزی دو اتوماسیون قابل مشاهده؛ هر دو active/enabled و schedule بدون تغییر. last_run/run_history قابل مشاهده خالی است.
+- [x] ممیزی Dropbox؛ لینک عمومی view/download تأیید؛ لینک قدیمی no_one/edit برای لغو دستی مالک باز؛ Staging/Releases/Offline_Bundles/INBOX خالی.
+- [ ] **گام جاری کاتالوگ:** ثبت هولدرهای اینسرت‌خور (Indexable Insert Holders) از روی کدهای خوانده‌شده توسط مالک؛ هر مدل/قطعه مستقل، raw marking حفظ، منبع سازنده و مشخصات فنی جداگانه؛ رابطه اینسرت فقط با مدرک معتبر VERIFIED شود.
+- [x] دامنه کولت‌چاک/هولدر کولت‌گیر قبلاً فهرست شده و برای این مرحله بسته است؛ با هولدرهای اینسرت‌خور یا کولت‌های فنری مخلوط نشود.
+- [ ] تعارض نسخه STD-HOLD-001: STANDARDS_INDEX=0.2 در برابر header فایل=0.1؛ نیازمند تعیین تکلیف/تأیید مالک.
+- [ ] مالک لینک قدیمی Dropbox با audience=no_one و access_level=edit را از Dropbox Web لغو کند؛ ابزار متصل revoke ندارد.
+- XREF: `FULL-SYNC-20261220-001` | `PC-020`.
+
 
 - [x] اتصال Dropbox در ChatGPT تأیید شد و ابزارهای خواندن/نوشتن حساب در دسترس‌اند.
 - [x] پوشه `/NirooFath-Project/` ساخته شده و لینک public/view/download فعال است.

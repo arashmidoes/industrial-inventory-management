@@ -896,3 +896,14 @@
 - موارد باز و محدودیت‌ها در FULL-SYNC-20261220-002 ثبت شد.
 
 - پس از کشف همان تعارض در دو دفتر مادر مصرفی، اصلاحیه تقدم مرز فیزیکی در LIVE_CONSUMABLE_TOOL_CIRCULATION.md و QUARTERLY_DELIVERY_REGISTER.md نیز append شد؛ تاریخچه قبلی حذف نشد.
+
+
+## SESSION-20261221 — صف تغییرات Excel و تحویل D8 همتی
+
+- GitHub main در آغاز کار روی 49493117b81efcbcb568a8a9501dbba7a6994757 بود؛ backup و work branch بر همین مبنا ساخته شدند.
+- صف EXCEL-CHANGE-QUEUE-001 در workbooks/EXCEL_CHANGE_REQUEST_QUEUE.md ایجاد شد؛ نیازمندی‌های مالک و پیشنهادهای دستیار با وضعیت مجزا ثبت شدند.
+- EVT-20261221-001: دو Ball Nose End Mill D8 مدل R4*16*D8*60L*2F به امیرحسین همتی ساعت 08:15 تحویل شد؛ در دفتر تحویلی، دفتر گردش زنده و لاگ گردش ثبت شد.
+- چون «انبار» به‌تنهایی مبدأ نسبت به مرز فیزیکی کارگاه را مشخص نمی‌کند، رویداد PENDING_SOURCE است و موجودی تجمیعی افزایش داده نشد.
+- مالک تغییر ساختار گزارش‌گیری را اعلام کرد اما جزئیات در اسناد مرجع پیدا نشد؛ PENDING_OWNER_DETAILS ثبت شد و baseline/قالب دست‌نخورده ماند.
+- اتوماسیون گزارش‌گیری enabled/active بود اما run history خالی بود؛ اتوماسیون Excel enabled/active بود و آخرین run در 2026-12-20 completed ثبت شده بود.
+- XREF: PC-019؛ ST-018؛ EVT-20261221-001؛ EXCEL-CHANGE-QUEUE-001.

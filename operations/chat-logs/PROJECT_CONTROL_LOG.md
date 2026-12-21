@@ -1,11 +1,13 @@
 # لاگ گفتگو — کنترل پروژه
 
 ## نقطه شروع جاری
-- تاریخ: 2026-12-20
-- آخرین ورودی: `PC-019`
+- تاریخ: 2026-12-21
+- آخرین ورودی: `PC-022`
 - ورودی‌های نگهداری‌شده: 10 از 10
 - آخرین main مبنای ممیزی پیش از بسته جاری: `9a34afda8107b9a9c2a5c27d005acf2852cd584a`؛ آخرین main پیش از ثبت PC-019: `26652cf5a56f454e062de108e1ee80ebe3b8804d`.
 - backup پیش از بسته جاری: `backup/pre-catalog-update-2026-12-20`؛ از SHA مبنای `9a34afda8107b9a9c2a5c27d005acf2852cd584a` ساخته شد.
+- آخرین main بررسی‌شده برای بسته جاری: `49493117b81efcbcb568a8a9501dbba7a6994757`؛ PR #16 مبنای پروتکل و PR #17 بسته وابسته صف Excel/تحویل است.
+- شاخه کاری جاری: `ops/excel-queue-and-hamati-d8-delivery-2026-12-21`؛ head `fd3d295c5123312e9f5602e9cba7472d568ddab1`؛ backup نهایی با شاخه کاری identical است.
 - مرجع مرکزی: `docs/CHAT_MEMORY_AND_CROSS_CHAT_SYNC.md` (CHAT-SYNC-001).
 - وضعیت PRهای #1 و #4 فقط در snapshot قبلی باز/Draft/diverged گزارش شده‌اند و در این نوبت از ابزار فعلی به‌طور مستقل قابل refresh نبودند؛ Issues #2 و #3 در بررسی جاری باز بودند.
 - وضعیت امنیت شاخه: آخرین snapshot قبلی `main protected=false` و ruleset enforcement خاموش بود؛ endpoint لازم برای تأیید مجدد در این نوبت در دسترس نبود.

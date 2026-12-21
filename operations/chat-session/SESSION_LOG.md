@@ -922,3 +922,9 @@
 - ثبت تحویل فردی ابوالفضل همان شناسه EVT را دارد و به‌عنوان افزایش دوم محاسبه نمی‌شود.
 - چهار دفتر مادر/پروتکل همگام شدند: LIVE_CONSUMABLE_TOOL_CIRCULATION، QUARTERLY_DELIVERY_REGISTER، NONCONSUMABLE_TOOL_REGISTER (بدون تغییر داده‌ای)، ANNUAL_STOCKTAKE_HISTORY؛ پروتکل مشترک نیز قاعده مبدأ را دریافت کرد.
 - XREF: EVT-20261221-004؛ PC-021؛ PR #24.
+
+## تکمیل roll-forward پس از تأیید مبدأ EVT-001 و EVT-004 — 2026-12-21
+- هر دو مبدأ «انبار» در EVT-20261221-001 و EVT-20261221-004 طبق قاعده مالک، انبار اصلی/مرکزی خارج از مرز کارگاه تأیید شدند.
+- اثرها یک‌بار: +2 Ball Nose D8 و +20 WNMU؛ رویدادهای تحویل فردی فقط تاریخچه دارنده‌اند.
+- roll-forward حسابی snapshot چهار اپراتور 217 با +20 APMT، +3 End Mill D3، +2 Ball Nose D8 و +20 WNMU برابر 262 است؛ این عدد موجودی قطعی کل کارگاه نیست.
+- XREF: EVT-20261221-001 | EVT-20261221-004 | LIVE_CONSUMABLE_TOOL_CIRCULATION | QUARTERLY_DELIVERY_REGISTER.

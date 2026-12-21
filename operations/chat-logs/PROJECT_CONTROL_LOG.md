@@ -246,3 +246,14 @@ undefined
 - `EVT-20261221-001` از PENDING_SOURCE به CONFIRMED_MAIN_WAREHOUSE_TO_WORKSHOP اصلاح شد؛ +2 Ball Nose End Mill D8.
 - سه حساب وزنی SPECIAL_INSERT / COMMON_INSERT / TURNING_INSERT به گردش، کاتالوگ و صف Excel اضافه شد؛ وزن نظری و وزن واقعی ضایعات جدا هستند؛ گروه نامعلوم حدس زده نمی‌شود.
 - `D-14 k-816` یک عدد Locker X در EVT-20261219-013 است؛ وزن نامعلوم، K816-specific/special، تعیین نسبت نهایی به TURNING_INSERT معلق.
+
+
+## PC-021 — تصویب پروتکل دائمی Catalog-First برای همه ابزارها — 2026-12-21
+
+- به درخواست مستقیم مالک، پروتکل IP-IDENT-CATALOG-001 برای همه ابزارها و متعلقات ایجاد شد: حفظ داده خام، جست‌وجوی کاتالوگ داخلی، تحقیق سازنده/استاندارد، ساخت یا تکمیل شناسنامه، ثبت نمونه فیزیکی، فهرست مستقل دارایی‌های اساسی، سلامت، ماتریس سازگاری، پالت‌بندی مستدل و کنترل دوباره‌شماری.
+- ترتیب اجباری است: کاتالوگ پیش از انبارگردانی/دارایی؛ در نبود شواهد کافی، ثبت مشاهده‌ای PENDING مجاز است اما هویت/سازگاری/سلامت قطعی حدس زده نمی‌شود.
+- تغییر ماهوی این پروتکل بدون تأیید صریح مالک ممنوع است.
+- پروتکل در MASTER_PROJECT/UNIVERSAL_TOOL_IDENTIFICATION_CATALOG_REGISTRATION_AND_CONTROL_PROTOCOL.md و فهرست مرکزی docs/STANDARDS_INDEX.md ثبت شد.
+- backup پیش از تغییر: backup/pre-universal-identification-catalog-registration-2026-12-21؛ شاخه کاری: ops/universal-identification-catalog-registration-protocol-2026-12-21.
+- ممیزی قبلی چهار مشاهده IHD-OBS-001 تا IHD-OBS-004 عرفان نشان می‌دهد شناسنامه‌های موقت موجودند، اما وضعیت شناسایی آن‌ها PENDING و روابط اینسرت VERIFIED نشده است؛ آن‌ها نباید به‌عنوان کاتالوگ فنی تکمیل‌شده معرفی شوند.
+- XREF: STD-HOLD-001، STD-CATALOG-001، STD-TOOLCHAIN-001، INDEXABLE-HOLDER-CATALOG-TEMP-2026-12.

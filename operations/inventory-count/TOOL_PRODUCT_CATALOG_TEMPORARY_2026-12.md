@@ -515,3 +515,31 @@
 - کد/بسته‌بندی استوک در دسترس نیست؛ فیلدهای کد سازنده/برند/بسته‌بندی برای این گروه به‌عنوان اطلاعات موجود نیستند، نه کار باز برای پیگیری.
 - گروه وزنی: COMMON_INSERT؛ جزئیات فنی ریز عمداً خارج از دامنه ثبت عملیاتی است.
 - وزن هولدر K816 برابر 0.367 kg همچنان از وزن اینسرت‌ها جداست.
+
+
+## 26) تکمیل کاتالوگ ابزارگیرهای خانواده SK40 هرمل/میکرون — ممیزی 2026-12-21
+
+دامنه فیزیکی این مجموعه طبق دفتر انبارگردانی، **37 ابزارگیر** است که در مرحله شمارش به‌صورت مشترک برای خانواده ماشین‌های Hermle U 630 T MA 97-F 011 و MIKRON VCE 800+ 0224 ثبت شده‌اند. تا تخصیص فیزیکی جداگانه، هیچ‌یک از 37 نمونه به‌طور انحصاری به عرفان یا سعید نسبت داده نمی‌شود.
+
+### شناسنامه‌های تکمیل‌شده/تطبیق‌شده
+
+| کد خام/نرمال‌شده | هویت فنی کاتالوگی | مشخصات مستند | سطح شواهد و محدودیت |
+|---|---|---|---|
+| SK40-MTA3-75 | SK40 Morse Taper Holder, MTA3 | رابط SK40؛ مادگی مورس شماره 3؛ قطر بیرونی بدنه 40 mm؛ طول کاری کد 75 mm؛ ابعاد مرجع Parfaite: d=23.825 mm، D=40 mm، L=75 mm، L1=55.9 mm | CORROBORATED؛ Parfaite و LI KANG هر دو مدل SK40-MTA3-75 را فهرست می‌کنند. تطبیق قطعه فیزیکی و نوع زبانه/گیرش داخلی با عکس لازم است. |
+| SK40-3/26-100 | SK40 ER40 Collet Chuck | رابط SK40؛ سیستم ER40؛ بازه گیرش 3–26 mm؛ طول اسمی A=100 mm؛ قطر بدنه مرجع 63 mm | CORROBORATED؛ تطبیق دقیق کد Premio Tools. متن خام «شبیه ER40» حفظ می‌شود. برند نمونه فیزیکی معلوم نیست. |
+| SK40-TOUCHPROB | SK40-mounted touch probe / probe assembly — identity provisional | کد خام فقط وجود یک مجموعه با رابط SK40 و نام TOUCHPROB را نشان می‌دهد؛ نوع دقیق (tool setter، touch probe، probe extension یا assembly) و سازنده/مدل مشخص نیست. | OWNER-DECLARED + INSUFFICIENT-EVIDENCE؛ نمونه در شمارش خراب اعلام شده. تا دریافت عکس و حک، فقط شناسنامه مشاهده‌ای PENDING؛ هیچ سازگاری عملکردی یا قابلیت اندازه‌گیری تأیید نمی‌شود. |
+
+### منابع فنی
+
+1. Parfaite, SK-MTA Morse Taper Holder: https://parfaite.com/en/product/sk-mta/ — مدل SK40 MTA3-075، MT No.3، d=23.825، D=40، L=75، L1=55.9.
+2. LI KANG Industry, SK40 MTA catalog table: https://www.tmts.tw/storage/files/378ae37dccdd.pdf — مدل SK40-MTA3-75، D=40، L=75، MT No.3.
+3. Premio Tools, SK40-3/26-100 ER40: https://premio-tools.de/p/spannfutter-sk40-326-100-er40-din-69871ad_id945 — SK40، A=100، D=63، ER40، Spannbereich 3–26.
+4. HEIDENHAIN touch probes overview (technology reference only; not a match to the SK40 sample): https://www.heidenhain.com/sv-se/produkter/touchprobar-och-kamerasystem/verktygsavkaennare-1/tt-160 — illustrates that touch probes are dedicated measurement assemblies; does not identify the owner's sample.
+
+### اصلاح طبقه‌بندی
+
+- MTA3-75 ابزارگیر مورس برای ابزارهای دارای ساق MT3 است؛ آن را با ER-collet chuck یا Weldon اشتباه نگیرید.
+- 3/26-100 با شواهد موجود یک کولت‌چاک ER40 با بازه گیرش 3–26 mm است؛ با این حال تطبیق فیزیکی قطعه و برند همچنان نامعلوم است.
+- TOUCHPROB فقط به‌عنوان مشاهده/کد خام ثبت می‌شود و تا عکس/حک دقیق، شناسنامه قطعی سازنده یا رابطه سازگاری VERIFIED ندارد.
+- کدهای SLA و FMB و APU موجود در بخش‌های قبلی، تعریف محصول کاتالوگی دارند؛ نمونه‌های تکراری هر کد باید به همان محصول و نمونه فیزیکی مستقل متصل بمانند، نه اینکه محصول تکراری ساخته شود.
+- سلامت فیزیکی 37 نمونه طبق ورودی مالک در دفتر شمارش حفظ می‌شود: 30 سالم، 5 نیازمند تعمیر، 2 خراب. این وضعیت برای هر نمونه مستقل است و از روی نام محصول تعمیم داده نمی‌شود.

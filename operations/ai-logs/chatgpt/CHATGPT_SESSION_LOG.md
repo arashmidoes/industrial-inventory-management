@@ -584,3 +584,11 @@
 - prompt اتوماسیون «ممیزی سراسری و توسعه Excel» به همین قاعده الحاق شد؛ زمان‌بندی روزانه 23:00 Asia/Tehran و enabled status بدون تغییر ماند.
 - backup branch: backup/pre-excel-change-trigger-2026-12-21؛ work branch: policy/excel-change-trigger-2026-12-21.
 - هیچ workbookی در این اقدام ساخته یا ویرایش نشد؛ این اجرا صرفاً اصلاح سیاست/ساختار و prompt اتوماسیون بود.
+
+
+### 2026-12-21 — Excel change register, reporting automation check and Ball Nose delivery
+- Created `PROJECT_CONTROL/EXCEL_CHANGE_REQUEST_REGISTER.md` with owner-approved Excel requirements, assistant proposals marked PROPOSED, and pending reporting-structure details.
+- Added section 12 to the Excel/reporting automation protocol; nightly Excel automation must read the register and process APPROVED items while leaving PROPOSED items for owner approval.
+- Reporting automation peek: enabled/active, no run history yet. It was updated at 19:38 Asia/Tehran on 2026-12-20, after that day's 19:00 target; next scheduled run is 2026-12-21 19:00. No failed run is recorded.
+- Recorded `EVT-20261221-001`: 2 Ball Nose End Mill D8, `R4*16*D8*60L*2F`, delivered to Amirhossein Hemmati at 08:15. Separate from `EVT-20261219-002`; condition unknown; source boundary PENDING_SOURCE.
+- Cross references: `ST-018`, `PC-020`, `RG-001`, `EXR-013`.

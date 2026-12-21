@@ -64,3 +64,11 @@ Governing policies: `docs/FILE_STORAGE_AND_RELEASE_POLICY.md` and `docs/WORKBOOK
 - آزمون ناشناس مشاهده/دانلود و آزمون شبکه مستقل هنوز NOT_TESTED است.
 - مسیرهای `10_Workbooks/Staging/` و `10_Workbooks/Releases/` در Dropbox فعلاً خالی‌اند؛ هیچ باینری workbook بارگذاری نشده است. v0.2.0 همچنان UPLOAD_BLOCKED است و v0.1 فقط سابقه GitHub دارد.
 - ساختارهای Exports و Offline Bundles نیز در ممیزی 2026-12-20 خالی بودند.
+
+
+## Excel change request queue
+
+- Canonical request/proposal queue: workbooks/EXCEL_CHANGE_REQUEST_QUEUE.md (EXCEL-CHANGE-QUEUE-001).
+- Every nightly Excel automation run must read and process the queue, map each open request to all dependent workbooks, and record build/version, watermark, tests and status.
+- Owner requests and assistant proposals must remain clearly distinguished. Policy, inventory, permission and reporting-baseline changes require owner approval.
+- A queue entry is not a physical stock transaction. Only canonical approved records may feed workbook data.

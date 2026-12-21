@@ -911,3 +911,6 @@
 
 
 - تکمیل بعدی: prompt هر دو اتوماسیون با پروتکل جاری همگام شد؛ هر دو update موفق بودند و schedule/enabled دست‌نخورده ماند (گزارش 19:00، Excel 23:00 Asia/Tehran).
+
+
+- PR #17 برای دفتر درخواست‌های Excel و رویداد EVT-20261221-001 ساخته شد: https://github.com/arashmidoes/industrial-inventory-management/pull/17 . PR #17 وابسته به PR #16 است و هنوز Draft/open است؛ هیچ‌کدام ادغام نشده‌اند.

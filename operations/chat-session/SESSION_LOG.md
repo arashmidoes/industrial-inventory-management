@@ -963,3 +963,9 @@
 - Backup branch: `backup/pre-needs-repair-broken-holder-stocktake-2026-12-22`.
 - Work branch / PR: `ops/full-project-sync-2026-12-21` / PR #26؛ merge انجام نشد.
 - XREF: ST-023؛ IHD-MOD-015..027؛ HLD-NR-*؛ HLD-BRK-*؛ بخش 88 دفتر شمارش.
+
+
+### اصلاحیه نشست 2026-12-22 — کنترل شمارش Broken
+- بازشماری فهرست خام مالک، 11 قلم Broken را نشان داد؛ در جدول اولیه 10 ردیف تفصیلی ثبت شده بود.
+- قلم مستقل دوم با توصیف خام `20-150 / ADMT..12` جا افتاده بود؛ با IHD-MOD-028 و HLD-BRK-UNKNOWN-20-L150-003 افزوده و read-back شد.
+- تعداد نهایی مدل‌های موقت این مرحله 14 و تعداد دارایی‌های فیزیکی 15 است: 4 Needs Repair و 11 Broken.

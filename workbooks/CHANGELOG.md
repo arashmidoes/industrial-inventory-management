@@ -13,3 +13,12 @@
 
 ## v0.1 — 2026-12-15 — Initial prototype
 - Historical prototype retained unchanged at staging/NirooFath_Inventory_Control_v0.1.xlsx.
+
+
+## v0.4.0 — 2026-12-22 — full-project-domain staging snapshot
+- Build ID `NF-EXCEL-20261222-004`; base main `62951b5c4cb1a36e1c6a7fa538b2a48500991186`.
+- 20 sheets: project architecture/status, catalog, workshop balance, events, deliveries, SK40 and insert-holder assets, collet holders, screws, machines, snapshots, data quality, change queue, sources, Locker Z and reporting scaffold.
+- Read-back, ZIP integrity and local JSON rebuild/all-cell comparison tests PASS.
+- Main workshop total remains NOT RECONCILED; no local snapshot totals were combined.
+- Excel Desktop/VBA UNTESTED; local-only staging; no binary upload or release.
+- Historical line-item stocktake and full production/material lifecycle imports remain open.

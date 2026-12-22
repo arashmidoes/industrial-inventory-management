@@ -91,7 +91,7 @@
 |---|---|---|---|---|---|
 | HLD-NR-D32-AP16-001 | IHD-MOD-015 متفرقه D32/L150 AP..16 | نیازمند تعمیر | Needs Repair | Needs Repair | مدل/برند نامشخص |
 | HLD-NR-D32-AP16-002 | IHD-MOD-015 متفرقه D32/L150 AP..16 | نیازمند تعمیر | Needs Repair | Needs Repair | مدل/برند نامشخص |
-| HLD-NR-TEKNIK-ADMT12-001 | IHD-MOD-016 TEKNIK 20-72-L150-C20 ADMT12 | نیازمند تعمیر | Needs Repair | Needs Repair | تطبیق خانواده محتمل؛ raw code unresolved |
+| HLD-NR-TEKNIK-ADMT12-001 | IHD-MOD-016 TEKNIK 20-Z2-L150-C20 ADMT12 | نیازمند تعمیر | Needs Repair | Needs Repair | تطبیق خانواده محتمل؛ کد خام پس از تأیید مالک اصلاح شد |
 | HLD-NR-MBC-EM90-001 | IHD-MOD-017 MBC EM90 D20 W20 L100 Z03 | نیازمند تعمیر | Needs Repair | Needs Repair | تطبیق فروشگاهی محتمل |
 | HLD-BRK-AKKO-AEM90-001 | IHD-MOD-018 AKKO AEM90-AD1204-D20-W20-L150-Z02 | خراب | Broken | Broken | تطبیق کاتالوگ سازنده |
 | HLD-BRK-TEKNIK-ADKT15-001 | IHD-MOD-019 TEKNIK ADKT15 D32 Z03 L200 | خراب | Broken | Broken | نامزد کاتالوگی؛ تعارض C25/d32 |

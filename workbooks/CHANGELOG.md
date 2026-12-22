@@ -17,8 +17,13 @@
 
 ## v0.4.0 — 2026-12-22 — full-project-domain staging snapshot
 - Build ID `NF-EXCEL-20261222-004`; base main `62951b5c4cb1a36e1c6a7fa538b2a48500991186`.
-- 20 sheets: project architecture/status, catalog, workshop balance, events, deliveries, SK40 and insert-holder assets, collet holders, screws, machines, snapshots, data quality, change queue, sources, Locker Z and reporting scaffold.
+- 22 sheets: project architecture/status, catalog, workshop balance, events, deliveries, SK40 and insert-holder assets, collet holders, screws, machines, snapshots, data quality, change queue, sources, Locker Z and reporting scaffold.
 - Read-back, ZIP integrity and local JSON rebuild/all-cell comparison tests PASS.
 - Main workshop total remains NOT RECONCILED; no local snapshot totals were combined.
 - Excel Desktop/VBA UNTESTED; local-only staging; no binary upload or release.
 - Historical line-item stocktake and full production/material lifecycle imports remain open.
+
+
+### v0.4.0 final build correction — 2026-12-22
+- Added 41-heading historical event index, duplicate-event conflict control and mounted-insert observations (observation-only).
+- Final size 72,797 bytes; SHA-256 `d215d64da24c45142ba8591fb932cab6f8030bcc15add679f2ca78f282d9f915`; 22 sheets; rebuild/all-cell tests PASS.

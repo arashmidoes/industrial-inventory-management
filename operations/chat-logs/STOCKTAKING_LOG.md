@@ -159,7 +159,7 @@
 
 ## ST-023 — شمارش هولدرهای پالت Needs Repair و Broken — 2026-12-22
 
-- Needs Repair: 4 هولدر؛ دو متفرقه D32/L150 AP..16، یک TEKNIK با کد خام 20-72-L150-C20 و ADMT12، یک MBC EM90 D20 W20 L100 Z03 AP..10.
+- Needs Repair: 4 هولدر؛ دو متفرقه D32/L150 AP..16، یک TEKNIK با کد خام 20-Z2-L150-C20 و ADMT12، یک MBC EM90 D20 W20 L100 Z03 AP..10.
 - Broken: 11 هولدر؛ AKKO AEM90 AD1204؛ TEKNIK ADKT15؛ دو هولدر متفرقه/نامشخص D20-L150 با/بدون ADMT12؛ یک متفرقه APKT1003؛ VORGEN SPAS16 نامزد SPAP16؛ TEKNIK ADMT12؛ VORGEN SPAP10؛ X-HOLD EM-AP10.
 - جمع این مرحله 15 هولدر فیزیکی: 4 نیازمند تعمیر، 11 خراب؛ محل فعلی/خانه همان پالت سلامت اعلام‌شده.
 - کاتالوگ‌اول: AKKO AEM90-AD1204 تطبیق رسمی؛ TEKNIK ADMT12 و ADKT15 تطبیق خانواده/ابعاد با موارد raw unresolved/conflict؛ VORGEN SPAP16 و SPAP10 تطبیق محتمل/خانواده؛ MBC تطبیق فروشگاهی محتمل؛ سایر موارد PENDING.

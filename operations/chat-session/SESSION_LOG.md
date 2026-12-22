@@ -934,3 +934,17 @@
 - Dropbox staging v0.3.0 موجود است (19,972 bytes) اما manifest قدیمی می‌گوید upload انجام نشده؛ Dropbox content_hash دریافت شد ولی با فایل محلی تطبیق داده نشد. لینک قدیمی no_one/edit همچنان موجود و نیازمند لغو دستی مالک است؛ anonymous test ناموفق/نامشخص و NOT_TESTED باقی می‌ماند.
 - ممیزی منابع قابل دسترس کامل شد؛ همگام‌سازی canonical main، roll-up کل کارگاه، Excel Desktop/VBA و cleanup لینک Dropbox همچنان BLOCKED/PENDING هستند.
 - Backup: `backup/pre-full-project-audit-2026-12-22`; audit branch: `audit/full-project-audit-2026-12-22`.
+
+
+## SESSION-2026-12-22 — بازبینی دوم همگام‌سازی سراسری
+- main دوباره از GitHub خوانده شد: `6f2b5479661a95d079a294c0cbdb47cc979c2d2e`.
+- واگرایی شاخه عملیاتی `ops/full-project-sync-2026-12-21`: 131 ahead / 5 behind؛ PR #26 همچنان open و mergeable=false. PRهای #23/#24/#25 نیز هم‌پوشان و mergeable=false هستند؛ PR #27 باز و Draft است.
+- چهار دفتر مادر main بررسی شدند؛ main هنوز INS-001=121، INS-002=24 و EVT-20261221-004=PENDING_SOURCE دارد، درحالی‌که شاخه عملیات شامل 141/44، مبدأ تأییدشده و D-14/K816=29 است.
+- شاخه عملیات ثبت‌های هولدر 15 Needs Repair/Broken، هولدرهای T-slot/R-Type/D16/D20/D32/D30/D40 و تجمیع مقداری اینسرت 30/34 را دارد؛ subtotalها تا رفع overlap، جمع کل شرکت نیستند.
+- Dropbox دوباره بررسی شد: لینک عمومی view/download فعال؛ لینک قدیمی no_one/edit هنوز موجود؛ File Request باز و خالی؛ فایل v0.3.0 در Staging موجود؛ Releases/Offline Bundles/Exports و INBOX/PROCESSING/APPROVED/REJECTED خالی.
+- تعریف/اجرای اتوماسیون در این نوبت از اتصال Automations قابل خواندن نبود (Action not found)؛ وضعیت زمان‌بندی مستقلاً re-verify نشد و هیچ prompt/schedule تغییر نکرد.
+- فایل workbook یا VBA تغییر/اجرا نشد؛ Excel Desktop همچنان UNTESTED. ساخت نسخه جدید نیازمند فرمان مستقل مالک است.
+- گزارش بازبینی دوم به `operations/analysis-log/2026-12-22-full-project-audit.md` append شد.
+- Backup پیش از تغییر: `backup/pre-full-project-refresh-2026-12-22` از audit branch.
+- هیچ تغییری در main، موجودی فیزیکی، رویدادها، workbook، اتوماسیون‌ها، Dropbox sharing یا baseline انجام نشد.
+- XREF: FULL-PROJECT-AUDIT-2026-12-22 | MAIN-SHA `6f2b5479661a95d079a294c0cbdb47cc979c2d2e` | OPS-HEAD `4cf80f3d95dad9fe908e3638592dd52d45370436`.

@@ -1052,3 +1052,13 @@
 - XREF: PC-025..027 | ST-030 | EXR-001..014 | EXQ-017 | RG-001 | PR #23/#26/#17.
 
 - گزارش تفصیلی تلفیق و کنترل: `operations/analysis-log/2026-12-22-approved-integration.md`; commit گزارش `f68f49a7d693670acafbff27078567bd58b2a077`.
+
+ 
+## SESSION-2026-12-22 — ادغام نهایی main
+- PR #28 با موفقیت در main ادغام شد؛ merge commit `7304681ccdb94b3db1ebae6f494555369fc26085`.
+- قبل از merge: main SHA `6f2b5479661a95d079a294c0cbdb47cc979c2d2e)، backup `backup/pre-approved-integration-2026-12-22` دقیقاً برابر همان SHA؛ PR `mergeable=true / clean`.
+- پس از merge، main و فایل‌های کلیدی دوباره خوانده شدند؛ کنترل‌های INS-001=141، INS-002=44، D-14/K816=29، مبدأ رویدادهای 001/004، رجیستر دارایی، پروتکل Catalog-First، صف Excel و گزارش ممیزی PASS شدند.
+- PRهای #16/#17/#23/#24/#25/#26 به‌عنوان superseded بسته و با کامنت به #28 ارجاع داده شدند؛ PR #27 manifest قدیمی به دلیل تعارض metadata/مقادیر قدیمی بسته و ادغام نشد.
+- PRهای #15/#4/#1 همچنان خارج از این بسته بازند.
+- main اکنون canonical و حاوی بسته تلفیقی است؛ موارد باز Excel Desktop/VBA، promptهای زنده اتوماسیون، Dropbox verification/release و roll-up بدون overlap همچنان باقی‌اند.
+- XREF: FULL-INTEGRATION-20261222-001 | PR #28 | MAIN `7304681ccdb94b3db1ebae6f494555369fc26085`.

@@ -92,3 +92,9 @@ ID | تاریخ | عنوان | منبع OWNER_REQUEST/AI_PROPOSAL | شرح خا�
 | Requirement | Rebuild Excel from the full canonical project snapshot, retaining all prior valid information and applying new changes; never ship a delta-only workbook as the main project file. |
 | Affected workbooks | Master workbook, catalog/toolchain, consumable circulation, nonconsumables, deliveries, stocktake history, reports and controls. |
 | Evidence | Build NF-EXCEL-20261222-004 v0.4.0; local read-back and source JSON rebuild tests PASS; remaining historical row import and binary upload pending. |
+
+
+### EXQ-018 evidence update — NF-EXCEL-20261222-004 final artifact
+- Final workbook has 22 sheets; 72,797 bytes; SHA-256 `d215d64da24c45142ba8591fb932cab6f8030bcc15add679f2ca78f282d9f915`.
+- Historical event index includes duplicate `EVT-20261217-001` flagged CONFLICT; source JSON rebuild and all-cell comparison PASS.
+- Status remains IN_PROGRESS: detailed raw historical stocktake and production/material rows remain incomplete; binary not uploaded.

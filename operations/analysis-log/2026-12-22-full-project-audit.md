@@ -101,3 +101,8 @@
 - موجودی کل کارگاه: NOT RECONCILED.
 - Excel release و آزمون Desktop/VBA: BLOCKED/UNTESTED.
 - Dropbox public link: metadata PASS؛ anonymous test NOT_TESTED؛ stale private link cleanup OPEN.
+
+
+### 9) کارهای معماری باز
+- دو Issue باز و تأییدشده مالک همچنان نیازمند طراحی/پیاده‌سازی‌اند: امانت بین کارگاه CNC، منوال و طرف‌های بیرونی (شناسه پیگیری، طرفین، مانده باز و برگشت)؛ و طراحی فایل فصلی با Refresh تکرارپذیر و تطبیق دو فصل.
+- این موارد به‌عنوان کار باز حفظ می‌شوند؛ در این ممیزی پیاده‌سازی یا تغییر دامنه آن‌ها انجام نشد.

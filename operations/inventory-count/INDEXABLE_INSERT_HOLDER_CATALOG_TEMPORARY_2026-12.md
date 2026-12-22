@@ -389,3 +389,34 @@
 - کد خام مالک برای آچار: `80-T10) و بدون تغییر حفظ می‌شود.
 - یکی از کاتالوگ‌های AKKO، برای خانواده AEM90-AD1204 آچار `80-T10) را نشان می‌دهد؛ منبع کاتالوگی دیگر `82-T10) درج کرده است.
 - بنابراین مدل هولدر و خانواده ADMT1204 با کاتالوگ تطبیق دارند، اما شماره دقیق آچار **SOURCE_CONFLICT** است؛ برای سفارش/جایگزینی، کد آچار از روی قطعه فیزیکی دوباره کنترل شود.
+
+
+## دسته پنجم — پالت هولدرهای خاص — 2026-12-22
+
+### IHD-MOD-029 — TEKNIK HF18 / Helical Milling Holder — تطبیق کاتالوگی با تعارض نوشته اینسرت
+- برند خام: `TEKNIK`.
+- نوشته‌های خام مالک: `40-Z18-K56-L200-C32`؛ `APKT 1003`؛ `M2.5 TC060`؛ `T08-T2918`؛ `SK:HF18`.
+- رمزگشایی ابعادی محتمل: D40، Z18، K56، L200، ساق/اتصال C32؛ این تفسیر بر اساس ترتیب کد است و تا تطبیق نقشه، ابعاد خام محسوب می‌شود.
+- کاتالوگ رسمی TEKNIK برای هولدر Helis Freze با Order Code HF18 یک مدل بسیار نزدیک را نشان می‌دهد: D40، Z18، K55، d32، L200 و خانواده APXT 10؛ اختلاف K56/K55 و APKT1003/APXT10 باقی است. بنابراین **LIKELY_MODEL_CANDIDATE / RAW_CONFLICT**، نه تطبیق قطعی.
+- کاتالوگ رسمی TEKNIK برای APKT 1003، پیچ TC060 با M2.5×5.5 و آچار T8 را نشان می‌دهد؛ این با بخشی از نوشته‌های مالک سازگار است، اما به‌تنهایی ثابت نمی‌کند HF18 همین مدل/خانواده اینسرت را دارد.
+- تعداد جایگاه 18 از Z18؛ مالک گفته همه اینسرت‌ها نصب‌اند. این مشاهده به component یا موجودی اینسرت تبدیل نمی‌شود.
+- نیاز به بازبینی: خواندن دقیق عبارت APKT/APXT و K56/K55 از روی بدنه/عکس نزدیک.
+
+### IHD-MOD-030 — C20-ER16M-150L — Collet Chuck Extension Holder
+- نوشته خام: `C20-ER16M-150L`.
+- تطبیق فنی: **MODEL/FAMILY MATCH** با استاندارد تجاری C-ER straight-shank collet chuck extension / ERM extension rod.
+- رمزگشایی کد: C20 = ساق استوانه‌ای 20 mm؛ ER16M = دماغه کولت‌گیر ER16 نوع M؛ 150L = طول ساق/بخش امتداد 150 mm. کاتالوگ فنی نمونه هم‌کد را با طول کل حدود 190 mm، قطر بدنه/سر 22 mm، قطر کولت 16 mm و رزوه کشش M12×1.75 نشان می‌دهد؛ مقادیر مرجع کاتالوگ‌اند و اندازه‌گیری فیزیکی این نمونه نیستند.
+- سازنده/برند از روی کد عمومی مشخص نیست؛ برند **PENDING**. این قلم از نظر فنی extension collet chuck است، نه collet مستقل و نه indexable insert holder.
+
+### IHD-MOD-031 — هولدر پخ‌زن اینسرت‌خور D35، بدون برند/کد خوانا
+- نام خام مالک: پخ‌زن قطر 35؛ دو اینسرت روی آن نصب است.
+- مشاهده عکس: بدنه ساق‌دار با سر برشی زاویه‌دار و دو موقعیت/لبه اینسرت قابل مشاهده؛ خانواده محتمل **Indexable Chamfer Mill**.
+- قطر 35 mm بر اساس اعلام مالک ثبت شده؛ زاویه پخ، قطر ساق، طول کل، مدل و خانواده دقیق اینسرت از عکس فعلی قابل اثبات نیست.
+- نمونه‌های بازار مانند فرز پخ‌زن 35 mm دو دندانه با TCMT16T3 وجود دارند، اما هیچ مدرکی این نمونه را به آن مدل یا برند وصل نمی‌کند؛ تطبیق دقیق **PENDING**.
+- دو اینسرت نصب‌شده فقط مشاهده خام‌اند و به‌عنوان component یا موجودی/وضعیت اینسرت ثبت نمی‌شوند.
+
+### منابع فنی
+- TEKNIK HF18 / helix cutter candidate: https://www.teknikcuttingtools.com/katalog/katalog.pdf و https://www.armotif.net/urunler.php?alid=TAKMA+U%C3%87LU+TAKIM+G%C3%96VDELER%C4%B0&ukid=TAKIM+TUTUCU+EK%C4%B0PMANLAR
+- TEKNIK APKT 1003 technical data: https://www.teknikcuttingtools.com/urun_det.php?baslik=APKT+1003.html&dil=eng&id=507&kat=5
+- C20-ER16M-150L dimensional reference: https://viss-techno.ru/images/catalog/9.%20CNC_TOOL_SYSTEMS_2025.pdf#page=82 ؛ https://www.ricocnc.com/products/429-CNC-Tool-Extension-Collet-Chuck-Extender-Rod-Straight-CNC-Milling-Tool-Holder.html
+- Chamfer mill comparison only (not identity match): https://www.cutwel.co.uk/milling-tools/chamfer-milling-cutters/indexable-chamfer-milling-cutters/multi-angle-indexable-chamfer-mills/35mm-60-degrees-indexable-chamfer-mill-120-degrees-inclusive-angle-2-flutes-for-tcmt-inserts-teknik-s338

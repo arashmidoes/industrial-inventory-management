@@ -420,3 +420,38 @@
 - TEKNIK APKT 1003 technical data: https://www.teknikcuttingtools.com/urun_det.php?baslik=APKT+1003.html&dil=eng&id=507&kat=5
 - C20-ER16M-150L dimensional reference: https://viss-techno.ru/images/catalog/9.%20CNC_TOOL_SYSTEMS_2025.pdf#page=82 ؛ https://www.ricocnc.com/products/429-CNC-Tool-Extension-Collet-Chuck-Extender-Rod-Straight-CNC-Milling-Tool-Holder.html
 - Chamfer mill comparison only (not identity match): https://www.cutwel.co.uk/milling-tools/chamfer-milling-cutters/indexable-chamfer-milling-cutters/multi-angle-indexable-chamfer-mills/35mm-60-degrees-indexable-chamfer-mill-120-degrees-inclusive-angle-2-flutes-for-tcmt-inserts-teknik-s338
+
+
+## الحاقیه ممیزی کاتالوگ موارد قبلی — 2026-12-22
+
+### بازبینی IHD-MOD-017 — MBC EM90 D20 W20 L100 Z03 AP..10
+- تطبیق قبلی از سطح فروشنده بالاتر رفت: کاتالوگ MBC منتشرشده توسط Ata Teknik برای خانواده EM90، ترکیب D20 W20 L100 Z03 و خانواده AP..1003 را نشان می‌دهد؛ این با نوشته خام مالک منطبق است.
+- وضعیت اصلاحی: **MANUFACTURER_CATALOG_MATCH / CATALOG-PUBLISHED-MBC** برای مدل/ابعاد و خانواده AP..1003؛ شناسه دقیق سفارش/نسخه بدنه در نوشته مالک نیامده است. شماره پیچ/آچار در جدول‌های مرتبط MBC برای خانواده AP..1003 شامل M2.5 و T08 است؛ برای همین قطعه، مقدار دقیق باید با نسخه کاتالوگ مدل تطبیق نهایی شود.
+
+### بازبینی IHD-MOD-019 — TEKNIK ADKT 15 / 32-Z3-L200-C25
+- کاتالوگ رسمی TEKNIK برای Order Code S320، Product Code **D32 d32 Z03 L200 ADKT 15** را نشان می‌دهد؛ بنابراین D32، Z03، L200 و خانواده ADKT15 با مدل سازنده منطبق‌اند.
+- تعارض فقط در ساق است: مالک `C25` خوانده، کاتالوگ S320 مقدار d32 دارد. پس **LIKELY_MODEL_MATCH / SHAFT_DIAMETER_CONFLICT**؛ C25 خام حفظ می‌شود و نباید بی‌اجازه به C32 اصلاح شود.
+- قطعات کاتالوگی این مدل TC074 و T15 هستند؛ نوشته مالک این دو را اعلام نکرده است.
+
+### بازبینی IHD-MOD-023 — VORGEN SPAS16 S03-32x25-200
+- کاتالوگ رسمی VORGEN مدل **SPAP16-S03 D32 d25 L200** با کد سفارش VRT2667 را تأیید می‌کند؛ سه جایگاه و خانواده اینسرت APKT 1604 در همین سری ثبت شده‌اند.
+- ابعاد S03 / D32 / d25 / L200 با داده خام همخوان است؛ فقط اختلاف نوشتاری SPAS در برابر SPAP باقی می‌ماند. وضعیت **LIKELY_EXACT_VARIANT / BRAND-SERIES_MARKING_CONFLICT**؛ حرف S/P از روی عکس بدنه کنترل شود.
+
+### بازبینی IHD-MOD-026 — VORGEN SPAP10 S02-16-100
+- کاتالوگ رسمی VORGEN، SPAP10-S02 D16 d16 L100 با کد سفارش VRT2675 را نشان می‌دهد؛ دو جایگاه، خانواده APKT 1003، پیچ VRT04 M2.5×7 و آچار T08.
+- نوشته خام مالک `SPAP 10-S02–16-100` با این مدل/ابعاد تطبیق دارد؛ وضعیت **MANUFACTURER_CATALOG_FAMILY_AND_DIMENSION_MATCH**.
+
+### مواردی که پس از ممیزی همچنان PENDING هستند
+- IHD-MOD-010..014 (X-HOLD و P/K و متفرقه پالت T کوچک): داده مدل/نوشته برای تطبیق رسمی کافی نیست؛ X-HOLD فقط تطبیق فروشگاهی است و P/K بدون برند/کد قابل شناسایی قطعی نیستند.
+- IHD-MOD-015: دو هولدر D32/L150 با AP..16؛ قاعده عمومی قطر ساق 32 به‌تنهایی مدل یا سازگاری دقیق این دو را اثبات نمی‌کند.
+- IHD-MOD-020..022 و IHD-MOD-024 و IHD-MOD-028: متفرقه/ناشناس؛ ابعاد یا خانواده جزئی برای هویت یکتا کافی نیست.
+- IHD-MOD-021 و IHD-MOD-028: خانواده خام ADMT12 حفظ می‌شود، اما سازنده/مدل دقیق ناشناس است؛ اینها با TEKNIK IHD-MOD-025 ادغام نمی‌شوند.
+- IHD-MOD-027 X-HOLD EM-AP10: مدل رسمی دقیق در منابع قابل اتکا پیدا نشد؛ AP10/APKT1003 فقط خانواده محتمل است.
+- پالت بزرگ T: AKKO تطبیق کاتالوگی؛ BI-AX و SMOXH تا ارائه کد کامل/صفحه کاتالوگ مستقل PENDING؛ مشابهت هندسی به‌تنهایی مجوز ادغام یا سازگاری نیست.
+- پالت T کوچک: TEKNIK K816 تطبیق رسمی؛ X-HOLD GM-M332 تطبیق فروشگاهی؛ P-Type/K-Type و دو متفرقه فاقد تطبیق یکتا باقی می‌مانند.
+
+### منابع تکمیلی
+- TEKNIK ADKT 1505 رسمی، شامل S320 = D32 d32 Z03 L200: https://www.teknikcuttingtools.com/katalog/katalog.pdf#page=28
+- MBC EM90/AP..1003، کاتالوگ منتشرشده توسط Ata Teknik: https://www.atateknik.com.tr/wp-content/uploads/2020/07/MBC-Baydarlar-2015-Katalog-58.pdf#page=1
+- VORGEN SPAP16، شامل VRT2667 = D32 d25 L200: https://www.vorgen.com/wp-content/uploads/2023/11/vorgen-catalogue-online.pdf#page=124
+- VORGEN SPAP10، شامل VRT2675 = D16 d16 L100 و APKT1003: https://www.vorgen.com/wp-content/uploads/2023/11/vorgen-catalogue-online.pdf#page=126

@@ -1102,3 +1102,13 @@ README، معماری کلان، پروتکل به‌روزرسانی گفتگو
 - پس از ادغام، دفتر گردش، دفتر تحویلی، رجیستر دارایی‌ها، پروتکل Catalog-First، صف EXR و گزارش ممیزی read-back شدند؛ کنترل مقادیر جاری PASS شد.
 - مقادیر جاری: INS-001=141؛ INS-002=44؛ D-14/K816=29. عدد 262 فقط roll-forward حسابی snapshot/رویدادهاست و موجودی قطعی کل کارگاه نیست.
 - موارد باز: هم‌پوشانی دارایی‌ها و roll-up کل کارگاه؛ اصلاح/تأیید promptهای زنده اتوماسیون؛ Excel Build و آزمون Desktop/VBA؛ Dropbox anonymous/hash verification و انتشار Release/Offline Bundle.
+
+
+## Excel snapshot build — 2026-12-22
+- Build: NF-EXCEL-20261222-004 / v0.4.0; base main 62951b5c4cb1a36e1c6a7fa538b2a48500991186.
+- 20-sheet full-project-domain staging workbook created locally; 66,061 bytes; SHA-256 4f4929951c77a1829594e6fdbda11c0e7109f5d11a7d4ca595214fc876e2a12a.
+- Local workbook read-back, ZIP integrity and JSON rebuild/all-cell comparison tests PASS.
+- Scope is broader than v0.3.0 but not final full data migration: raw historical stocktake line-items and full production/material lifecycle records remain open.
+- Workshop total remains NOT RECONCILED; INS-001=141, INS-002=44, D-14/K816=29; Locker Z 164 End Mills remains outside cycle.
+- Excel Desktop/VBA UNTESTED; no VBA executed. Artifact is local staging only; no GitHub/Dropbox binary upload and no Release.
+- EXR-015 / EXQ-018 remain IN_PROGRESS; full audit is PARTIAL/BLOCKED for unavailable sample XLSM, incomplete automation run history and GitHub workflow endpoint.

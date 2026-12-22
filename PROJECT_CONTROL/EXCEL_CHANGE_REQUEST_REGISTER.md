@@ -73,3 +73,12 @@
 6. artifact و manifest را read-back و hash/size را کنترل کن.
 7. فقط پس از موفقیت، درخواست‌های انجام‌شده را DONE و watermark را به commit مشخص جلو ببر.
 8. در صورت شکست، وضعیت BLOCKED/PENDING بماند و هیچ ورودی از دست نرود.
+
+
+## EXR-015 — Full-project Excel snapshot requirement
+
+- Priority: P0
+- Owner request: every Excel build must contain the complete project-domain snapshot and all valid current data, not only the latest changes.
+- Affected workbooks: master project workbook, inventory/circulation, catalog/toolchain, nonconsumables, delivery, stocktake history, dashboards and monthly reports.
+- Acceptance: previous canonical data retained; new events rolled forward once; provenance and raw values retained; unresolved data shown as PENDING/CONFLICT/NOT_RECONCILED; Build ID, main SHA, watermark, tests, SHA-256, size and destination recorded.
+- Status: IN_PROGRESS (v0.4.0 local staging; detailed historical stocktake and production/material rows remain incomplete; binary not uploaded).

@@ -100,6 +100,7 @@
 | HLD-BRK-MISC-APKT1003-001 | IHD-MOD-022 متفرقه APKT1003 C10-10-120-1T | خراب | Broken | Broken | مدل/برند نامشخص |
 | HLD-BRK-VORGEN-SPAS16-001 | IHD-MOD-023 VORGEN SPAS16 S03-32x25-200 | خراب | Broken | Broken | نامزد SPAP16؛ تعارض raw SPAS/SPAP |
 | HLD-BRK-UNKNOWN-20-L150-002 | IHD-MOD-024 نامشخص 20-150 بدون کد خانواده قابل خواندن | خراب | Broken | Broken | خانواده محتمل؛ مدل/برند نامشخص |
+| HLD-BRK-UNKNOWN-20-L150-003 | IHD-MOD-028 نامشخص 20-150 / ADMT12 (نمونه دوم) | خراب | Broken | Broken | خانواده خام ADMT12؛ مدل/برند نامشخص |
 | HLD-BRK-TEKNIK-ADMT12-001 | IHD-MOD-025 TEKNIK 20-Z2-L150-C20 ADMT12 | خراب | Broken | Broken | تطبیق خانواده/ابعاد سازنده |
 | HLD-BRK-VORGEN-SPAP10-001 | IHD-MOD-026 VORGEN SPAP10 S02 D16 L100 | خراب | Broken | Broken | تطبیق کاتالوگی محتمل |
 | HLD-BRK-XHOLD-EMAP10-001 | IHD-MOD-027 X-HOLD EM-AP10-D16-W16-L100-Z2 | خراب | Broken | Broken | مدل دقیق سازنده PENDING |

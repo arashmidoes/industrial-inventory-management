@@ -306,3 +306,11 @@ undefined
 - read-back پس از merge از main برای دفتر گردش، دفتر تحویلی، رجیستر دارایی، پروتکل Catalog-First، صف Excel، گزارش ممیزی و SESSION_LOG انجام شد؛ مقادیر جاری INS-001=141، INS-002=44 و D-14/K816=29 تأیید شدند.
 - PRهای #16/#17/#23/#24/#25/#26 به‌عنوان superseded بسته شدند؛ #27 manifest منسوخ بسته شد. #15/#4/#1 نیازمند triage مستقل باقی‌اند.
 - XREF: PC-025..027 | PR #28 | FULL-INTEGRATION-20261222-001.
+
+
+## PC-029 — Excel full-project snapshot v0.4.0 — 2026-12-22
+- Build ID: `NF-EXCEL-20261222-004`; main baseline `62951b5c4cb1a36e1c6a7fa538b2a48500991186`.
+- 20-sheet workbook created locally; 66,061 bytes; SHA-256 `4f4929951c77a1829594e6fdbda11c0e7109f5d11a7d4ca595214fc876e2a12a`.
+- Workbook read-back, ZIP integrity, JSON source rebuild and all-cell comparison tests PASS.
+- Full raw historical stocktake and production/material lifecycle data import remain incomplete; Excel Desktop/VBA UNTESTED; binary upload pending; no Release.
+- Workshop total remains NOT RECONCILED. No physical inventory changed; no automation schedule/enabled change.

@@ -72,3 +72,13 @@ Governing policies: `docs/FILE_STORAGE_AND_RELEASE_POLICY.md` and `docs/WORKBOOK
 - Every nightly Excel automation run must read and process the queue, map each open request to all dependent workbooks, and record build/version, watermark, tests and status.
 - Owner requests and assistant proposals must remain clearly distinguished. Policy, inventory, permission and reporting-baseline changes require owner approval.
 - A queue entry is not a physical stock transaction. Only canonical approved records may feed workbook data.
+
+
+## v0.4.0 — full-project-domain snapshot — 2026-12-22
+- Build ID: `NF-EXCEL-20261222-004`.
+- Base main: `62951b5c4cb1a36e1c6a7fa538b2a48500991186`.
+- Local workbook SHA-256: `4f4929951c77a1829594e6fdbda11c0e7109f5d11a7d4ca595214fc876e2a12a`; size 66,061 bytes.
+- 20 sheets covering project domains, catalog, events, deliveries, consumables, nonconsumables, toolchain, snapshots, quality and reports.
+- Status: STAGING / UNAPPROVED / LOCAL_ONLY; binary not yet uploaded to GitHub or Dropbox.
+- Workshop total: NOT RECONCILED. Excel Desktop/VBA: UNTESTED.
+- Full raw historical stocktake import and production/material lifecycle detail remain open.

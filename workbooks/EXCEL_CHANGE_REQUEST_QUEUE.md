@@ -82,3 +82,13 @@ ID | تاریخ | عنوان | منبع OWNER_REQUEST/AI_PROPOSAL | شرح خا�
 - 27 عدد وزن واقعی 441 g دارند؛ دو عدد از جمع 29تایی جداگانه وزن نشده‌اند؛ وزن 474.67 g برآوردی است.
 - اصلاح 28 به 29 صرفاً تصحیح تعداد مالک است و رویداد فیزیکی جدید ایجاد نمی‌کند.
 - این اصلاحیه بر شرح تاریخی 28تایی همین درخواست تقدم دارد.
+
+
+## EXQ-018 — Full-project snapshot workbook (owner request)
+
+| ID | EXQ-018 |
+| Priority | P0 |
+| Status | IN_PROGRESS |
+| Requirement | Rebuild Excel from the full canonical project snapshot, retaining all prior valid information and applying new changes; never ship a delta-only workbook as the main project file. |
+| Affected workbooks | Master workbook, catalog/toolchain, consumable circulation, nonconsumables, deliveries, stocktake history, reports and controls. |
+| Evidence | Build NF-EXCEL-20261222-004 v0.4.0; local read-back and source JSON rebuild tests PASS; remaining historical row import and binary upload pending. |

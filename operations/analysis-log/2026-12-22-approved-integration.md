@@ -43,3 +43,14 @@
 - Excel workbook/VBA ساخته یا ویرایش نشد؛ Excel Desktop/VBA test همچنان UNTESTED. Build نیازمند فرمان صریح «اکسل را بساز» یا «اکسل را آپدیت کن» است.
 - Dropbox فایل Staging v0.3.0 را دارد، اما hash بایت‌ها با artifact محلی تطبیق نشده؛ Release/Offline Bundle منتشر نشده؛ لینک قدیمی no_one/edit نیازمند لغو دستی است.
 - کل موجودی کارگاه/شرکت هنوز به دلیل هم‌پوشانی snapshotها NOT RECONCILED است.
+
+ 
+## نتیجه نهایی ادغام — 2026-12-22
+- PR تجمیعی **#28** با روش merge در GitHub با موفقیت ادغام شد.
+- Merge commit / main SHA: `7304681ccdb94b3db1ebae6f494555369fc26085`.
+- پیش‌شرط‌ها پیش از ادغام کنترل شدند: main base SHA با PR برابر بود؛ backup دقیقاً با main مبنا یکسان بود؛ GitHub REST وضعیت PR را `mergeable=true`, `mergeable_state=clean` گزارش کرد؛ هیچ status/check run فعالی تعریف نشده بود.
+- پس از ادغام، main دوباره خوانده شد و فایل‌های کلیدی read-back شدند: INS-001=141، INS-002=44، D-14/K816=29؛ EVT-20261221-001 با مبدأ تأییدشده؛ رجیستر دارایی‌ها؛ پروتکل Catalog-First؛ صف EXR؛ گزارش ممیزی و SESSION_LOG. همه کنترل‌های پس از ادغام PASS شدند.
+- PRهای #16/#17/#23/#24/#25/#26 به‌عنوان superseded بسته و با کامنت به PR #28 ارجاع داده شدند. PR #27 به دلیل manifest منسوخ/ناسازگار با metadata فعلی Dropbox بسته شد و وارد main نشد.
+- PRهای #15/#4/#1 خارج از این بسته باقی ماندند و نیازمند triage مستقل‌اند.
+- main اکنون حاوی 28 فایل تلفیقی است؛ شاخه کاری 46 commit ahead از مبنای main داشت و صفر commit عقب بود.
+- محدودیت‌های باز: prompt/schedule زنده اتوماسیون‌ها re-verify یا تغییر نکرد؛ Excel/VBA build/test انجام نشد؛ Dropbox anonymous test/hash verification و release/offline bundle تکمیل نشد؛ roll-up کل دارایی/کارگاه همچنان به تطبیق overlap نیاز دارد.

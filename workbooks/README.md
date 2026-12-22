@@ -77,8 +77,13 @@ Governing policies: `docs/FILE_STORAGE_AND_RELEASE_POLICY.md` and `docs/WORKBOOK
 ## v0.4.0 — full-project-domain snapshot — 2026-12-22
 - Build ID: `NF-EXCEL-20261222-004`.
 - Base main: `62951b5c4cb1a36e1c6a7fa538b2a48500991186`.
-- Local workbook SHA-256: `4f4929951c77a1829594e6fdbda11c0e7109f5d11a7d4ca595214fc876e2a12a`; size 66,061 bytes.
-- 20 sheets covering project domains, catalog, events, deliveries, consumables, nonconsumables, toolchain, snapshots, quality and reports.
+- Local workbook SHA-256: `d215d64da24c45142ba8591fb932cab6f8030bcc15add679f2ca78f282d9f915`; size 72,797 bytes.
+- 22 sheets covering project domains, catalog, events, deliveries, consumables, nonconsumables, toolchain, snapshots, quality and reports.
 - Status: STAGING / UNAPPROVED / LOCAL_ONLY; binary not yet uploaded to GitHub or Dropbox.
 - Workshop total: NOT RECONCILED. Excel Desktop/VBA: UNTESTED.
 - Full raw historical stocktake import and production/material lifecycle detail remain open.
+
+
+### Final v0.4.0 snapshot correction
+- Final artifact: 22 sheets; 72,797 bytes; SHA-256 `d215d64da24c45142ba8591fb932cab6f8030bcc15add679f2ca78f282d9f915`.
+- Historical event index includes 41 headings/corrections and flags duplicate EVT-20261217-001 as CONFLICT.

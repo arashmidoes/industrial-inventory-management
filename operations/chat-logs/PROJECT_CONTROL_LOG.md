@@ -246,3 +246,12 @@ undefined
 - `EVT-20261221-001` از PENDING_SOURCE به CONFIRMED_MAIN_WAREHOUSE_TO_WORKSHOP اصلاح شد؛ +2 Ball Nose End Mill D8.
 - سه حساب وزنی SPECIAL_INSERT / COMMON_INSERT / TURNING_INSERT به گردش، کاتالوگ و صف Excel اضافه شد؛ وزن نظری و وزن واقعی ضایعات جدا هستند؛ گروه نامعلوم حدس زده نمی‌شود.
 - `D-14 k-816` یک عدد Locker X در EVT-20261219-013 است؛ وزن نامعلوم، K816-specific/special، تعیین نسبت نهایی به TURNING_INSERT معلق.
+
+
+## PC-021 — استانداردسازی تأیید صحت آپلود Dropbox — 2026-12-22
+
+- روش تأیید آپلود باینری در سند canonical `docs/PROJECT_PUBLIC_MIRROR_AND_DROPBOX_PROTOCOL.md`، بخش 12 ثبت شد.
+- آپلود تا `completed` پیگیری می‌شود؛ سپس اندازه و Dropbox `content_hash` کنترل می‌شود.
+- اگر read-back مستقیم ممکن نباشد، hash رسمی Dropbox از بلوک‌های 4 MiB با SHA-256 محاسبه و با فایل محلی مقایسه می‌شود.
+- `STAGED_VERIFIED` فقط پس از تطبیق اندازه و hash؛ عدم تطبیق/نبود متادیتا به‌صورت pending یا mismatch گزارش می‌شود.
+- XREF: `DROPBOX-PUBLIC-MIRROR-001 §12`.

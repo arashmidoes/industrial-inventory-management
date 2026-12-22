@@ -455,3 +455,32 @@
 - MBC EM90/AP..1003، کاتالوگ منتشرشده توسط Ata Teknik: https://www.atateknik.com.tr/wp-content/uploads/2020/07/MBC-Baydarlar-2015-Katalog-58.pdf#page=1
 - VORGEN SPAP16، شامل VRT2667 = D32 d25 L200: https://www.vorgen.com/wp-content/uploads/2023/11/vorgen-catalogue-online.pdf#page=124
 - VORGEN SPAP10، شامل VRT2675 = D16 d16 L100 و APKT1003: https://www.vorgen.com/wp-content/uploads/2023/11/vorgen-catalogue-online.pdf#page=126
+
+
+## پالت هولدرهای R-Type — 2026-12-22
+
+### IHD-MOD-032 — R.D.W. 10-L130
+- نوشته خام مالک: برند/نوشته `R.D.W.`؛ کد `10-L130`.
+- ابعاد قابل استنباط از نوشته: طول اسمی 130 mm؛ عدد 10 بدون نقشه/قطرگیری قطعی نیست و فعلاً فقط در کد خام حفظ می‌شود.
+- تطبیق نزدیک در کاتالوگ TEKNIK: S372 = D10 d12 L130؛ اما برند روی قطعه R.D.W. است و هیچ مدرکی برای یکی‌دانستن برند یا مدل با TEKNIK S372 وجود ندارد. فقط مقایسه ابعادی است، نه تطبیق مدل.
+- نوع دقیق هولدر و خانواده/کد اینسرت نصب‌شده هنوز از اطلاعات موجود تأیید نشده؛ نصب بودن اینسرت طبق گفته مالک ثبت مشاهده‌ای است.
+- وضعیت هویت: PENDING؛ هیچ سازگاری اینسرتی تأیید نشده.
+
+### IHD-MOD-033 — R.D.W. 16-L175
+- نوشته خام مالک: برند/نوشته `R.D.W.`؛ کد `16-L175`.
+- طول اسمی 175 mm؛ عدد 16 در کد خام حفظ می‌شود و بدون اندازه‌گیری نوع قطر آن قطعی نیست.
+- تطبیق نزدیک ابعادی در کاتالوگ TEKNIK: S376 = D16 d16 L175؛ این صرفاً هم‌خوانی ابعاد است و اثبات سازنده/مدل R.D.W. نیست.
+- نوع دقیق هولدر و خانواده/کد اینسرت نصب‌شده تأیید نشده؛ نصب بودن اینسرت فقط مشاهده مالک است.
+- وضعیت هویت: PENDING؛ هیچ سازگاری اینسرتی تأیید نشده.
+
+### IHD-MOD-034 — TEKNIK S378 / T3217
+- نوشته خام مالک: `20-L200`؛ `T3217`؛ `SK:S378`؛ برند TEKNIK.
+- تطبیق رسمی سازنده: TEKNIK S378 برابر D20 d20 L200؛ Product Code P32-20 و خانواده اینسرت WLTR. مشخصات کاتالوگ: پیچ TC178، آچار T20.
+- اختلاف: نوشته خام `T3217` با پیچ/آچار کاتالوگ TC178/T20 یکی نیست؛ معنای T3217 بدون مشاهده نزدیک‌تر/مستند سازنده نامشخص است و عیناً حفظ می‌شود.
+- خانواده WLTR در کاتالوگ به S378 مربوط است، اما صرفاً از روی مدل S378، خانواده/کد اینسرت نصب‌شده روی قطعه مالک را قطعی نمی‌کنیم؛ نصب اینسرت طبق گفته مالک ثبت مشاهده‌ای است.
+- وضعیت هویت: تطبیق مدل/ابعاد S378 تأییدشده؛ T3217 PENDING.
+
+### منابع کاتالوگی
+- TEKNIK catalogue 2019, page 77: S372, S376, S378 dimensions and S378 WLTR compatibility, TC178/T20: https://arroyos.com/img/cms/TEKNIK%20-%20CATALOGO%202019.pdf#page=77
+- Secondary product listing reproducing TEKNIK S370-S382 table: https://armotif.net/urunler.php?marka=TEKNIK&s=2
+- No reliable manufacturer catalog match found for R.D.W. 10-L130 or 16-L175. Similar dimensions to TEKNIK S372/S376 are not treated as identity proof.

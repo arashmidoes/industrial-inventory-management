@@ -1106,9 +1106,14 @@ README، معماری کلان، پروتکل به‌روزرسانی گفتگو
 
 ## Excel snapshot build — 2026-12-22
 - Build: NF-EXCEL-20261222-004 / v0.4.0; base main 62951b5c4cb1a36e1c6a7fa538b2a48500991186.
-- 20-sheet full-project-domain staging workbook created locally; 66,061 bytes; SHA-256 4f4929951c77a1829594e6fdbda11c0e7109f5d11a7d4ca595214fc876e2a12a.
+- 22-sheet full-project-domain staging workbook created locally; 72,797 bytes; SHA-256 d215d64da24c45142ba8591fb932cab6f8030bcc15add679f2ca78f282d9f915.
 - Local workbook read-back, ZIP integrity and JSON rebuild/all-cell comparison tests PASS.
 - Scope is broader than v0.3.0 but not final full data migration: raw historical stocktake line-items and full production/material lifecycle records remain open.
 - Workshop total remains NOT RECONCILED; INS-001=141, INS-002=44, D-14/K816=29; Locker Z 164 End Mills remains outside cycle.
 - Excel Desktop/VBA UNTESTED; no VBA executed. Artifact is local staging only; no GitHub/Dropbox binary upload and no Release.
 - EXR-015 / EXQ-018 remain IN_PROGRESS; full audit is PARTIAL/BLOCKED for unavailable sample XLSM, incomplete automation run history and GitHub workflow endpoint.
+
+
+### اصلاحیه Build v0.4.0 — 2026-12-22
+- نسخه نهایی staging پس از افزودن نمایه 41 عنوان رویداد و conflict شناسه EVT-20261217-001: 22 شیت، 72,797 bytes، SHA-256 `d215d64da24c45142ba8591fb932cab6f8030bcc15add679f2ca78f282d9f915`.
+- تست بازسازی و تطبیق تمام سلول‌ها PASS؛ وضعیت انتشار همچنان local-only و درخواست‌ها IN_PROGRESS.

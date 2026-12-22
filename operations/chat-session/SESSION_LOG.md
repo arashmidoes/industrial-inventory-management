@@ -923,3 +923,14 @@
 - اگر دریافت مستقیم ممکن نباشد، تطبیق content_hash جایگزین read-back است؛ فقط با تطبیق اندازه و hash وضعیت STAGED_VERIFIED مجاز است.
 - PROJECT_STATUS و PROJECT_CONTROL_LOG به‌روزرسانی شدند؛ read-back سند canonical انجام شد.
 - هیچ داده موجودی، workbook، VBA، Release، لینک اشتراکی یا زمان‌بندی اتوماسیون تغییر نکرد.
+
+
+## SESSION-2026-12-22 — ممیزی سراسری پروژه
+- ممیزی main، شاخه تجمیعی، دفاتر مادر، پروتکل‌ها، backlog، صف Excel، PRها، اتوماسیون‌ها، Dropbox و workbook staging انجام شد.
+- یافته‌ها و موارد باز در `operations/analysis-log/2026-12-22-full-project-audit.md` ثبت شدند.
+- main در زمان ممیزی: `6f2b5479661a95d079a294c0cbdb47cc979c2d2e`. شاخه `ops/full-project-sync-2026-12-21` نسبت به main واگرا بود (131 ahead / 5 behind؛ merge-base=f5b5f31e23cc971a817fa7a7353b84f4c5da7e96).
+- PR #26 و PRهای هم‌پوشان ادغام نشدند؛ هیچ داده فیزیکی، اتوماسیون، schedule، baseline یا Release تغییر نکرد.
+- دو اتوماسیون فعال‌اند؛ promptها متن‌های تاریخی/متعارض دارند و آخرین اجرای آن‌ها پیش از ثبت‌های جدید هولدر بوده است.
+- Dropbox staging v0.3.0 موجود است (19,972 bytes) اما manifest قدیمی می‌گوید upload انجام نشده؛ Dropbox content_hash دریافت شد ولی با فایل محلی تطبیق داده نشد. لینک قدیمی no_one/edit همچنان موجود و نیازمند لغو دستی مالک است؛ anonymous test ناموفق/نامشخص و NOT_TESTED باقی می‌ماند.
+- ممیزی منابع قابل دسترس کامل شد؛ همگام‌سازی canonical main، roll-up کل کارگاه، Excel Desktop/VBA و cleanup لینک Dropbox همچنان BLOCKED/PENDING هستند.
+- Backup: `backup/pre-full-project-audit-2026-12-22`; audit branch: `audit/full-project-audit-2026-12-22`.

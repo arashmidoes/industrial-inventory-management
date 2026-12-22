@@ -1062,3 +1062,11 @@
 - PRهای #15/#4/#1 همچنان خارج از این بسته بازند.
 - main اکنون canonical و حاوی بسته تلفیقی است؛ موارد باز Excel Desktop/VBA، promptهای زنده اتوماسیون، Dropbox verification/release و roll-up بدون overlap همچنان باقی‌اند.
 - XREF: FULL-INTEGRATION-20261222-001 | PR #28 | MAIN `7304681ccdb94b3db1ebae6f494555369fc26085`.
+
+
+## SESSION-2026-12-22 — Full-project Excel snapshot v0.4.0
+- Read main and all four master ledgers, sync protocol v2.0, Chat Update Protocol section 15, standards, catalogs, logs, backlog, reporting, Dropbox and visible automations.
+- Main SHA 62951b5c4cb1a36e1c6a7fa538b2a48500991186; 57 commits ahead of v0.3.0 baseline f5b5f31e23cc971a817fa7a7353b84f4c5da7e96.
+- Created 20-sheet v0.4.0 local staging snapshot; read-back and rebuild tests PASS. Artifact hash 4f4929951c77a1829594e6fdbda11c0e7109f5d11a7d4ca595214fc876e2a12a.
+- Detailed historical stocktake import, production/material lifecycle, original XLSM inspection, Excel Desktop/VBA, GitHub workflow endpoint, full automation run-history and binary upload remain open.
+- No physical inventory change, no PR merge, no automation schedule/enabled change, no Dropbox upload or Release.

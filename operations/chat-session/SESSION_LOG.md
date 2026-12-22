@@ -1050,3 +1050,5 @@
 - Workbook/VBA ساخته یا اجرا نشد؛ Excel Desktop test UNTESTED. فرمان صریح مالک برای Build/Update Excel هنوز دریافت نشده است.
 - هیچ تغییری در main انجام نشده است؛ شاخه تلفیقی باید پس از read-back کامل، PR و بررسی mergeability/CI شود.
 - XREF: PC-025..027 | ST-030 | EXR-001..014 | EXQ-017 | RG-001 | PR #23/#26/#17.
+
+- گزارش تفصیلی تلفیق و کنترل: `operations/analysis-log/2026-12-22-approved-integration.md`; commit گزارش `f68f49a7d693670acafbff27078567bd58b2a077`.

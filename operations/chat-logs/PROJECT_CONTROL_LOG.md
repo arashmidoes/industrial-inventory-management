@@ -310,7 +310,13 @@ undefined
 
 ## PC-029 — Excel full-project snapshot v0.4.0 — 2026-12-22
 - Build ID: `NF-EXCEL-20261222-004`; main baseline `62951b5c4cb1a36e1c6a7fa538b2a48500991186`.
-- 20-sheet workbook created locally; 66,061 bytes; SHA-256 `4f4929951c77a1829594e6fdbda11c0e7109f5d11a7d4ca595214fc876e2a12a`.
+- 22-sheet workbook created locally; 72,797 bytes; SHA-256 `d215d64da24c45142ba8591fb932cab6f8030bcc15add679f2ca78f282d9f915`.
 - Workbook read-back, ZIP integrity, JSON source rebuild and all-cell comparison tests PASS.
 - Full raw historical stocktake and production/material lifecycle data import remain incomplete; Excel Desktop/VBA UNTESTED; binary upload pending; no Release.
 - Workshop total remains NOT RECONCILED. No physical inventory changed; no automation schedule/enabled change.
+
+
+## PC-030 — اصلاح hash نهایی Build v0.4.0 — 2026-12-22
+- نمایه 41 عنوان رویداد و تعارض duplicate `EVT-20261217-001` به workbook اضافه شد.
+- نسخه نهایی 22 شیت، 72,797 bytes، SHA-256 `d215d64da24c45142ba8591fb932cab6f8030bcc15add679f2ca78f282d9f915`; بازسازی از JSON و مقایسه تمام سلول‌ها PASS.
+- انتشار همچنان pending؛ watermark جلو نرفت.

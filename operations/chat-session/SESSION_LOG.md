@@ -1067,6 +1067,12 @@
 ## SESSION-2026-12-22 — Full-project Excel snapshot v0.4.0
 - Read main and all four master ledgers, sync protocol v2.0, Chat Update Protocol section 15, standards, catalogs, logs, backlog, reporting, Dropbox and visible automations.
 - Main SHA 62951b5c4cb1a36e1c6a7fa538b2a48500991186; 57 commits ahead of v0.3.0 baseline f5b5f31e23cc971a817fa7a7353b84f4c5da7e96.
-- Created 20-sheet v0.4.0 local staging snapshot; read-back and rebuild tests PASS. Artifact hash 4f4929951c77a1829594e6fdbda11c0e7109f5d11a7d4ca595214fc876e2a12a.
+- Created 22-sheet v0.4.0 local staging snapshot; read-back and rebuild tests PASS. Artifact hash d215d64da24c45142ba8591fb932cab6f8030bcc15add679f2ca78f282d9f915.
 - Detailed historical stocktake import, production/material lifecycle, original XLSM inspection, Excel Desktop/VBA, GitHub workflow endpoint, full automation run-history and binary upload remain open.
 - No physical inventory change, no PR merge, no automation schedule/enabled change, no Dropbox upload or Release.
+
+
+## SESSION-2026-12-22 — اصلاح نهایی Build v0.4.0
+- نمایه تاریخی 41 عنوان رویداد اضافه شد؛ duplicate ID `EVT-20261217-001` به‌عنوان CONFLICT حفظ شد.
+- نسخه نهایی: 22 شیت، 72,797 bytes، SHA-256 `d215d64da24c45142ba8591fb932cab6f8030bcc15add679f2ca78f282d9f915`; all-cell rebuild test PASS.
+- Source bundle محلی شامل JSON، builder و test؛ انتشار باینری هنوز انجام نشده است.

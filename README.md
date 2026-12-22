@@ -263,3 +263,10 @@
 - 27 عدد وزن‌شده = 441 g؛ دو عدد از جمع 29تایی جداگانه وزن نشده‌اند؛ وزن 474.67 g فقط برآورد است.
 - یک عدد D-14 k-816 در Locker X همچنان داخل جمع کل است، نه اضافه بر آن.
 - این اصلاحیه بر تمام خلاصه‌های 28تایی قبلی تقدم دارد؛ سوابق تاریخی 28تایی حذف یا بازنویسی نمی‌شوند.
+
+
+## مراجع canonical افزوده‌شده — 2026-12-22
+- رجیستر مادر دارایی‌های غیرمصرفی: `operations/master-registers/NONCONSUMABLE_ASSET_REGISTER.md`.
+- پروتکل Catalog-First: `docs/input-protocols/IP-IDENT-CATALOG-001.md`.
+- دفتر درخواست‌ها و تغییرات Excel: `PROJECT_CONTROL/EXCEL_CHANGE_REQUEST_REGISTER.md`.
+- چارچوب گزارش‌گیری: `docs/REPORTING_FRAMEWORK.md`.

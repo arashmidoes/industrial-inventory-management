@@ -82,3 +82,4 @@
 - Affected workbooks: master project workbook, inventory/circulation, catalog/toolchain, nonconsumables, delivery, stocktake history, dashboards and monthly reports.
 - Acceptance: previous canonical data retained; new events rolled forward once; provenance and raw values retained; unresolved data shown as PENDING/CONFLICT/NOT_RECONCILED; Build ID, main SHA, watermark, tests, SHA-256, size and destination recorded.
 - Status: IN_PROGRESS (v0.4.0 local staging; detailed historical stocktake and production/material rows remain incomplete; binary not uploaded).
+

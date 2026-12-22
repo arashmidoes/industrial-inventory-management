@@ -1,12 +1,12 @@
 # لاگ گفتگو — انبارگردانی
 
 ## نقطه شروع جاری
-- تاریخ: 2026-12-19
-- آخرین ورودی: `ST-016`
+- تاریخ: 2026-12-22
+- آخرین ورودی: `ST-030`
 - شمارنده: 10؛ ورودی‌های نگهداری‌شده: 10 از 10.
-- مرجع داده: `operations/inventory-count/TOOL_STOCKTAKE_TEMPORARY_LEDGER_2026-12.md`؛ آخرین بخش ثبت‌شده 81.
-- کاتالوگ مرجع موقت: `operations/inventory-count/TOOL_PRODUCT_CATALOG_TEMPORARY_2026-12.md`؛ آخرین بخش ثبت‌شده 15.
-- مرجع گردش: `operations/tool-circulation/TOOL_CIRCULATION_LOG_2026-12.md`؛ آخرین رویداد گردش ابزار تا EVT-20261219-014؛ وزن و شناسه پالت‌ها در بخش 77 دفتر شمارش ثبت شده‌اند.
+- مرجع داده: `operations/inventory-count/TOOL_STOCKTAKE_TEMPORARY_LEDGER_2026-12.md`؛ آخرین بخش ثبت‌شده 92.
+- کاتالوگ مرجع موقت: `operations/inventory-count/TOOL_PRODUCT_CATALOG_TEMPORARY_2026-12.md`؛ آخرین بخش ثبت‌شده 26.
+- مرجع گردش: `operations/tool-circulation/TOOL_CIRCULATION_LOG_2026-12.md`؛ آخرین رویدادهای ثبت‌شده تا EVT-20261221-004؛ وزن و شناسه پالت‌ها در بخش 77 دفتر شمارش ثبت شده‌اند.
 - دامنه‌ها مستقل‌اند؛ اعداد بخش‌های 68 و 69 و شمارش‌های قدیمی را بدون تطبیق رکوردی جمع نکن.
 - **قاعده همگام‌سازی فوری:** پس از هر بسته تأییدشده، همان نوبت پروتکل `docs/STOCKTAKING_IMMEDIATE_SYNC_PROTOCOL.md` اجرا و فایل canonical و این لاگ با هم commit و read-back شوند.
 

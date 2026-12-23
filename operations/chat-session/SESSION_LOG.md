@@ -1085,3 +1085,10 @@
 - Built v0.4.2: 25 sheets, 87,508 bytes, SHA-256 `23e20d8ff379fc5f88e1bd42a00f3e82c3d12e16417dd047c9ff3bb0b58f855f`; 11 historical raw-material rows and 133 raw numeric values imported; coverage matrix 36 rows.
 - Read-back/RTL/ZIP and raw-material/key-value tests PASS. Excel Desktop/VBA UNTESTED. Workshop total NOT RECONCILED. Binary not uploaded; watermark unchanged.
 - PR #29 branch updated with manifest/report/changelog/README/status/session/control log; main unchanged.
+
+
+## SESSION-2026-12-23 — v0.4.3 literal-source correction
+- During final review, four raw historical formula strings in v0.4.2 were detected as active Excel formulas. To preserve source exactly and prevent recalculation against a missing legacy sheet, created v0.4.3 as a new version; v0.4.2 retained.
+- v0.4.3: 25 sheets; 87,514 bytes; SHA-256 `984eec195fab2bb456ed03edb4269e75c2928b6e5d7f4a88b9755b95572078fa`.
+- Literal-text cells K5/L5/K6/L6, all-sheet RTL, read-back, raw-material counts/totals, key values and ZIP integrity PASS. Excel Desktop/VBA UNTESTED.
+- No binary upload, no Release, no watermark advance; main unchanged.

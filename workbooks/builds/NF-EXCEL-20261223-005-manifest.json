@@ -1,0 +1,20 @@
+{
+  "build_id": "NF-EXCEL-20261223-005",
+  "version": "0.4.1",
+  "base_commit": "62951b5c4cb1a36e1c6a7fa538b2a48500991186",
+  "watermark": "62951b5c4cb1a36e1c6a7fa538b2a48500991186",
+  "sheets": 23,
+  "size_bytes": 78022,
+  "sha256": "2edebcaaafc3435784b93201e0acb3e9971b4b2047045b55c7388796dfb72708",
+  "tests": {
+    "openpyxl_readback": "PASS",
+    "coverage_sheet_rows": 24,
+    "zip_integrity": "PASS",
+    "key_insert_counts": "PASS",
+    "workshop_total": "NOT_RECONCILED",
+    "excel_desktop_vba": "UNTESTED"
+  },
+  "coverage": "PARTIAL_WITH_EXPLICIT_GAPS",
+  "publication": "NOT_UPLOADED",
+  "binary_in_repository": false
+}

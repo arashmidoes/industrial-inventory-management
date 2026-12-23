@@ -72,3 +72,34 @@ Governing policies: `docs/FILE_STORAGE_AND_RELEASE_POLICY.md` and `docs/WORKBOOK
 - Every nightly Excel automation run must read and process the queue, map each open request to all dependent workbooks, and record build/version, watermark, tests and status.
 - Owner requests and assistant proposals must remain clearly distinguished. Policy, inventory, permission and reporting-baseline changes require owner approval.
 - A queue entry is not a physical stock transaction. Only canonical approved records may feed workbook data.
+
+
+## v0.4.0 — full-project-domain snapshot — 2026-12-22
+- Build ID: `NF-EXCEL-20261222-004`.
+- Base main: `62951b5c4cb1a36e1c6a7fa538b2a48500991186`.
+- Local workbook SHA-256: `d215d64da24c45142ba8591fb932cab6f8030bcc15add679f2ca78f282d9f915`; size 72,797 bytes.
+- 22 sheets covering project domains, catalog, events, deliveries, consumables, nonconsumables, toolchain, snapshots, quality and reports.
+- Status: STAGING / UNAPPROVED / LOCAL_ONLY; binary not yet uploaded to GitHub or Dropbox.
+- Workshop total: NOT RECONCILED. Excel Desktop/VBA: UNTESTED.
+- Full raw historical stocktake import and production/material lifecycle detail remain open.
+
+
+### Final v0.4.0 snapshot correction
+- Final artifact: 22 sheets; 72,797 bytes; SHA-256 `d215d64da24c45142ba8591fb932cab6f8030bcc15add679f2ca78f282d9f915`.
+- Historical event index includes 41 headings/corrections and flags duplicate EVT-20261217-001 as CONFLICT.
+
+
+## v0.4.2 — full-project snapshot — 2026-12-23
+- Build ID: `NF-EXCEL-20261223-006`; base main `62951b5c4cb1a36e1c6a7fa538b2a48500991186`.
+- 25 sheets; 87,508 bytes; SHA-256 `23e20d8ff379fc5f88e1bd42a00f3e82c3d12e16417dd047c9ff3bb0b58f855f`.
+- Includes 11 historical raw-material rows and 133 calculation values from the canonical raw-material register; no current inventory inferred from historical values.
+- Coverage matrix: 36 source/domain rows. Historical event detail, full production lifecycle and some catalog/compatibility records remain PARTIAL/PLANNED.
+- Local STAGING only; no GitHub/Dropbox binary upload. Dropbox Staging currently contains v0.3.0 only. Public folder metadata is public/view/download-enabled; anonymous open test not verified. Legacy no_one/edit link still requires owner cleanup.
+- Workshop total NOT RECONCILED; Excel Desktop/VBA UNTESTED.
+
+
+## v0.4.3 — corrected full-project snapshot — 2026-12-23
+- Build ID: `NF-EXCEL-20261223-007`; 25 sheets; 87,514 bytes; SHA-256 `984eec195fab2bb456ed03edb4269e75c2928b6e5d7f4a88b9755b95572078fa`.
+- Supersedes v0.4.2 for continued staging; v0.4.2 is retained as a prior artifact. Four historical formula strings are now literal text, not active formulas.
+- 11 historical raw-material rows +133 source values; 36-entry source coverage matrix. Full historical events and production/material lifecycle remain partial.
+- Local-only staging; no binary upload or Release. Workshop total NOT RECONCILED; Excel Desktop/VBA UNTESTED.

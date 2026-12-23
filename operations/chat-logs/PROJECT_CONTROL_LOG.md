@@ -306,3 +306,34 @@ undefined
 - read-back پس از merge از main برای دفتر گردش، دفتر تحویلی، رجیستر دارایی، پروتکل Catalog-First، صف Excel، گزارش ممیزی و SESSION_LOG انجام شد؛ مقادیر جاری INS-001=141، INS-002=44 و D-14/K816=29 تأیید شدند.
 - PRهای #16/#17/#23/#24/#25/#26 به‌عنوان superseded بسته شدند؛ #27 manifest منسوخ بسته شد. #15/#4/#1 نیازمند triage مستقل باقی‌اند.
 - XREF: PC-025..027 | PR #28 | FULL-INTEGRATION-20261222-001.
+
+
+## PC-029 — Excel full-project snapshot v0.4.0 — 2026-12-22
+- Build ID: `NF-EXCEL-20261222-004`; main baseline `62951b5c4cb1a36e1c6a7fa538b2a48500991186`.
+- 22-sheet workbook created locally; 72,797 bytes; SHA-256 `d215d64da24c45142ba8591fb932cab6f8030bcc15add679f2ca78f282d9f915`.
+- Workbook read-back, ZIP integrity, JSON source rebuild and all-cell comparison tests PASS.
+- Full raw historical stocktake and production/material lifecycle data import remain incomplete; Excel Desktop/VBA UNTESTED; binary upload pending; no Release.
+- Workshop total remains NOT RECONCILED. No physical inventory changed; no automation schedule/enabled change.
+
+
+## PC-030 — اصلاح hash نهایی Build v0.4.0 — 2026-12-22
+- نمایه 41 عنوان رویداد و تعارض duplicate `EVT-20261217-001` به workbook اضافه شد.
+- نسخه نهایی 22 شیت، 72,797 bytes، SHA-256 `d215d64da24c45142ba8591fb932cab6f8030bcc15add679f2ca78f282d9f915`; بازسازی از JSON و مقایسه تمام سلول‌ها PASS.
+- انتشار همچنان pending؛ watermark جلو نرفت.
+
+
+## PC-031 — Full-project Excel snapshot v0.4.2 — 2026-12-23
+- Build ID `NF-EXCEL-20261223-006`; 25 sheets; 87,508 bytes; SHA-256 `23e20d8ff379fc5f88e1bd42a00f3e82c3d12e16417dd047c9ff3bb0b58f855f`.
+- Added historical raw-material source import (11 Main rows + 133 calculation values) and expanded project/source coverage matrix to 36 entries.
+- All-sheet RTL, read-back, key insert values, raw-material counts/totals and ZIP integrity PASS; Excel Desktop/VBA UNTESTED.
+- Dropbox Staging still contains only v0.3.0; v0.4.2 not uploaded; no Release and no watermark advance.
+- Workshop aggregate remains NOT RECONCILED; no physical stock changed.
+- Live Excel automation prompt updated to require full-project snapshots and source coverage; schedule/enabled state preserved.
+- XREF: PR #29 | EXQ-018 (awaiting merge) | NF-EXCEL-20261223-006.
+
+
+## PC-032 — اصلاح حفظ فرمول‌های خام در Excel v0.4.3 — 2026-12-23
+- چهار رشته فرمول تاریخی در مواد اولیه که در v0.4.2 به‌صورت فرمول فعال ذخیره شده بودند، در نسخه جدید به متن خام تبدیل شدند.
+- Build ID `NF-EXCEL-20261223-007`; 25 sheets; 87,514 bytes; SHA-256 `984eec195fab2bb456ed03edb4269e75c2928b6e5d7f4a88b9755b95572078fa`.
+- آزمون literal-text، RTL، read-back، داده‌های مواد اولیه و ZIP integrity PASS؛ VBA UNTESTED.
+- v0.4.2 حفظ شد؛ v0.4.3 local-only؛ watermark و main بدون تغییر.

@@ -1102,3 +1102,37 @@ README، معماری کلان، پروتکل به‌روزرسانی گفتگو
 - پس از ادغام، دفتر گردش، دفتر تحویلی، رجیستر دارایی‌ها، پروتکل Catalog-First، صف EXR و گزارش ممیزی read-back شدند؛ کنترل مقادیر جاری PASS شد.
 - مقادیر جاری: INS-001=141؛ INS-002=44؛ D-14/K816=29. عدد 262 فقط roll-forward حسابی snapshot/رویدادهاست و موجودی قطعی کل کارگاه نیست.
 - موارد باز: هم‌پوشانی دارایی‌ها و roll-up کل کارگاه؛ اصلاح/تأیید promptهای زنده اتوماسیون؛ Excel Build و آزمون Desktop/VBA؛ Dropbox anonymous/hash verification و انتشار Release/Offline Bundle.
+
+
+## Excel snapshot build — 2026-12-22
+- Build: NF-EXCEL-20261222-004 / v0.4.0; base main 62951b5c4cb1a36e1c6a7fa538b2a48500991186.
+- 22-sheet full-project-domain staging workbook created locally; 72,797 bytes; SHA-256 d215d64da24c45142ba8591fb932cab6f8030bcc15add679f2ca78f282d9f915.
+- Local workbook read-back, ZIP integrity and JSON rebuild/all-cell comparison tests PASS.
+- Scope is broader than v0.3.0 but not final full data migration: raw historical stocktake line-items and full production/material lifecycle records remain open.
+- Workshop total remains NOT RECONCILED; INS-001=141, INS-002=44, D-14/K816=29; Locker Z 164 End Mills remains outside cycle.
+- Excel Desktop/VBA UNTESTED; no VBA executed. Artifact is local staging only; no GitHub/Dropbox binary upload and no Release.
+- EXR-015 / EXQ-018 remain IN_PROGRESS; full audit is PARTIAL/BLOCKED for unavailable sample XLSM, incomplete automation run history and GitHub workflow endpoint.
+
+
+### اصلاحیه Build v0.4.0 — 2026-12-22
+- نسخه نهایی staging پس از افزودن نمایه 41 عنوان رویداد و conflict شناسه EVT-20261217-001: 22 شیت، 72,797 bytes، SHA-256 `d215d64da24c45142ba8591fb932cab6f8030bcc15add679f2ca78f282d9f915`.
+- تست بازسازی و تطبیق تمام سلول‌ها PASS؛ وضعیت انتشار همچنان local-only و درخواست‌ها IN_PROGRESS.
+
+
+## Excel snapshot v0.4.2 — 2026-12-23
+- Build ID `NF-EXCEL-20261223-006`; base main SHA `62951b5c4cb1a36e1c6a7fa538b2a48500991186`.
+- 25-sheet local staging workbook; 87,508 bytes; SHA-256 `23e20d8ff379fc5f88e1bd42a00f3e82c3d12e16417dd047c9ff3bb0b58f855f`.
+- Two raw-material sheets added: 11 historical Main rows and 133 raw numeric values; unit/meaning remains unknown and no current physical balance is inferred.
+- Project coverage matrix expanded to 36 source/domain rows; detailed historical events, full production lifecycle, some catalog details and source XLSM parsing remain partial.
+- All-sheet RTL, workbook read-back, key values, raw-material source counts/totals and ZIP integrity PASS. Excel Desktop/VBA UNTESTED.
+- Workshop total NOT RECONCILED; Locker Z remains outside circulation. No physical inventory changed.
+- Dropbox Staging lists v0.3.0 only; v0.4.2 not uploaded. Public-link metadata is valid but anonymous access not confirmed. No Release.
+- Automation prompt now includes the owner's full-project snapshot rule; schedule and enabled state unchanged.
+- PR #29 remains open/draft; v0.4.2 manifest and audit are recorded on its branch. Main unchanged. Watermark not advanced pending binary publication/read-back.
+
+
+## Excel snapshot correction v0.4.3 — 2026-12-23
+- Build ID `NF-EXCEL-20261223-007`; 25 sheets; 87,514 bytes; SHA-256 `984eec195fab2bb456ed03edb4269e75c2928b6e5d7f4a88b9755b95572078fa`.
+- v0.4.3 supersedes v0.4.2 for further staging because four historical source-formula strings needed literal-text preservation; v0.4.2 retained unchanged.
+- Read-back, all-sheet RTL, raw-material counts/totals, literal-text preservation, key values and ZIP integrity PASS. Excel Desktop/VBA UNTESTED.
+- Binary not uploaded; watermark unchanged; main unchanged; PR #29 open/draft.

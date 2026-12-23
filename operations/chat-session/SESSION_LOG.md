@@ -1062,3 +1062,33 @@
 - PRهای #15/#4/#1 همچنان خارج از این بسته بازند.
 - main اکنون canonical و حاوی بسته تلفیقی است؛ موارد باز Excel Desktop/VBA، promptهای زنده اتوماسیون، Dropbox verification/release و roll-up بدون overlap همچنان باقی‌اند.
 - XREF: FULL-INTEGRATION-20261222-001 | PR #28 | MAIN `7304681ccdb94b3db1ebae6f494555369fc26085`.
+
+
+## SESSION-2026-12-22 — Full-project Excel snapshot v0.4.0
+- Read main and all four master ledgers, sync protocol v2.0, Chat Update Protocol section 15, standards, catalogs, logs, backlog, reporting, Dropbox and visible automations.
+- Main SHA 62951b5c4cb1a36e1c6a7fa538b2a48500991186; 57 commits ahead of v0.3.0 baseline f5b5f31e23cc971a817fa7a7353b84f4c5da7e96.
+- Created 22-sheet v0.4.0 local staging snapshot; read-back and rebuild tests PASS. Artifact hash d215d64da24c45142ba8591fb932cab6f8030bcc15add679f2ca78f282d9f915.
+- Detailed historical stocktake import, production/material lifecycle, original XLSM inspection, Excel Desktop/VBA, GitHub workflow endpoint, full automation run-history and binary upload remain open.
+- No physical inventory change, no PR merge, no automation schedule/enabled change, no Dropbox upload or Release.
+
+
+## SESSION-2026-12-22 — اصلاح نهایی Build v0.4.0
+- نمایه تاریخی 41 عنوان رویداد اضافه شد؛ duplicate ID `EVT-20261217-001` به‌عنوان CONFLICT حفظ شد.
+- نسخه نهایی: 22 شیت، 72,797 bytes، SHA-256 `d215d64da24c45142ba8591fb932cab6f8030bcc15add679f2ca78f282d9f915`; all-cell rebuild test PASS.
+- Source bundle محلی شامل JSON، builder و test؛ انتشار باینری هنوز انجام نشده است.
+
+
+## SESSION-2026-12-23 — Full-project snapshot v0.4.2
+- Re-read main SHA `62951b5c4cb1a36e1c6a7fa538b2a48500991186`, section 15 of CHAT_UPDATE_PROTOCOL, snapshot policy, sync protocol v2.0, four master ledgers, reporting framework/log/baseline, standards, catalogs, raw-material register, tool-circulation log, backlog, Excel queue and visible PRs.
+- Confirmed PR #26 is closed unmerged because its content was consolidated in PR #28; PR #28 merged at `7304681ccdb94b3db1ebae6f494555369fc26085`.
+- Updated the live Excel automation prompt with the owner's full-project snapshot and source-coverage requirements; schedule and enabled state unchanged.
+- Built v0.4.2: 25 sheets, 87,508 bytes, SHA-256 `23e20d8ff379fc5f88e1bd42a00f3e82c3d12e16417dd047c9ff3bb0b58f855f`; 11 historical raw-material rows and 133 raw numeric values imported; coverage matrix 36 rows.
+- Read-back/RTL/ZIP and raw-material/key-value tests PASS. Excel Desktop/VBA UNTESTED. Workshop total NOT RECONCILED. Binary not uploaded; watermark unchanged.
+- PR #29 branch updated with manifest/report/changelog/README/status/session/control log; main unchanged.
+
+
+## SESSION-2026-12-23 — v0.4.3 literal-source correction
+- During final review, four raw historical formula strings in v0.4.2 were detected as active Excel formulas. To preserve source exactly and prevent recalculation against a missing legacy sheet, created v0.4.3 as a new version; v0.4.2 retained.
+- v0.4.3: 25 sheets; 87,514 bytes; SHA-256 `984eec195fab2bb456ed03edb4269e75c2928b6e5d7f4a88b9755b95572078fa`.
+- Literal-text cells K5/L5/K6/L6, all-sheet RTL, read-back, raw-material counts/totals, key values and ZIP integrity PASS. Excel Desktop/VBA UNTESTED.
+- No binary upload, no Release, no watermark advance; main unchanged.

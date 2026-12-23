@@ -1,0 +1,35 @@
+{
+  "build_id": "NF-EXCEL-20261223-007",
+  "version": "0.4.3",
+  "supersedes": "NF-EXCEL-20261223-006",
+  "base_commit": "62951b5c4cb1a36e1c6a7fa538b2a48500991186",
+  "watermark": "62951b5c4cb1a36e1c6a7fa538b2a48500991186",
+  "sheets": 25,
+  "size_bytes": 87514,
+  "sha256": "984eec195fab2bb456ed03edb4269e75c2928b6e5d7f4a88b9755b95572078fa",
+  "tests": {
+    "openpyxl_readback": "PASS",
+    "rtl_all_sheets": "PASS",
+    "literal_legacy_formula_cells": [
+      "K5",
+      "L5",
+      "K6",
+      "L6"
+    ],
+    "legacy_formula_text_preservation": "PASS",
+    "raw_material_rows": 11,
+    "raw_calculation_values": 133,
+    "raw_calculation_stored_totals": {
+      "blue": 466.32,
+      "white": 38.04
+    },
+    "coverage_rows": 36,
+    "key_insert_counts": "PASS",
+    "zip_integrity": "PASS",
+    "workshop_total": "NOT_RECONCILED",
+    "excel_desktop_vba": "UNTESTED"
+  },
+  "coverage": "PARTIAL_WITH_HISTORICAL_RAW_MATERIAL_IMPORTED",
+  "publication": "NOT_UPLOADED",
+  "binary_in_repository": false
+}

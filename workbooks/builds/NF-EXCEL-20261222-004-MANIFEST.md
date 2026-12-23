@@ -1,0 +1,22 @@
+# Build Manifest — NF-EXCEL-20261222-004
+
+- Product: NirooFath Integrated Management System
+- Version: 0.4.0
+- Build ID: NF-EXCEL-20261222-004
+- Status: STAGING / UNAPPROVED / LOCAL_ONLY
+- Base branch: main
+- Base commit: `62951b5c4cb1a36e1c6a7fa538b2a48500991186`
+- Build date: 2026-12-22
+- Workbook: `NirooFath_Integrated_Management_System_v0.4.0.xlsx`
+- Size: 72,797 bytes
+- SHA-256: `d215d64da24c45142ba8591fb932cab6f8030bcc15add679f2ca78f282d9f915`
+- Sheets: 22
+- Structured domains: project architecture/status; catalog; consolidated workshop stock; 41 historical event headings/corrections; 5 key current events; operator deliveries; 37 SK40 holders; 55 insert-holder physical assets; 80 collet-holder summary; 45 collet retaining screws; 16 BT PULL STUD SK40; 57 insert clamping screws; 14 hand tools; annual stocktake snapshots; 7 grouped mounted-insert observations (observation only); data quality; Excel request queue; source index; Locker Z outside-cycle inventory; reporting scaffold; machine registry.
+- Current insert balances: INS-001=141 pcs / 979.95 g; INS-002=44 pcs / 501.60 g; combined two-ID subtotal=185 pcs / 1,481.55 g. D-14/K816=29 pcs; 27 measured=441 g; two unweighed; 474.67 g is estimate only.
+- Main workshop balance: `NOT RECONCILED`; no local snapshots were summed into a workshop total.
+- Locker Z: 164 End Mills, outside the operating circulation.
+- Data conflict: `EVT-20261217-001` appears under two different event headings; both are flagged `CONFLICT_DUPLICATE_EVENT_ID` in the historical index and are not independently applied.
+- Tests: workbook read-back PASS; ZIP integrity PASS; local rebuild from JSON PASS; all sheet cell values matched source snapshot; key canonical assertions PASS.
+- Excel Desktop: UNTESTED. VBA: not included / not executed.
+- Scope limitation: project domains are represented, but not every raw line in the full historical stocktake ledger and not all production/material lifecycle details have been migrated as operational rows.
+- GitHub binary upload: not performed. Dropbox upload: not performed. Release: not authorized.

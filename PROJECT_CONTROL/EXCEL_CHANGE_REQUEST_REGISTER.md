@@ -44,7 +44,7 @@
 | EXR-010 | P1 | نسخه‌بندی source/VBA/build/test؛ staging و release مجزا؛ backup، restore، SHA-256، اندازه و read-back؛ سقف 10 نسخه | Build/Release/Manifest | Build قابل بازتولید، artifact hash-verified، نسخه قبلی محفوظ؛ Excel Desktop test جدا گزارش شود | APPROVED |
 | EXR-011 | P0 | هر تغییر واقعی پروژه پس از آخرین Build موفق، حتی کوچک، باید به ارزیابی اثر و ساخت/اصلاح workbookهای وابسته منجر شود؛ watermark فقط پس از Build و کنترل موفق جلو برود | همه workbookهای وابسته | اجرای nightly همه تغییرات پس از watermark را بررسی کند؛ فقط نبود هرگونه تغییر مجوز NO_UPDATE است | APPROVED |
 | EXR-012 | P1 | ممیزی چهار فایل نمونه Tools.xlsm، Storage Controll.xlsm، وضعیت اجناس.xlsm و وضعیت قطعات.xlsm فقط به‌عنوان منبع شناخت؛ عدم کپی کورکورانه VBA و جداسازی DEMO از واقعی | Build Source، Catalog، Tests | فایل‌های اصلی دست‌نخورده؛ هیچ ماکرو بدون Excel Desktop اجرا نشود؛ داده DEMO به واقعی نشت نکند | APPROVED |
-| EXR-013 | P0 | رویداد تحویل 2 عدد Ball Nose End Mill D8 به امیرحسین همتی در 2026-12-21 ساعت 08:15، مدل R4*16*D8*60L*2F، مستقل از تحویل 19 دسامبر | Delivery Register، Circulation, Operator View | رویداد EVT-20261221-001 در تمام مراجع مرتبط یکسان؛ مبدأ تأییدشده انبار اصلی/مرکزی خارج از مرز کارگاه؛ +2 ورود به کارگاه در دفتر مادر فقط یک‌بار ثبت شده؛ وضعیت نو/کارکرده همچنان UNKNOWN | READY_AFTER_MERGE |
+| EXR-013 | P0 | رویداد تحویل 2 عدد Ball Nose End Mill D8 به امیرحسین همتی در 2026-12-21 ساعت 08:15، مدل R4*16*D8*60L*2F، مستقل از تحویل 19 دسامبر | Delivery Register، Circulation, Operator View | رویداد EVT-20261221-001 در تمام مراجع مرتبط یکسان؛ مبدأ تأییدشده انبار اصلی/مرکزی خارج از مرز کارگاه؛ +2 ورود به کارگاه در دفتر مادر فقط یک‌بار ثبت شده؛ وضعیت نو/کارکرده همچنان UNKNOWN | IMPLEMENTED_STAGING |
 | EXR-014 | P1 | ثبت درخواست‌ها و پیشنهادهای Excel در همین دفتر و پردازش شبانه آن‌ها توسط اتوماسیون | Change Register، Build Manifest | اتوماسیون موارد APPROVED را پردازش و PROPOSED را بدون تأیید مالک اجرا نکند؛ وضعیت‌ها و نتایج read-back شوند | APPROVED |
 
 ## پیشنهادهای دستیار — نیازمند تأیید مالک
@@ -73,3 +73,24 @@
 6. artifact و manifest را read-back و hash/size را کنترل کن.
 7. فقط پس از موفقیت، درخواست‌های انجام‌شده را DONE و watermark را به commit مشخص جلو ببر.
 8. در صورت شکست، وضعیت BLOCKED/PENDING بماند و هیچ ورودی از دست نرود.
+
+
+## EXR-015 — Full-project Excel snapshot requirement
+
+- Priority: P0
+- Owner request: every Excel build must contain the complete project-domain snapshot and all valid current data, not only the latest changes.
+- Affected workbooks: master project workbook, inventory/circulation, catalog/toolchain, nonconsumables, delivery, stocktake history, dashboards and monthly reports.
+- Acceptance: previous canonical data retained; new events rolled forward once; provenance and raw values retained; unresolved data shown as PENDING/CONFLICT/NOT_RECONCILED; Build ID, main SHA, watermark, tests, SHA-256, size and destination recorded.
+- Status: IN_PROGRESS (v0.4.2 local staging; 25 sheets, 11 historical raw-material rows +133 raw calculation values, 36-row coverage matrix; detailed historical stocktake/production lifecycle remain incomplete; binary not uploaded; watermark not advanced).
+
+
+
+### EXR-015 evidence update — NF-EXCEL-20261223-006
+- Implemented in local staging v0.4.2: 25 sheets; 87,508 bytes; SHA-256 `23e20d8ff379fc5f88e1bd42a00f3e82c3d12e16417dd047c9ff3bb0b58f855f`.
+- Added raw historical material rows and explicit source-coverage matrix; full historical event/production lifecycle migration remains incomplete.
+- Status remains IN_PROGRESS pending binary publication/read-back and remaining data migration.
+
+
+### EXR-015 evidence update — NF-EXCEL-20261223-007
+- v0.4.3 corrected literal preservation of four legacy formula cells; 25 sheets; 87,514 bytes; SHA-256 `984eec195fab2bb456ed03edb4269e75c2928b6e5d7f4a88b9755b95572078fa`.
+- Read-back, RTL, key values, raw-material source counts/totals and ZIP integrity PASS. Historical stocktake/production detail and binary publication remain open; status IN_PROGRESS.

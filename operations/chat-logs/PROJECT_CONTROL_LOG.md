@@ -330,3 +330,10 @@ undefined
 - Workshop aggregate remains NOT RECONCILED; no physical stock changed.
 - Live Excel automation prompt updated to require full-project snapshots and source coverage; schedule/enabled state preserved.
 - XREF: PR #29 | EXQ-018 (awaiting merge) | NF-EXCEL-20261223-006.
+
+
+## PC-032 — اصلاح حفظ فرمول‌های خام در Excel v0.4.3 — 2026-12-23
+- چهار رشته فرمول تاریخی در مواد اولیه که در v0.4.2 به‌صورت فرمول فعال ذخیره شده بودند، در نسخه جدید به متن خام تبدیل شدند.
+- Build ID `NF-EXCEL-20261223-007`; 25 sheets; 87,514 bytes; SHA-256 `984eec195fab2bb456ed03edb4269e75c2928b6e5d7f4a88b9755b95572078fa`.
+- آزمون literal-text، RTL، read-back، داده‌های مواد اولیه و ZIP integrity PASS؛ VBA UNTESTED.
+- v0.4.2 حفظ شد؛ v0.4.3 local-only؛ watermark و main بدون تغییر.

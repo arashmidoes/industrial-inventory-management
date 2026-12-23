@@ -96,3 +96,10 @@ Governing policies: `docs/FILE_STORAGE_AND_RELEASE_POLICY.md` and `docs/WORKBOOK
 - Coverage matrix: 36 source/domain rows. Historical event detail, full production lifecycle and some catalog/compatibility records remain PARTIAL/PLANNED.
 - Local STAGING only; no GitHub/Dropbox binary upload. Dropbox Staging currently contains v0.3.0 only. Public folder metadata is public/view/download-enabled; anonymous open test not verified. Legacy no_one/edit link still requires owner cleanup.
 - Workshop total NOT RECONCILED; Excel Desktop/VBA UNTESTED.
+
+
+## v0.4.3 — corrected full-project snapshot — 2026-12-23
+- Build ID: `NF-EXCEL-20261223-007`; 25 sheets; 87,514 bytes; SHA-256 `984eec195fab2bb456ed03edb4269e75c2928b6e5d7f4a88b9755b95572078fa`.
+- Supersedes v0.4.2 for continued staging; v0.4.2 is retained as a prior artifact. Four historical formula strings are now literal text, not active formulas.
+- 11 historical raw-material rows +133 source values; 36-entry source coverage matrix. Full historical events and production/material lifecycle remain partial.
+- Local-only staging; no binary upload or Release. Workshop total NOT RECONCILED; Excel Desktop/VBA UNTESTED.

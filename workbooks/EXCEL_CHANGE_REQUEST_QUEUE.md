@@ -106,3 +106,10 @@ ID | تاریخ | عنوان | منبع OWNER_REQUEST/AI_PROPOSAL | شرح خا�
 - Local read-back, RTL, key values, source counts/totals and ZIP integrity PASS; Excel Desktop/VBA UNTESTED.
 - Workshop aggregate remains NOT RECONCILED; full historical stocktake and production/material lifecycle migration remain incomplete.
 - Binary not uploaded; watermark not advanced; status remains IN_PROGRESS.
+
+
+### EXQ-018 evidence update — NF-EXCEL-20261223-007 / v0.4.3
+- v0.4.3 supersedes v0.4.2 for continued staging; prior version retained. Four source formula strings are literal text, not executable formulas.
+- 25 sheets; 87,514 bytes; SHA-256 `984eec195fab2bb456ed03edb4269e75c2928b6e5d7f4a88b9755b95572078fa`.
+- Read-back, RTL, literal formula text, raw-material source values, key insert counts and ZIP integrity PASS; VBA UNTESTED.
+- Binary not uploaded; watermark unchanged; full historical/production migration remains incomplete; status IN_PROGRESS.

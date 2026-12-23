@@ -36,3 +36,11 @@
 - Expanded `پوشش_پروژه_و_منابع` to 36 coverage entries with exact source hashes where verified and explicit partial/pending scope.
 - openpyxl read-back, all-sheet RTL, key insert counts, raw-material counts/totals and ZIP integrity PASS.
 - Workshop total NOT RECONCILED; Excel Desktop/VBA UNTESTED; local STAGING only; no binary upload or Release.
+
+
+## v0.4.3 — 2026-12-23 — literal source-formula preservation correction
+- Build ID `NF-EXCEL-20261223-007`; supersedes local v0.4.2 (retained, not deleted).
+- 25 sheets; 87,514 bytes; SHA-256 `984eec195fab2bb456ed03edb4269e75c2928b6e5d7f4a88b9755b95572078fa`.
+- Corrected four legacy formula cells in `مواد_اولیه_خام` to literal text so they cannot recalculate against a missing legacy sheet.
+- All-sheet RTL, read-back, raw-material counts/totals, literal-text preservation, key values and ZIP integrity PASS.
+- Local STAGING only; no binary upload/Release; workshop total NOT RECONCILED; Excel Desktop/VBA UNTESTED.

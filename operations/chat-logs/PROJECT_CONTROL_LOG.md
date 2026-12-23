@@ -320,3 +320,13 @@ undefined
 - نمایه 41 عنوان رویداد و تعارض duplicate `EVT-20261217-001` به workbook اضافه شد.
 - نسخه نهایی 22 شیت، 72,797 bytes، SHA-256 `d215d64da24c45142ba8591fb932cab6f8030bcc15add679f2ca78f282d9f915`; بازسازی از JSON و مقایسه تمام سلول‌ها PASS.
 - انتشار همچنان pending؛ watermark جلو نرفت.
+
+
+## PC-031 — Full-project Excel snapshot v0.4.2 — 2026-12-23
+- Build ID `NF-EXCEL-20261223-006`; 25 sheets; 87,508 bytes; SHA-256 `23e20d8ff379fc5f88e1bd42a00f3e82c3d12e16417dd047c9ff3bb0b58f855f`.
+- Added historical raw-material source import (11 Main rows + 133 calculation values) and expanded project/source coverage matrix to 36 entries.
+- All-sheet RTL, read-back, key insert values, raw-material counts/totals and ZIP integrity PASS; Excel Desktop/VBA UNTESTED.
+- Dropbox Staging still contains only v0.3.0; v0.4.2 not uploaded; no Release and no watermark advance.
+- Workshop aggregate remains NOT RECONCILED; no physical stock changed.
+- Live Excel automation prompt updated to require full-project snapshots and source coverage; schedule/enabled state preserved.
+- XREF: PR #29 | EXQ-018 (awaiting merge) | NF-EXCEL-20261223-006.

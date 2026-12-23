@@ -89,3 +89,8 @@
 - Implemented in local staging v0.4.2: 25 sheets; 87,508 bytes; SHA-256 `23e20d8ff379fc5f88e1bd42a00f3e82c3d12e16417dd047c9ff3bb0b58f855f`.
 - Added raw historical material rows and explicit source-coverage matrix; full historical event/production lifecycle migration remains incomplete.
 - Status remains IN_PROGRESS pending binary publication/read-back and remaining data migration.
+
+
+### EXR-015 evidence update — NF-EXCEL-20261223-007
+- v0.4.3 corrected literal preservation of four legacy formula cells; 25 sheets; 87,514 bytes; SHA-256 `984eec195fab2bb456ed03edb4269e75c2928b6e5d7f4a88b9755b95572078fa`.
+- Read-back, RTL, key values, raw-material source counts/totals and ZIP integrity PASS. Historical stocktake/production detail and binary publication remain open; status IN_PROGRESS.

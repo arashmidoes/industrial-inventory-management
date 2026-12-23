@@ -1117,3 +1117,15 @@ README، معماری کلان، پروتکل به‌روزرسانی گفتگو
 ### اصلاحیه Build v0.4.0 — 2026-12-22
 - نسخه نهایی staging پس از افزودن نمایه 41 عنوان رویداد و conflict شناسه EVT-20261217-001: 22 شیت، 72,797 bytes، SHA-256 `d215d64da24c45142ba8591fb932cab6f8030bcc15add679f2ca78f282d9f915`.
 - تست بازسازی و تطبیق تمام سلول‌ها PASS؛ وضعیت انتشار همچنان local-only و درخواست‌ها IN_PROGRESS.
+
+
+## Excel snapshot v0.4.2 — 2026-12-23
+- Build ID `NF-EXCEL-20261223-006`; base main SHA `62951b5c4cb1a36e1c6a7fa538b2a48500991186`.
+- 25-sheet local staging workbook; 87,508 bytes; SHA-256 `23e20d8ff379fc5f88e1bd42a00f3e82c3d12e16417dd047c9ff3bb0b58f855f`.
+- Two raw-material sheets added: 11 historical Main rows and 133 raw numeric values; unit/meaning remains unknown and no current physical balance is inferred.
+- Project coverage matrix expanded to 36 source/domain rows; detailed historical events, full production lifecycle, some catalog details and source XLSM parsing remain partial.
+- All-sheet RTL, workbook read-back, key values, raw-material source counts/totals and ZIP integrity PASS. Excel Desktop/VBA UNTESTED.
+- Workshop total NOT RECONCILED; Locker Z remains outside circulation. No physical inventory changed.
+- Dropbox Staging lists v0.3.0 only; v0.4.2 not uploaded. Public-link metadata is valid but anonymous access not confirmed. No Release.
+- Automation prompt now includes the owner's full-project snapshot rule; schedule and enabled state unchanged.
+- PR #29 remains open/draft; v0.4.2 manifest and audit are recorded on its branch. Main unchanged. Watermark not advanced pending binary publication/read-back.

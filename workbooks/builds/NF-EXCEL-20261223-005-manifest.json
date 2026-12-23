@@ -1,41 +1,20 @@
 {
-  "build_id": "NF-EXCEL-20261223-006",
-  "version": "0.4.2",
+  "build_id": "NF-EXCEL-20261223-005",
+  "version": "0.4.1",
   "base_commit": "62951b5c4cb1a36e1c6a7fa538b2a48500991186",
   "watermark": "62951b5c4cb1a36e1c6a7fa538b2a48500991186",
-  "sheets": 25,
-  "size_bytes": 87508,
-  "sha256": "23e20d8ff379fc5f88e1bd42a00f3e82c3d12e16417dd047c9ff3bb0b58f855f",
-  "sources": {
-    "snapshot_policy": "fb0a4baa89213e569da93ead91bec77c55bf79aa",
-    "master_ledger_sync": "ffeac3bae9392f7252a6b28e35662879f32f2ee2",
-    "circulation": "7e72812f3ed4cca8301019a689d4551123355ca0",
-    "deliveries": "4d8b3109473ef8a7c4feadd04d604193e6006885",
-    "nonconsumable_assets": "c9a13d0bf890b8c9550d6129c1e1eb2dfc8e242a",
-    "stocktake_history": "821f3628d596c5c458c485369d92932ec3b96159",
-    "raw_material_register": "222a30b22b4b39bcf25a83828b89a2efa7097c50",
-    "tool_circulation_log": "1d1123ad635bdafe919d32b87a62b9cb9ea21a15",
-    "hold_standard": "80d922e3d0e867cbed2138accc015c613647d324",
-    "toolchain_standard": "1f40e33852679b7a987f3cf242d7e34404032fb0"
-  },
-  "imports": {
-    "historical_raw_material_rows": 11,
-    "raw_calculation_values": 133,
-    "raw_calculation_stored_totals": {
-      "blue": 466.32,
-      "white": 38.04
-    },
-    "project_coverage_rows": 36
-  },
+  "sheets": 23,
+  "size_bytes": 78022,
+  "sha256": "2edebcaaafc3435784b93201e0acb3e9971b4b2047045b55c7388796dfb72708",
   "tests": {
     "openpyxl_readback": "PASS",
-    "rtl_all_sheets": "PASS",
+    "coverage_sheet_rows": 24,
     "zip_integrity": "PASS",
     "key_insert_counts": "PASS",
     "workshop_total": "NOT_RECONCILED",
     "excel_desktop_vba": "UNTESTED"
   },
-  "coverage": "PARTIAL_WITH_HISTORICAL_RAW_MATERIAL_IMPORTED",
+  "coverage": "PARTIAL_WITH_EXPLICIT_GAPS",
   "publication": "NOT_UPLOADED",
   "binary_in_repository": false
 }

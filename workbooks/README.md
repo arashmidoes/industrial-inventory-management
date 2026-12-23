@@ -87,3 +87,12 @@ Governing policies: `docs/FILE_STORAGE_AND_RELEASE_POLICY.md` and `docs/WORKBOOK
 ### Final v0.4.0 snapshot correction
 - Final artifact: 22 sheets; 72,797 bytes; SHA-256 `d215d64da24c45142ba8591fb932cab6f8030bcc15add679f2ca78f282d9f915`.
 - Historical event index includes 41 headings/corrections and flags duplicate EVT-20261217-001 as CONFLICT.
+
+
+## v0.4.2 — full-project snapshot — 2026-12-23
+- Build ID: `NF-EXCEL-20261223-006`; base main `62951b5c4cb1a36e1c6a7fa538b2a48500991186`.
+- 25 sheets; 87,508 bytes; SHA-256 `23e20d8ff379fc5f88e1bd42a00f3e82c3d12e16417dd047c9ff3bb0b58f855f`.
+- Includes 11 historical raw-material rows and 133 calculation values from the canonical raw-material register; no current inventory inferred from historical values.
+- Coverage matrix: 36 source/domain rows. Historical event detail, full production lifecycle and some catalog/compatibility records remain PARTIAL/PLANNED.
+- Local STAGING only; no GitHub/Dropbox binary upload. Dropbox Staging currently contains v0.3.0 only. Public folder metadata is public/view/download-enabled; anonymous open test not verified. Legacy no_one/edit link still requires owner cleanup.
+- Workshop total NOT RECONCILED; Excel Desktop/VBA UNTESTED.

@@ -1076,3 +1076,12 @@
 - نمایه تاریخی 41 عنوان رویداد اضافه شد؛ duplicate ID `EVT-20261217-001` به‌عنوان CONFLICT حفظ شد.
 - نسخه نهایی: 22 شیت، 72,797 bytes، SHA-256 `d215d64da24c45142ba8591fb932cab6f8030bcc15add679f2ca78f282d9f915`; all-cell rebuild test PASS.
 - Source bundle محلی شامل JSON، builder و test؛ انتشار باینری هنوز انجام نشده است.
+
+
+## SESSION-2026-12-23 — Full-project snapshot v0.4.2
+- Re-read main SHA `62951b5c4cb1a36e1c6a7fa538b2a48500991186`, section 15 of CHAT_UPDATE_PROTOCOL, snapshot policy, sync protocol v2.0, four master ledgers, reporting framework/log/baseline, standards, catalogs, raw-material register, tool-circulation log, backlog, Excel queue and visible PRs.
+- Confirmed PR #26 is closed unmerged because its content was consolidated in PR #28; PR #28 merged at `7304681ccdb94b3db1ebae6f494555369fc26085`.
+- Updated the live Excel automation prompt with the owner's full-project snapshot and source-coverage requirements; schedule and enabled state unchanged.
+- Built v0.4.2: 25 sheets, 87,508 bytes, SHA-256 `23e20d8ff379fc5f88e1bd42a00f3e82c3d12e16417dd047c9ff3bb0b58f855f`; 11 historical raw-material rows and 133 raw numeric values imported; coverage matrix 36 rows.
+- Read-back/RTL/ZIP and raw-material/key-value tests PASS. Excel Desktop/VBA UNTESTED. Workshop total NOT RECONCILED. Binary not uploaded; watermark unchanged.
+- PR #29 branch updated with manifest/report/changelog/README/status/session/control log; main unchanged.

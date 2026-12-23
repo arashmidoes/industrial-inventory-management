@@ -1129,3 +1129,10 @@ README، معماری کلان، پروتکل به‌روزرسانی گفتگو
 - Dropbox Staging lists v0.3.0 only; v0.4.2 not uploaded. Public-link metadata is valid but anonymous access not confirmed. No Release.
 - Automation prompt now includes the owner's full-project snapshot rule; schedule and enabled state unchanged.
 - PR #29 remains open/draft; v0.4.2 manifest and audit are recorded on its branch. Main unchanged. Watermark not advanced pending binary publication/read-back.
+
+
+## Excel snapshot correction v0.4.3 — 2026-12-23
+- Build ID `NF-EXCEL-20261223-007`; 25 sheets; 87,514 bytes; SHA-256 `984eec195fab2bb456ed03edb4269e75c2928b6e5d7f4a88b9755b95572078fa`.
+- v0.4.3 supersedes v0.4.2 for further staging because four historical source-formula strings needed literal-text preservation; v0.4.2 retained unchanged.
+- Read-back, all-sheet RTL, raw-material counts/totals, literal-text preservation, key values and ZIP integrity PASS. Excel Desktop/VBA UNTESTED.
+- Binary not uploaded; watermark unchanged; main unchanged; PR #29 open/draft.

@@ -98,3 +98,11 @@ ID | تاریخ | عنوان | منبع OWNER_REQUEST/AI_PROPOSAL | شرح خا�
 - Final workbook has 22 sheets; 72,797 bytes; SHA-256 `d215d64da24c45142ba8591fb932cab6f8030bcc15add679f2ca78f282d9f915`.
 - Historical event index includes duplicate `EVT-20261217-001` flagged CONFLICT; source JSON rebuild and all-cell comparison PASS.
 - Status remains IN_PROGRESS: detailed raw historical stocktake and production/material rows remain incomplete; binary not uploaded.
+
+
+### EXQ-018 evidence update — NF-EXCEL-20261223-006 / v0.4.2
+- 25 sheets; 87,508 bytes; SHA-256 `23e20d8ff379fc5f88e1bd42a00f3e82c3d12e16417dd047c9ff3bb0b58f855f`.
+- Imported 11 historical raw-material rows and 133 raw calculation values; added 36-entry source-coverage matrix.
+- Local read-back, RTL, key values, source counts/totals and ZIP integrity PASS; Excel Desktop/VBA UNTESTED.
+- Workshop aggregate remains NOT RECONCILED; full historical stocktake and production/material lifecycle migration remain incomplete.
+- Binary not uploaded; watermark not advanced; status remains IN_PROGRESS.

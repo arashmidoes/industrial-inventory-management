@@ -698,7 +698,7 @@
 - AKKO ATSM90-CC06-D45X10-W32-L120-Z06 و خانواده CC..0602: https://www.toolpoint.fi/documents/content/x_u--lVZRf2L_wWmhqCJ6go1d1
 - AKKO AEM90-AD1204-D20-W20-L150-Z02: https://www.satech.fr/uploads/1_450_akko-cutting-tools-2022-products-catalogue_compressed%20%282%29-203-404.pdf#page=39
 - SMOXH TF90 CC06/CC09 و ابعاد مدل‌ها: https://www.smoxh.com.tr/en/product/478/t-slot-groove-mills
-- TEKNIK S500 / ADMT1204: https://www.eurocut.com.tr/uploads/pdfs/6411d002ea0cf.pdf#page=43
+- TEKNIK S500 / ADMT1204: https://eurocut.com.tr/uploads/pdfs/6411d002ea0cf.pdf#page=43
 - TEKNIK S320/S315 / ADKT1505: https://www.teknikcuttingtools.com/katalog/katalog.pdf#page=28
 - VORGEN SPAP16 / APKT1604: https://www.vorgen.com/wp-content/uploads/2023/11/vorgen-catalogue-online.pdf#page=124
 - VORGEN SPAP10 / APKT1003: https://www.vorgen.com/wp-content/uploads/2023/11/vorgen-catalogue-online.pdf#page=126
@@ -708,7 +708,7 @@
 
 ### هـ) جمع‌بندی ممیزی
 
-- تمام 52 شناسه موجود در این کاتالوگ (4 مشاهده اولیه + 44 مدل/ورودی بعدی) در این ممیزی بازبینی شدند.
+- تمام 48 شناسه موجود در این کاتالوگ (4 مشاهده اولیه + 44 مدل/ورودی بعدی) در این ممیزی بازبینی شدند.
 - تطبیق‌های قوی/کاتالوگی برای TEKNIK F75T، AKKO ATSM90، TEKNIK K816، TEKNIK ADMT1204/S500، AKKO AEM90-AD1204، TEKNIK ADKT1505، VORGEN SPAP10/SPAP16/VRF90، SMOXH TF90، MBC EM90 و TEKNIK S378 تکمیل/تقویت شدند.
 - چند مورد فقط با فهرست فروشگاهی یا تطبیق ابعادی پشتیبانی می‌شوند؛ این موارد به‌عنوان تطبیق رسمی سازنده معرفی نشده‌اند.
 - موارد فاقد کد/ابعاد کافی، دارای تعارض واقعی یا فاقد منبع قابل اتکا همچنان PENDING هستند. «تکمیل کاتالوگ» به معنی پرکردن داده‌های اثبات‌نشده با حدس نیست.

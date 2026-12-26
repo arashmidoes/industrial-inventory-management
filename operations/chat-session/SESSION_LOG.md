@@ -1079,3 +1079,15 @@
 - محل هر چهار هولدر نامشخص باقی ماند؛ جمع کل شرکت تغییر نکرد.
 - Backup: backup/pre-four-holders-2026-12-26.
 - XREF: ST-032؛ IHD-MOD-045..048؛ بخش 94.
+
+
+### 2026-12-26 — ممیزی سراسری رمزگشایی کاتالوگ هولدرها
+- تمام 48 شناسه کاتالوگ موجود (IHD-OBS-001..004 و IHD-MOD-005..048) با جست‌وجوی کد، کاتالوگ سازنده و منابع فنی/فروشگاهی ممیزی شد.
+- رمزگشایی‌های مهم تقویت/اصلاح شد: TEKNIK F75T/T312؛ X-HOLD EM-AP16-D32-C25-L150-Z3؛ AKKO ATSM90؛ TEKNIK K816؛ TEKNIK ADMT1204/S500؛ AKKO AEM90-AD1204؛ TEKNIK ADKT1505/S320؛ VORGEN SPAP10/SPAP16/VRF90؛ SMOXH TF90؛ MBC EM90؛ TEKNIK S378 Ball Nose؛ X-HOLD AP10؛ YG-1 D125 dimensional reference.
+- تعارض‌های واقعی حفظ شدند: X-HOLD FM AP16 Z5 در فهرست فروشنده در برابر Z6 خام؛ TEKNIK ADKT15 C25 در برابر d32 کاتالوگ؛ AKKO T8 key marking variants؛ BAP300R/APMT1135 در برابر APKT1003 خام؛ TEKNIK HF18 K55/APXT در برابر K56/APKT خام؛ VORGEN screw mismatch؛ APKT16 D63 Z4 در برابر مدل‌های Z5/Z6 مشابه.
+- موارد فاقد شواهد کافی همچنان PENDING باقی ماندند؛ مدل مشابه به دارایی واقعی منتسب نشد. تعداد جایگاه Z از تعداد اینسرت نصب‌شده تفکیک شد.
+- هیچ موجودی، رویداد انبار، سلامت، مکان، دارایی فیزیکی یا جمع کل شرکت تغییر نکرد؛ این ممیزی فقط شناسنامه فنی و پیوندهای سازگاری را تکمیل کرد.
+- Backup پیش از تغییر: backup/pre-full-holder-catalog-audit-2026-12-26.
+- شاخه کاری: ops/full-holder-catalog-audit-2026-12-26.
+- گزارش فنی: operations/inventory-count/INDEXABLE_INSERT_HOLDER_CATALOG_TEMPORARY_2026-12.md، الحاقیه HOLDER-CATALOG-AUDIT-20261226-001.
+- XREF: IHD-OBS-001..004؛ IHD-MOD-005..048.

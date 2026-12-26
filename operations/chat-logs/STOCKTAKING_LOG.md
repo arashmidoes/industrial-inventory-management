@@ -3,7 +3,7 @@
 ## نقطه شروع جاری
 - تاریخ: 2026-12-26
 - آخرین ورودی: `ST-035`
-- شمارنده: 10؛ ورودی‌های نگهداری‌شده: 10 از 10 (`ST-026..ST-035`).
+- شمارنده: 9؛ ورودی‌های نگهداری‌شده: 9 از 10 (`ST-027..ST-035`).
 - مرجع داده: `operations/inventory-count/TOOL_STOCKTAKE_TEMPORARY_LEDGER_2026-12.md`؛ آخرین بخش ثبت‌شده 96.
 - کاتالوگ هولدرها: `operations/inventory-count/INDEXABLE_INSERT_HOLDER_CATALOG_TEMPORARY_2026-12.md`؛ آخرین شناسه `IHD-MOD-054`.
 - کاتالوگ مرجع موقت: `operations/inventory-count/TOOL_PRODUCT_CATALOG_TEMPORARY_2026-12.md`؛ آخرین بخش ثبت‌شده 26.

@@ -58,7 +58,7 @@
 - فهرست `.github/workflows` در main با 404 برنگشت/پوشه workflow در درخت مخزن مشاهده نشد؛ endpoint فهرست workflow نیز خطای 400 داد. بنابراین وضعیت workflowهای Actions به‌طور کامل تأیید نشد.
 - GitHub Releases خالی بود.
 - Dropbox پوشه `/NirooFath-Project/10_Workbooks/Staging/` فقط نسخه `NirooFath_Offline_Management_Staging_v0.3.0.xlsx` را با 19,972 بایت نشان داد.
-- Dropbox content_hash برابر `75bdee957dfa037cbf7b760555a3c093a792aa8adbd6140ebe295dfefc8dc159` است؛ برای فایل محلی موجود، Dropbox hash با الگوریتم رسمی (SHA-256 هر بلوک و SHA-256 روی hashها؛ فایل زیر 4MiB) محاسبه و برابر شد. SHA-256 محلی فایل `e6363019070e403c7da64c2968b1d9d4f994a67bcf009da22741cb90119907a9` و اندازه 19,972 بایت است؛ وضعیت فایل v0.3.0 بر مبنای content_hash برابر `STAGED_VERIFIED` است.
+- Dropbox content_hash برابر `75bdee957dfa037cbf7b760555a3c093a792aa8adbd6140ebe295dfefc8dc159` است؛ برای فایل محلی موجود، Dropbox hash با الگوریتم رسمی (SHA-256 هر بلوک و SHA-256 روی hashها؛ فایل زیر 4MiB) محاسبه و برابر شد. SHA-256 محلی فایل `e6363019070e403c7da64c2968b1d9d4f994a67bcf009da22741cb90119907a9` و اندازه 19,972 بایت است؛ content_hash محاسبه‌شده با مقدار Dropbox برابر و اندازه نیز برابر است؛ اما دریافت مجدد بایت‌های فایل از مقصد در این اجرا انجام نشد، بنابراین طبق شرط سخت‌گیرانه این اجرا وضعیت `UPLOAD_COMPLETED_VERIFICATION_PENDING` باقی می‌ماند و `STAGED_VERIFIED` اعلام نمی‌شود.
 - لینک پوشه ریشه Dropbox در metadata با audience=public، view و download فعال دیده شد؛ آزمون ناشناس مستقل انجام نشد. برای خود فایل v0.3.0 لینک عمومی مستقیم ثبت‌شده در این بررسی پیدا نشد.
 - لینک عمومی پوشه: https://www.dropbox.com/scl/fo/deb7am989iucy4rdr21a2/ALHFVsjrdAcLbXfGTkiAARk?rlkey=kiz8tnmsj0g9zr153y6o3boy5&dl=0
 

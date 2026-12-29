@@ -20,3 +20,6 @@ UNTESTED: Microsoft Excel Desktop and VBA runtime.
 
 ## Publication
 GitHub Contents API text-only create/update is not the binary route. GitHub binary blob upload was not executed in this run. Dropbox upload connector was discovered, but its source-file adapter did not expose the newly generated artifact as a conversation file; upload is therefore UPLOAD_BLOCKED. No public binary URL was created. This build is not a Release and the watermark must not advance until publication/read-back verification succeeds.
+
+
+**Superseded:** This build omitted canonical EVT-20261226-001 (+4 Ball Nose D8). Use NF-EXCEL-20261229-009 / v0.4.5 instead; this artifact is retained for audit only.

@@ -30,3 +30,10 @@
 - Preserved Main Workshop NOT RECONCILED; Manual Workshop events remain separate; FLAP DISC remains delivery-only; Locker Z=163 outside cycle.
 - Build ID NF-EXCEL-20261229-009; 91,299 bytes; SHA-256 06a8aac0db7bb999109e842a166cbde568861495ad0a11bdd6b932bb4c860365.
 - Local tests PASS; Excel Desktop/VBA UNTESTED; upload blocked; not a Release.
+
+
+## v0.4.6 — 2026-12-29 — STAGING_UPLOAD_BLOCKED
+- Corrected provenance: EXR-015/EXQ-018 belong to open PR #29, not main; marked pending branch-only in workbook.
+- Explicitly recorded that this is a data/status snapshot, not a finished operational Excel system; no EXR/EXQ marked DONE.
+- Build ID NF-EXCEL-20261229-010; 92,028 bytes; SHA-256 75116455dfb17dffda718ab80837114b5094b8cc19404db3195304728ad35a09.
+- Local tests PASS; Excel Desktop/VBA UNTESTED; upload blocked; not a Release.

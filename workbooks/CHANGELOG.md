@@ -13,3 +13,12 @@
 
 ## v0.1 — 2026-12-15 — Initial prototype
 - Historical prototype retained unchanged at staging/NirooFath_Inventory_Control_v0.1.xlsx.
+
+
+## v0.4.4 — 2026-12-29 — STAGING_PENDING_UPLOAD_VERIFICATION
+- Applied canonical changes from PR #35/#36/#37 and 2026-12-29 audit.
+- Added IHD-MOD-057..058; holder sample subtotal 57.
+- Added EVT-20261227-001/002 as Manual Workshop only; no Main Workshop stock impact.
+- Added DLV-20261229-001 only to delivery history; no EVT/circulation/stock effect.
+- Locker Z updated to 163 after one D10 left for Manual Workshop.
+- Local checks passed; Excel Desktop/VBA UNTESTED; publication/read-back pending; no Release.

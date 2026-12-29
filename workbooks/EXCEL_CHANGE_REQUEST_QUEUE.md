@@ -82,3 +82,12 @@ ID | تاریخ | عنوان | منبع OWNER_REQUEST/AI_PROPOSAL | شرح خا�
 - 27 عدد وزن واقعی 441 g دارند؛ دو عدد از جمع 29تایی جداگانه وزن نشده‌اند؛ وزن 474.67 g برآوردی است.
 - اصلاح 28 به 29 صرفاً تصحیح تعداد مالک است و رویداد فیزیکی جدید ایجاد نمی‌کند.
 - این اصلاحیه بر شرح تاریخی 28تایی همین درخواست تقدم دارد.
+
+
+## اجرای Build NF-EXCEL-20261229-008 — 2026-12-29
+- مبنای main: `8c1a0d7109facedb32fb6e06a22c06451622f3ab`؛ تغییرات پس از Build قبلی v0.4.3 بررسی و در snapshot جامع اعمال شد.
+- موارد وابسته: EXR-001..011 و EXR-014؛ همه در workbook جامع منعکس شده‌اند، اما به‌دلیل عدم تکمیل انتشار باینری وضعیت DONE نگرفتند.
+- artifact: `NirooFath_Integrated_Management_System_v0.4.4.xlsx`؛ 90,612 bytes؛ SHA-256 `41efe4788981a3fb65297538e6dc038bb08129b167ec9d0d4332e0c648c32270`.
+- تست‌های محلی ساختار، RTL، تحویل‌محور، تفکیک کارگاه منوال، Z، NOT RECONCILED و ZIP: PASS؛ Excel Desktop/VBA: UNTESTED.
+- انتشار: UPLOAD_BLOCKED؛ Dropbox source-file adapter در این اجرا artifact تولیدشده را دریافت نکرد؛ هیچ لینک عمومی باینری صادر نشد. watermark جلو نرفت.
+- وضعیت اجرای موارد: IMPLEMENTED_STAGING / PUBLICATION_PENDING؛ موارد PENDING_OWNER_DETAILS و PROPOSED بدون تغییر سیاستی باقی ماندند.

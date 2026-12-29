@@ -19,3 +19,6 @@ UNTESTED: Microsoft Excel Desktop and VBA.
 
 ## Publication
 UPLOAD_BLOCKED. The generated artifact was not exposed to the Dropbox file adapter; GitHub binary blob upload could not be attempted because the local file bytes were not available to the GitHub tool. No public binary URL was created. Watermark not advanced; no Release.
+
+
+**Superseded:** v0.4.5 did not distinguish EXR-015/EXQ-018 as branch-only PR #29 items. Use NF-EXCEL-20261229-010 / v0.4.6 instead.

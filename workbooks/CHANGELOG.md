@@ -22,3 +22,11 @@
 - Added DLV-20261229-001 only to delivery history; no EVT/circulation/stock effect.
 - Locker Z updated to 163 after one D10 left for Manual Workshop.
 - Local checks passed; Excel Desktop/VBA UNTESTED; publication/read-back pending; no Release.
+
+
+## v0.4.5 — 2026-12-29 — STAGING_UPLOAD_BLOCKED
+- Added EVT-20261226-001 (+4 Ball Nose End Mill D8) from Main Warehouse to Hemmati; limited roll-forward 262→266.
+- Ball Nose D8 identifier subtotal updated from 2 to 6; event appears once in event, delivery and historical views.
+- Preserved Main Workshop NOT RECONCILED; Manual Workshop events remain separate; FLAP DISC remains delivery-only; Locker Z=163 outside cycle.
+- Build ID NF-EXCEL-20261229-009; 91,299 bytes; SHA-256 06a8aac0db7bb999109e842a166cbde568861495ad0a11bdd6b932bb4c860365.
+- Local tests PASS; Excel Desktop/VBA UNTESTED; upload blocked; not a Release.

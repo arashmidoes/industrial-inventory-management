@@ -91,3 +91,12 @@ ID | تاریخ | عنوان | منبع OWNER_REQUEST/AI_PROPOSAL | شرح خا�
 - تست‌های محلی ساختار، RTL، تحویل‌محور، تفکیک کارگاه منوال، Z، NOT RECONCILED و ZIP: PASS؛ Excel Desktop/VBA: UNTESTED.
 - انتشار: UPLOAD_BLOCKED؛ Dropbox source-file adapter در این اجرا artifact تولیدشده را دریافت نکرد؛ هیچ لینک عمومی باینری صادر نشد. watermark جلو نرفت.
 - وضعیت اجرای موارد: IMPLEMENTED_STAGING / PUBLICATION_PENDING؛ موارد PENDING_OWNER_DETAILS و PROPOSED بدون تغییر سیاستی باقی ماندند.
+
+
+## Build correction — NF-EXCEL-20261229-009 — 2026-12-29
+- پس از بازخوانی کامل دفتر گردش و دفتر تحویلی، رویداد تأییدشده `EVT-20261226-001` (+4 Ball Nose D8) که در نسخه 0.4.4 جا افتاده بود، اضافه شد.
+- roll-forward حسابی محدود از 262 به 266 اصلاح شد؛ مانده قطعی کل کارگاه همچنان NOT RECONCILED است.
+- شناسه Ball Nose D8: 2 + 4 = 6؛ رویداد فقط یک‌بار در دفتر رویداد اعمال شد.
+- Build ID: NF-EXCEL-20261229-009؛ version 0.4.5؛ 91,299 bytes؛ SHA-256 `06a8aac0db7bb999109e842a166cbde568861495ad0a11bdd6b932bb4c860365`.
+- تست‌های ساختار/RTL/رویداد/تحویل‌محور/هولدر/Z/NOT RECONCILED/ZIP: PASS؛ Excel Desktop/VBA: UNTESTED.
+- وضعیت انتشار: UPLOAD_BLOCKED؛ watermark جلو نرفت؛ موارد باز حذف یا DONE نشدند.

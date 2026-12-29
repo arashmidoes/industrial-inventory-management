@@ -7,9 +7,9 @@
   "artifact": "NirooFath_Integrated_Management_System_v0.4.4.xlsx",
   "size_bytes": 90612,
   "sha256": "41efe4788981a3fb65297538e6dc038bb08129b167ec9d0d4332e0c648c32270",
-  "status": "STAGING_PENDING_UPLOAD_VERIFICATION",
+  "status": "STAGING_UPLOAD_BLOCKED",
   "publication": {
-    "github_binary": "NOT_ATTEMPTED",
+    "github_binary": "NOT_ATTEMPTED_FILE_BYTES_NOT_AVAILABLE_TO_GIT_BLOB_TOOL",
     "dropbox": "UPLOAD_BLOCKED_SOURCE_FILE_NOT_EXPOSED_TO_CONNECTOR",
     "release": "NOT_AUTHORIZED"
   },

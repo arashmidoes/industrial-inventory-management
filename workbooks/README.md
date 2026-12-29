@@ -81,3 +81,11 @@ Governing policies: `docs/FILE_STORAGE_AND_RELEASE_POLICY.md` and `docs/WORKBOOK
 - Locker Z roll-forward: 163, outside main circulation. Main workshop remains NOT RECONCILED.
 - Local structure/RTL/data-scope/ZIP/rebuild tests passed. Excel Desktop/VBA UNTESTED.
 - Binary upload/read-back not completed; not a Release; watermark not advanced.
+
+
+## v0.4.5 — NF-EXCEL-20261229-009 — STAGING_UPLOAD_BLOCKED
+- Corrected v0.4.4 after re-reading the latest canonical circulation and delivery ledgers: included EVT-20261226-001 (+4 Ball Nose D8).
+- Limited arithmetic roll-forward is 266; it is not the confirmed total Main Workshop stock. Ball Nose D8 identifier subtotal is 6.
+- Artifact: 91,299 bytes; SHA-256 `06a8aac0db7bb999109e842a166cbde568861495ad0a11bdd6b932bb4c860365`.
+- Tests pass for structure, RTL, event scope, delivery-only, holders, Z and NOT RECONCILED. Excel Desktop/VBA UNTESTED.
+- Binary upload blocked; no Release and no watermark advance.

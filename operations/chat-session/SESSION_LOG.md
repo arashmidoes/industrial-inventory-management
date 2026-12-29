@@ -1175,3 +1175,8 @@
 - Dropbox public root metadata: public/view/download=true؛ لینک قدیمی no_one/edit هنوز نیازمند لغو دستی است؛ anonymous test انجام نشده.
 - هیچ workbook، VBA، Build/Release، baseline گزارش یا موجودی فیزیکی تغییر نکرد.
 - Backup: `backup/pre-full-project-sync-2026-12-29`; branch: `ops/full-project-sync-2026-12-29`; XREF: FULL-SYNC-20261229-001 | PC-032 | PR #35.
+
+### 2026-12-29 — ثبت گزارش ممیزی سراسری
+- گزارش تفصیلی `FULL-SYNC-20261229-001` در `operations/analysis-log/2026-12-29-full-project-sync.md` ایجاد شد و در PROJECT_STATUS و backlog ارجاع گرفت.
+- وضعیت پایانی main پس از ادغام PR #35 و #36: `2b86cd2ca06d27145427448243b56a9f18652a6d`.
+- Backup پیش از ایجاد گزارش: `backup/pre-full-sync-report-2026-12-29`; branch: `ops/full-sync-report-2026-12-29`; XREF: PC-033 | PR #37.

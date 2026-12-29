@@ -1,0 +1,34 @@
+{
+  "build_id": "NF-EXCEL-20261229-008",
+  "version": "0.4.4",
+  "base_commit": "8c1a0d7109facedb32fb6e06a22c06451622f3ab",
+  "watermark_candidate": "8c1a0d7109facedb32fb6e06a22c06451622f3ab",
+  "supersedes": "NF-EXCEL-20261223-007",
+  "artifact": "NirooFath_Integrated_Management_System_v0.4.4.xlsx",
+  "size_bytes": 90612,
+  "sha256": "41efe4788981a3fb65297538e6dc038bb08129b167ec9d0d4332e0c648c32270",
+  "status": "STAGING_PENDING_UPLOAD_VERIFICATION",
+  "publication": {
+    "github_binary": "NOT_ATTEMPTED",
+    "dropbox": "UPLOAD_BLOCKED_SOURCE_FILE_NOT_EXPOSED_TO_CONNECTOR",
+    "release": "NOT_AUTHORIZED"
+  },
+  "changes": [
+    "PR #35: two physical insert-holder samples IHD-MOD-057..058; 55→57",
+    "EVT-20261227-001/002 recorded as Manual Workshop only; no Main Workshop stock effect",
+    "DLV-20261229-001: two new FLAP DISC to محمد اکبر اصغرا; delivery-only; no EVT or circulation",
+    "Locker Z roll-forward 164→163 after one D10 moved to Manual Workshop",
+    "current canonical source SHA values refreshed"
+  ],
+  "tests": {
+    "openpyxl_readback": "PASS",
+    "rtl_all_sheets": "PASS",
+    "delivery_only": "PASS",
+    "holder_rows": "PASS",
+    "manual_workshop_scope": "PASS",
+    "z_rollforward": "PASS",
+    "zip_integrity": "PASS",
+    "rebuild_from_included_base": "PASS",
+    "excel_desktop_vba": "UNTESTED"
+  }
+}

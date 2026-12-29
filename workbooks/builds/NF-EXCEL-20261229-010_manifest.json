@@ -1,0 +1,36 @@
+{
+  "build_id": "NF-EXCEL-20261229-010",
+  "version": "0.4.6",
+  "base_commit": "8c1a0d7109facedb32fb6e06a22c06451622f3ab",
+  "watermark_candidate": "8c1a0d7109facedb32fb6e06a22c06451622f3ab",
+  "supersedes": "NF-EXCEL-20261229-009",
+  "artifact": "NirooFath_Integrated_Management_System_v0.4.6.xlsx",
+  "size_bytes": 92028,
+  "sha256": "75116455dfb17dffda718ab80837114b5094b8cc19404db3195304728ad35a09",
+  "status": "STAGING_UPLOAD_BLOCKED",
+  "publication": {
+    "github_binary": "NOT_ATTEMPTED_FILE_BYTES_NOT_AVAILABLE_TO_GIT_BLOB_TOOL",
+    "dropbox": "UPLOAD_BLOCKED_SOURCE_FILE_NOT_EXPOSED_TO_CONNECTOR",
+    "release": "NOT_AUTHORIZED"
+  },
+  "changes": [
+    "EXR-015 and EXQ-018 from open PR #29 are explicitly PENDING_PR_29_NOT_MAIN, not canonical main",
+    "No EXR/EXQ marked DONE; operational forms, full VBA, Jalali monthly reporting and complete workflows remain unimplemented/unverified",
+    "Retained EVT-20261226-001 +4 Ball Nose D8; limited roll-forward 266, not total workshop stock",
+    "Retained DLV-20261229-001 delivery-only, Manual Workshop events separate, Locker Z=163"
+  ],
+  "tests": {
+    "openpyxl_readback": "PASS",
+    "rtl_all_sheets": "PASS",
+    "pr29_branch_scope": "PASS",
+    "no_done_status": "PASS",
+    "rollforward_266": "PASS",
+    "ballnose_subtotal_6": "PASS",
+    "delivery_only": "PASS",
+    "holders_57": "PASS",
+    "z_163": "PASS",
+    "not_reconciled_guard": "PASS",
+    "zip_integrity": "PASS",
+    "excel_desktop_vba": "UNTESTED"
+  }
+}

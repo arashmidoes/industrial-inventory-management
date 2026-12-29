@@ -72,3 +72,28 @@ Governing policies: `docs/FILE_STORAGE_AND_RELEASE_POLICY.md` and `docs/WORKBOOK
 - Every nightly Excel automation run must read and process the queue, map each open request to all dependent workbooks, and record build/version, watermark, tests and status.
 - Owner requests and assistant proposals must remain clearly distinguished. Policy, inventory, permission and reporting-baseline changes require owner approval.
 - A queue entry is not a physical stock transaction. Only canonical approved records may feed workbook data.
+
+
+## v0.4.4 — NF-EXCEL-20261229-008 — STAGING_UPLOAD_BLOCKED
+- Built from main `8c1a0d7109facedb32fb6e06a22c06451622f3ab`.
+- Artifact `NirooFath_Integrated_Management_System_v0.4.4.xlsx`: 90,612 bytes; SHA-256 `41efe4788981a3fb65297538e6dc038bb08129b167ec9d0d4332e0c648c32270`.
+- Includes PR #35 holders IHD-MOD-057..058, Manual Workshop events EVT-20261227-001/002 as separate scope, and delivery-only DLV-20261229-001 without an EVT.
+- Locker Z roll-forward: 163, outside main circulation. Main workshop remains NOT RECONCILED.
+- Local structure/RTL/data-scope/ZIP/rebuild tests passed. Excel Desktop/VBA UNTESTED.
+- Binary upload/read-back not completed; not a Release; watermark not advanced.
+
+
+## v0.4.5 — NF-EXCEL-20261229-009 — STAGING_UPLOAD_BLOCKED
+- Corrected v0.4.4 after re-reading the latest canonical circulation and delivery ledgers: included EVT-20261226-001 (+4 Ball Nose D8).
+- Limited arithmetic roll-forward is 266; it is not the confirmed total Main Workshop stock. Ball Nose D8 identifier subtotal is 6.
+- Artifact: 91,299 bytes; SHA-256 `06a8aac0db7bb999109e842a166cbde568861495ad0a11bdd6b932bb4c860365`.
+- Tests pass for structure, RTL, event scope, delivery-only, holders, Z and NOT RECONCILED. Excel Desktop/VBA UNTESTED.
+- Binary upload blocked; no Release and no watermark advance.
+
+
+## v0.4.6 — NF-EXCEL-20261229-010 — STAGING_UPLOAD_BLOCKED
+- Corrected request provenance: EXR-015/EXQ-018 are only in open PR #29, not current main; shown as PENDING_PR_29_NOT_MAIN.
+- No EXR/EXQ was marked DONE. This is a data/status snapshot, not a finished operational Excel system; full forms, VBA, circulation workflows and Jalali monthly reporting remain unimplemented/unverified.
+- Artifact: 92,028 bytes; SHA-256 `75116455dfb17dffda718ab80837114b5094b8cc19404db3195304728ad35a09`.
+- Tests pass for PR #29 scope, no-DONE guard, roll-forward, D8 subtotal, Z, NOT RECONCILED and ZIP. Excel Desktop/VBA UNTESTED.
+- Binary upload blocked; no Release and no watermark advance.

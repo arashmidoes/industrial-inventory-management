@@ -82,3 +82,29 @@ ID | تاریخ | عنوان | منبع OWNER_REQUEST/AI_PROPOSAL | شرح خا�
 - 27 عدد وزن واقعی 441 g دارند؛ دو عدد از جمع 29تایی جداگانه وزن نشده‌اند؛ وزن 474.67 g برآوردی است.
 - اصلاح 28 به 29 صرفاً تصحیح تعداد مالک است و رویداد فیزیکی جدید ایجاد نمی‌کند.
 - این اصلاحیه بر شرح تاریخی 28تایی همین درخواست تقدم دارد.
+
+
+## اجرای Build NF-EXCEL-20261229-008 — 2026-12-29
+- مبنای main: `8c1a0d7109facedb32fb6e06a22c06451622f3ab`؛ تغییرات پس از Build قبلی v0.4.3 بررسی و در snapshot جامع اعمال شد.
+- موارد وابسته: EXR-001..011 و EXR-014؛ همه در workbook جامع منعکس شده‌اند، اما به‌دلیل عدم تکمیل انتشار باینری وضعیت DONE نگرفتند.
+- artifact: `NirooFath_Integrated_Management_System_v0.4.4.xlsx`؛ 90,612 bytes؛ SHA-256 `41efe4788981a3fb65297538e6dc038bb08129b167ec9d0d4332e0c648c32270`.
+- تست‌های محلی ساختار، RTL، تحویل‌محور، تفکیک کارگاه منوال، Z، NOT RECONCILED و ZIP: PASS؛ Excel Desktop/VBA: UNTESTED.
+- انتشار: UPLOAD_BLOCKED؛ Dropbox source-file adapter در این اجرا artifact تولیدشده را دریافت نکرد؛ هیچ لینک عمومی باینری صادر نشد. watermark جلو نرفت.
+- وضعیت اجرای موارد: IMPLEMENTED_STAGING / PUBLICATION_PENDING؛ موارد PENDING_OWNER_DETAILS و PROPOSED بدون تغییر سیاستی باقی ماندند.
+
+
+## Build correction — NF-EXCEL-20261229-009 — 2026-12-29
+- پس از بازخوانی کامل دفتر گردش و دفتر تحویلی، رویداد تأییدشده `EVT-20261226-001` (+4 Ball Nose D8) که در نسخه 0.4.4 جا افتاده بود، اضافه شد.
+- roll-forward حسابی محدود از 262 به 266 اصلاح شد؛ مانده قطعی کل کارگاه همچنان NOT RECONCILED است.
+- شناسه Ball Nose D8: 2 + 4 = 6؛ رویداد فقط یک‌بار در دفتر رویداد اعمال شد.
+- Build ID: NF-EXCEL-20261229-009؛ version 0.4.5؛ 91,299 bytes؛ SHA-256 `06a8aac0db7bb999109e842a166cbde568861495ad0a11bdd6b932bb4c860365`.
+- تست‌های ساختار/RTL/رویداد/تحویل‌محور/هولدر/Z/NOT RECONCILED/ZIP: PASS؛ Excel Desktop/VBA: UNTESTED.
+- وضعیت انتشار: UPLOAD_BLOCKED؛ watermark جلو نرفت؛ موارد باز حذف یا DONE نشدند.
+
+
+## حاکمیت وضعیت درخواست‌ها — تصحیح 2026-12-29
+- یادداشت قبلی Build 0.4.4 که به‌اشتباه دامنه EXR-001..011 و EXR-014 را «منعکس‌شده» معرفی می‌کرد، به معنی تکمیل معیار پذیرش آن درخواست‌ها نیست و superseded است.
+- Buildهای 0.4.4 تا 0.4.6 صرفاً snapshot داده/وضعیت و چند اصلاح canonical را در staging ثبت کرده‌اند؛ فرم‌های عملیاتی کامل، VBA، گردش کامل و گزارش ماهانه شمسی هنوز تکمیل/تأیید نشده‌اند.
+- هیچ درخواست EXR/EXQ در این اجرا DONE یا VERIFIED نشده است. وضعیت‌های APPROVED_FOR_BUILD / READY_AFTER_MERGE / PROPOSED / PENDING_OWNER_DETAILS حفظ می‌شوند.
+- EXR-015 و EXQ-018 در PR #29 باز هستند و در main فعلی وجود ندارند؛ در workbook فقط PENDING_PR_29_NOT_MAIN نمایش داده شده‌اند و به‌عنوان درخواست canonical پردازش نشده‌اند.
+- Build جاری: NF-EXCEL-20261229-010 / v0.4.6؛ 92,028 bytes؛ SHA-256 `75116455dfb17dffda718ab80837114b5094b8cc19404db3195304728ad35a09`؛ انتشار UPLOAD_BLOCKED؛ watermark جلو نرفته است.

@@ -1,0 +1,36 @@
+{
+  "build_id": "NF-EXCEL-20261229-009",
+  "version": "0.4.5",
+  "base_commit": "8c1a0d7109facedb32fb6e06a22c06451622f3ab",
+  "watermark_candidate": "8c1a0d7109facedb32fb6e06a22c06451622f3ab",
+  "supersedes": "NF-EXCEL-20261229-008",
+  "artifact": "NirooFath_Integrated_Management_System_v0.4.5.xlsx",
+  "size_bytes": 91299,
+  "sha256": "06a8aac0db7bb999109e842a166cbde568861495ad0a11bdd6b932bb4c860365",
+  "status": "SUPERSEDED_BY_NF-EXCEL-20261229-010",
+  "publication": {
+    "github_binary": "NOT_ATTEMPTED_FILE_BYTES_NOT_AVAILABLE_TO_GIT_BLOB_TOOL",
+    "dropbox": "UPLOAD_BLOCKED_SOURCE_FILE_NOT_EXPOSED_TO_CONNECTOR",
+    "release": "NOT_AUTHORIZED"
+  },
+  "changes": [
+    "EVT-20261226-001 +4 Ball Nose D8; roll-forward 262→266 (not total workshop stock)",
+    "PR #35: two holders IHD-MOD-057..058; 55→57",
+    "EVT-20261227-001/002 Manual Workshop only",
+    "DLV-20261229-001 delivery-only, no EVT/circulation",
+    "Locker Z 164→163 after one D10 moved to Manual Workshop"
+  ],
+  "tests": {
+    "openpyxl_readback": "PASS",
+    "rtl_all_sheets": "PASS",
+    "event_20261226_001": "PASS",
+    "delivery_only": "PASS",
+    "holder_rows": "PASS",
+    "manual_workshop_scope": "PASS",
+    "z_rollforward": "PASS",
+    "not_reconciled_guard": "PASS",
+    "zip_integrity": "PASS",
+    "rebuild_from_included_base": "PASS",
+    "excel_desktop_vba": "UNTESTED"
+  }
+}

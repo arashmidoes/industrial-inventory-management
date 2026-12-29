@@ -72,3 +72,12 @@ Governing policies: `docs/FILE_STORAGE_AND_RELEASE_POLICY.md` and `docs/WORKBOOK
 - Every nightly Excel automation run must read and process the queue, map each open request to all dependent workbooks, and record build/version, watermark, tests and status.
 - Owner requests and assistant proposals must remain clearly distinguished. Policy, inventory, permission and reporting-baseline changes require owner approval.
 - A queue entry is not a physical stock transaction. Only canonical approved records may feed workbook data.
+
+
+## v0.4.4 — NF-EXCEL-20261229-008 — STAGING_PENDING_UPLOAD_VERIFICATION
+- Built from main `8c1a0d7109facedb32fb6e06a22c06451622f3ab`.
+- Artifact `NirooFath_Integrated_Management_System_v0.4.4.xlsx`: 90,612 bytes; SHA-256 `41efe4788981a3fb65297538e6dc038bb08129b167ec9d0d4332e0c648c32270`.
+- Includes PR #35 holders IHD-MOD-057..058, Manual Workshop events EVT-20261227-001/002 as separate scope, and delivery-only DLV-20261229-001 without an EVT.
+- Locker Z roll-forward: 163, outside main circulation. Main workshop remains NOT RECONCILED.
+- Local structure/RTL/data-scope/ZIP/rebuild tests passed. Excel Desktop/VBA UNTESTED.
+- Binary upload/read-back not completed; not a Release; watermark not advanced.

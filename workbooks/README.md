@@ -89,3 +89,11 @@ Governing policies: `docs/FILE_STORAGE_AND_RELEASE_POLICY.md` and `docs/WORKBOOK
 - Artifact: 91,299 bytes; SHA-256 `06a8aac0db7bb999109e842a166cbde568861495ad0a11bdd6b932bb4c860365`.
 - Tests pass for structure, RTL, event scope, delivery-only, holders, Z and NOT RECONCILED. Excel Desktop/VBA UNTESTED.
 - Binary upload blocked; no Release and no watermark advance.
+
+
+## v0.4.6 — NF-EXCEL-20261229-010 — STAGING_UPLOAD_BLOCKED
+- Corrected request provenance: EXR-015/EXQ-018 are only in open PR #29, not current main; shown as PENDING_PR_29_NOT_MAIN.
+- No EXR/EXQ was marked DONE. This is a data/status snapshot, not a finished operational Excel system; full forms, VBA, circulation workflows and Jalali monthly reporting remain unimplemented/unverified.
+- Artifact: 92,028 bytes; SHA-256 `75116455dfb17dffda718ab80837114b5094b8cc19404db3195304728ad35a09`.
+- Tests pass for PR #29 scope, no-DONE guard, roll-forward, D8 subtotal, Z, NOT RECONCILED and ZIP. Excel Desktop/VBA UNTESTED.
+- Binary upload blocked; no Release and no watermark advance.

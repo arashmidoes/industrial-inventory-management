@@ -100,3 +100,11 @@ ID | تاریخ | عنوان | منبع OWNER_REQUEST/AI_PROPOSAL | شرح خا�
 - Build ID: NF-EXCEL-20261229-009؛ version 0.4.5؛ 91,299 bytes؛ SHA-256 `06a8aac0db7bb999109e842a166cbde568861495ad0a11bdd6b932bb4c860365`.
 - تست‌های ساختار/RTL/رویداد/تحویل‌محور/هولدر/Z/NOT RECONCILED/ZIP: PASS؛ Excel Desktop/VBA: UNTESTED.
 - وضعیت انتشار: UPLOAD_BLOCKED؛ watermark جلو نرفت؛ موارد باز حذف یا DONE نشدند.
+
+
+## حاکمیت وضعیت درخواست‌ها — تصحیح 2026-12-29
+- یادداشت قبلی Build 0.4.4 که به‌اشتباه دامنه EXR-001..011 و EXR-014 را «منعکس‌شده» معرفی می‌کرد، به معنی تکمیل معیار پذیرش آن درخواست‌ها نیست و superseded است.
+- Buildهای 0.4.4 تا 0.4.6 صرفاً snapshot داده/وضعیت و چند اصلاح canonical را در staging ثبت کرده‌اند؛ فرم‌های عملیاتی کامل، VBA، گردش کامل و گزارش ماهانه شمسی هنوز تکمیل/تأیید نشده‌اند.
+- هیچ درخواست EXR/EXQ در این اجرا DONE یا VERIFIED نشده است. وضعیت‌های APPROVED_FOR_BUILD / READY_AFTER_MERGE / PROPOSED / PENDING_OWNER_DETAILS حفظ می‌شوند.
+- EXR-015 و EXQ-018 در PR #29 باز هستند و در main فعلی وجود ندارند؛ در workbook فقط PENDING_PR_29_NOT_MAIN نمایش داده شده‌اند و به‌عنوان درخواست canonical پردازش نشده‌اند.
+- Build جاری: NF-EXCEL-20261229-010 / v0.4.6؛ 92,028 bytes؛ SHA-256 `75116455dfb17dffda718ab80837114b5094b8cc19404db3195304728ad35a09`؛ انتشار UPLOAD_BLOCKED؛ watermark جلو نرفته است.

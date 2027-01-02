@@ -1,0 +1,43 @@
+{
+  "build_id": "NF-OFFLINE-20270102-001",
+  "version": "1.0",
+  "artifact": "NirooFath_Emergency_Offline_Input_v1.0.xlsx",
+  "artifact_type": "single_sheet_offline_input_queue",
+  "created_date": "2027-01-02",
+  "size_bytes": 126422,
+  "sha256": "6b0a6590f08aee3a8287e5015568490f3da09c8682b0f8ee98a42c718f5e507d",
+  "status": "STAGING_LOCAL_ONLY_UPLOAD_PENDING",
+  "publication": {
+    "github_binary": "NOT_UPLOADED",
+    "dropbox": "PENDING",
+    "release": "NOT_AUTHORIZED"
+  },
+  "design": {
+    "worksheets": 1,
+    "columns": 22,
+    "prepared_data_rows": 2000,
+    "rtl": true,
+    "macros": false,
+    "hidden_sheets": false,
+    "external_links": false,
+    "append_only": true,
+    "context_inheritance": true,
+    "correction_rows": true,
+    "standalone_command_rows": true
+  },
+  "tests": {
+    "openpyxl_readback": "PASS",
+    "single_worksheet": "PASS",
+    "rtl": "PASS",
+    "data_validations": "PASS",
+    "table_structure": "PASS",
+    "zip_integrity": "PASS",
+    "excel_desktop_timestamp_persistence": "UNTESTED"
+  },
+  "timestamp": {
+    "method": "NOW() with iterative calculation enabled",
+    "fallback": "Ctrl+; then Space then Ctrl+Shift+;",
+    "timezone": "local device clock"
+  },
+  "note": "This is a separate offline input queue and does not replace or advance the integrated operational workbook watermark."
+}

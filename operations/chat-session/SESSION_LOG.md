@@ -1,3 +1,13 @@
+## SESSION-UPDATE — 2027-01-02 — EMERGENCY OFFLINE MODE
+- فرمان اضطراری مالک اجرا شد؛ backup شاخه کاری: `backup/pre-emergency-offline-mode-2027-01-02`.
+- main SHA: `8c1a0d7109facedb32fb6e06a22c06451622f3ab`; branch: `ops/dec30-manual-workshop-2026-12-30`; PR #40 open/unmerged. رویدادهای شاخه PR را با داده canonical main اشتباه نگیر.
+- Offline Input v1.0 ساخته شد؛ فایل یک worksheet، 22 ستون و 2,000 ردیف ورودی دارد؛ SHA-256: `6b0a6590f08aee3a8287e5015568490f3da09c8682b0f8ee98a42c718f5e507d`. Timestamp freeze در Excel Desktop UNTESTED؛ upload Dropbox pending.
+- اتوماسیون گزارش مدیریتی و ممیزی/Excel برای retry روزانه به‌روزرسانی شدند؛ هر دو active و scheduleهای قبلی حفظ شدند.
+- Dropbox root public/view/download تأیید شد؛ لینک قدیمی no_one/edit هنوز لغو نشده؛ anonymous test NOT_TESTED.
+- Workbook جامع v0.4.6 همچنان upload/build blocked به‌علت نبود base binary/بسته build قابل بازیابی؛ PR #39 باز و بدون Release. موجودی کل کارگاه NOT RECONCILED؛ subtotal شاخه PR40 برابر 274 و canonical main هنوز شامل آن نیست.
+- تعارض STD-HOLD-001 index 0.2 vs document header 0.1 بدون مدرک حل نشد.
+- گزارش ممیزی: `operations/analysis-log/2027-01-02-emergency-offline-mode-audit.md`.
+
 #
  
 ## SESSION-UPDATE — 2026-12-20 — FULL-SYNC-20261220-001
@@ -1211,5 +1221,5 @@
 - این رویداد با EVT-20261221-001 (2 عدد) و EVT-20261226-001 (4 عدد) ادغام نمی‌شود.
 - roll-forward حسابی کارگاه اصلی از 270 به 274 رسید؛ NOT RECONCILED حفظ شد.
 - دفتر گردش ژانویه 2027، دفتر مادر گردش زنده، دفتر تحویلی فصلی و لاگ کنترل PC-036 به‌روزرسانی شدند.
-- Backup: `backup/pre-jan02-ballnose-delivery-2027-01-02`; work branch: `ops/jan02-ballnose-delivery-2027-01-02`.
+- Backup: `backup/pre-jan02-ballnose-delivery-2027-01-02`; work branch: `ops/dec30-manual-workshop-2026-12-30`.
 - XREF: EVT-20270102-001 | PC-036 | PR #40.

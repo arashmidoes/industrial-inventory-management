@@ -1,5 +1,14 @@
 # Workbook changelog
 
+
+## Offline Input v1.0 — 2027-01-02 — STAGING_LOCAL_ONLY
+- Created `NirooFath_Emergency_Offline_Input_v1.0.xlsx` as a separate one-worksheet sequential input queue.
+- 22 columns; 2,000 prepared data rows; RTL; context inheritance; corrections by reference; standalone command/prompt rows; append-only processing order.
+- Size 126,422 bytes; SHA-256 `6b0a6590f08aee3a8287e5015568490f3da09c8682b0f8ee98a42c718f5e507d`.
+- openpyxl read-back, single-sheet, validations, table structure and ZIP integrity PASS.
+- Timestamp persistence uses an iterative NOW() formula; Microsoft Excel Desktop behavior UNTESTED. Static date/time keyboard fallback documented visibly.
+- Dropbox upload pending; no public file link or Release claimed. This workbook does not replace the integrated operational workbook.
+
 ## v0.2.0 — 2026-12-19 — STAGING prototype
 - Rebuilt the user-facing workbook independently from legacy samples; v0.1 remains unchanged.
 - Added Persian RTL guide/dashboard, catalog, location register, people/machine register, event ledger, location-level balances, monthly movement report and controlled lists.

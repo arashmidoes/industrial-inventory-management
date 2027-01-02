@@ -1,3 +1,13 @@
+## SESSION-UPDATE — 2027-01-02 — EMERGENCY OFFLINE MODE
+- فرمان اضطراری مالک اجرا شد؛ backup شاخه کاری: `backup/pre-emergency-offline-mode-2027-01-02`.
+- main SHA: `8c1a0d7109facedb32fb6e06a22c06451622f3ab`; branch: `ops/dec30-manual-workshop-2026-12-30`; PR #40 open/unmerged. رویدادهای شاخه PR را با داده canonical main اشتباه نگیر.
+- Offline Input v1.0 ساخته شد؛ فایل یک worksheet، 22 ستون و 2,000 ردیف ورودی دارد؛ SHA-256: `6b0a6590f08aee3a8287e5015568490f3da09c8682b0f8ee98a42c718f5e507d`. Timestamp freeze در Excel Desktop UNTESTED؛ upload Dropbox pending.
+- اتوماسیون گزارش مدیریتی و ممیزی/Excel برای retry روزانه به‌روزرسانی شدند؛ هر دو active و scheduleهای قبلی حفظ شدند.
+- Dropbox root public/view/download تأیید شد؛ لینک قدیمی no_one/edit هنوز لغو نشده؛ anonymous test NOT_TESTED.
+- Workbook جامع v0.4.6 همچنان upload/build blocked به‌علت نبود base binary/بسته build قابل بازیابی؛ PR #39 باز و بدون Release. موجودی کل کارگاه NOT RECONCILED؛ subtotal شاخه PR40 برابر 274 و canonical main هنوز شامل آن نیست.
+- تعارض STD-HOLD-001 index 0.2 vs document header 0.1 بدون مدرک حل نشد.
+- گزارش ممیزی: `operations/analysis-log/2027-01-02-emergency-offline-mode-audit.md`.
+
 #
  
 ## SESSION-UPDATE — 2026-12-20 — FULL-SYNC-20261220-001
@@ -1180,3 +1190,36 @@
 - گزارش تفصیلی `FULL-SYNC-20261229-001` در `operations/analysis-log/2026-12-29-full-project-sync.md` ایجاد شد و در PROJECT_STATUS و backlog ارجاع گرفت.
 - وضعیت پایانی main پس از ادغام PR #35 و #36: `2b86cd2ca06d27145427448243b56a9f18652a6d`.
 - Backup پیش از ایجاد گزارش: `backup/pre-full-sync-report-2026-12-29`; branch: `ops/full-sync-report-2026-12-29`; XREF: PC-033 | PR #37.
+
+
+### 2026-12-29 — تحویل سه قلم فرز برشی نو از انبار اصلی
+
+- سعید فولادلو: 2 عدد فرز نو D8 × L60 × 4F؛ مشخصات خام `8/60/4"`؛ `EVT-20261229-001`.
+- عرفان قلی‌پور: 2 عدد فرز نو D3 × L50 × 4F؛ مشخصات اصلاحی خام `3/50/4"`؛ `EVT-20261229-002`. مشخصات ساق در این اعلام تکرار نشده و حدس زده نشد.
+- عرفان قلی‌پور: 1 عدد فرز نو D12 × L75 × 4F؛ `EVT-20261229-003`.
+- مبدأ هر سه تحویل، انبار اصلی/مرکزی خارج از مرز کارگاه و مقصد کارگاه اصلی است؛ جمع ورود +5.
+- roll-forward حسابی قبلی 266 با این 5 قلم به 271 رسید؛ مانده قطعی کل کارگاه نیست و `NOT RECONCILED` حفظ شد.
+- زمان ثبت بر اساس timestamp پیام: 19:40 Asia/Tehran.
+- Backup: `backup/pre-dec29-milling-deliveries-2026-12-29`; work branch: `ops/dec29-milling-deliveries-2026-12-29`.
+- XREF: EVT-20261229-001..003 | PC-034 | دفتر گردش زنده | دفتر تحویلی فصلی.
+
+
+### 2026-12-30 — دو حرکت ابزار به کارگاه منوال و تثبیت مسئولیت
+- مالک تصریح کرد گردش ابزار کارگاه منوال با کارگاه اصلی متمایز است؛ ایوب مجیدی سرپرست کارگاه منوال است.
+- EVT-20261230-001: یک فرز D20 از کمد آهنی کارگاه اصلی به ایوب مجیدی/کارگاه منوال منتقل شد. جزئیات فنی/وضعیت تکمیلی اعلام نشده است.
+- EVT-20261230-002: یک فرز برشی نو D6 × L50 × 4F، HRC55 از انبار اصلی به کارگاه منوال تحویل شد.
+- هر دو رویداد مربوط به 2026-12-30 (دیروز نسبت به پیام 31 دسامبر) هستند؛ ساعت اعلام نشده.
+- انتقال D20 یک عدد از subtotal حسابی کارگاه اصلی کم می‌کند؛ 271 به 270، با حفظ NOT RECONCILED. فرز D6 مستقیماً وارد کارگاه منوال می‌شود و به کارگاه اصلی اضافه نمی‌شود.
+- دفتر مستقل MANUAL_WORKSHOP_TOOL_CIRCULATION_LOG_2026-12.md ایجاد شد و حرکات منوال را از دفتر کارگاه اصلی جدا می‌کند.
+- XREF: PC-035 | EVT-20261230-001/002 | دفتر تحویلی | LIVE register.
+
+
+### 2027-01-02 — تحویل چهار Ball Nose End Mill D8 نو به امیرحسین همتی
+- مالک اعلام کرد 4 عدد Ball Nose End Mill D8 نو، همان مدل قبلی `R4*16*D8*60L*2F`، از انبار اصلی به امیرحسین همتی تحویل شده است.
+- رویداد مستقل: `EVT-20270102-001`؛ timestamp پیام 08:53 Asia/Tehran.
+- مبدأ انبار اصلی/مرکزی خارج از مرز کارگاه؛ مقصد کارگاه اصلی؛ اثر گردش +4.
+- این رویداد با EVT-20261221-001 (2 عدد) و EVT-20261226-001 (4 عدد) ادغام نمی‌شود.
+- roll-forward حسابی کارگاه اصلی از 270 به 274 رسید؛ NOT RECONCILED حفظ شد.
+- دفتر گردش ژانویه 2027، دفتر مادر گردش زنده، دفتر تحویلی فصلی و لاگ کنترل PC-036 به‌روزرسانی شدند.
+- Backup: `backup/pre-jan02-ballnose-delivery-2027-01-02`; work branch: `ops/dec30-manual-workshop-2026-12-30`.
+- XREF: EVT-20270102-001 | PC-036 | PR #40.

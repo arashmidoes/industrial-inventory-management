@@ -72,3 +72,12 @@ Governing policies: `docs/FILE_STORAGE_AND_RELEASE_POLICY.md` and `docs/WORKBOOK
 - Every nightly Excel automation run must read and process the queue, map each open request to all dependent workbooks, and record build/version, watermark, tests and status.
 - Owner requests and assistant proposals must remain clearly distinguished. Policy, inventory, permission and reporting-baseline changes require owner approval.
 - A queue entry is not a physical stock transaction. Only canonical approved records may feed workbook data.
+
+
+## Emergency Offline Input — 2027-01-02
+- Artifact: `NirooFath_Emergency_Offline_Input_v1.0.xlsx`; separate one-sheet sequential offline queue, not a replacement for the integrated operational workbook.
+- Scope: 22 fields, 2,000 prepared input rows, RTL, context inheritance, census/correction/delivery/transfer/return/sharpening/scrap/command/note row types, append-only sequencing.
+- Local staging size: 126,422 bytes; SHA-256: `6b0a6590f08aee3a8287e5015568490f3da09c8682b0f8ee98a42c718f5e507d`.
+- Workbook structure and ZIP integrity: PASS. Timestamp freeze using iterative calculation: Excel Desktop UNTESTED; static keyboard fallback documented in row 2.
+- Dropbox upload: PENDING; Releases remain empty. The artifact is not a published Release and must not advance the integrated workbook watermark.
+- Integrated workbook v0.4.6 remains separate: PR #39 is open; its binary/base package was not available for verified rebuild/publication in this run.

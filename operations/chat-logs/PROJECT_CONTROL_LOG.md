@@ -83,7 +83,7 @@
 
 ## PC-037 — اجرای EMERGENCY OFFLINE MODE و ممیزی سراسری — 2027-01-02
 - مالک اجرای پروتکل اضطراری را تأیید کرد؛ backup شاخه جاری `backup/pre-emergency-offline-mode-2027-01-02` ساخته شد.
-- آخرین main قابل اثبات `8c1a0d7109facedb32fb6e06a22c06451622f3ab`؛ مقایسه پیش از بسته ممیزی 24 commit ahead و 0 behind بود؛ پس از ثبت بسته، شاخه کاری `ops/dec30-manual-workshop-2026-12-30` با 36 commit ahead و 0 behind در برابر main قرار گرفت و backup نهایی با شاخه کاری یکسان‌سازی شد. PR #40 باز و ادغام‌نشده باقی ماند.
+- آخرین main قابل اثبات `8c1a0d7109facedb32fb6e06a22c06451622f3ab`؛ مقایسه پیش از بسته ممیزی 24 commit ahead و 0 behind بود؛ پس از ثبت بسته، شاخه کاری `ops/dec30-manual-workshop-2026-12-30` نسبت به main جلوتر و بدون commit عقب‌مانده است؛ backup نهایی با شاخه کاری یکسان‌سازی شد. PR #40 باز و ادغام‌نشده باقی ماند.
 - چهار دفتر مادر، پروتکل همگام‌سازی، وضعیت، backlog، لاگ‌ها، Excel queue/manifest، نمونه‌های چهار فایل و Dropbox بررسی شدند. رویداد `EVT-20270102-001` در شاخه PR40 ثبت شده، نه main؛ subtotal 274 همچنان NOT RECONCILED است.
 - Offline Input v1.0 با یک worksheet، 22 ستون و 2,000 ردیف ساخته شد؛ SHA-256 `6b0a6590f08aee3a8287e5015568490f3da09c8682b0f8ee98a42c718f5e507d`؛ ساختار/ZIP PASS، Excel Desktop timestamp UNTESTED، Dropbox upload pending.
 - دو اتوماسیون فعال برای retry روزانه به‌روزرسانی شدند؛ scheduleها تغییر نکردند. Dropbox public/view/download برقرار؛ لینک قدیمی no_one/edit هنوز نیازمند لغو دستی مالک است.
